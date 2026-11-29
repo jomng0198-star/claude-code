@@ -358,7 +358,7 @@ html,body{background:#D8003E}
 .ctime{font-size:12px;color:#7A3F52}
 @media (max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.tl{flex-direction:column}.subpanel{grid-template-columns:1fr}.hero-title{max-width:none}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.sl.on .rv,.cbg,.dsh,.nd,.pls circle,.ln.act{animation:none}.tseg::after{transform:none}}
-.pic{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(120,0,30,.3);border:3px solid rgba(255,255,255,.5)}.pic img{display:block;width:100%;height:auto;max-height:130px;object-fit:cover;object-position:center 30%;animation:kb 14s ease-in-out infinite alternate}.pic figcaption{background:rgba(26,11,16,.7);color:#fff;font-size:13px;padding:6px 12px}@keyframes kb{to{transform:scale(1.07)}}</style>
+.pic{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(120,0,30,.3);border:3px solid rgba(255,255,255,.5)}.pic img{display:block;width:100%;height:auto;max-height:130px;object-fit:cover;object-position:center 30%;animation:kb 14s ease-in-out infinite alternate}.pic figcaption{background:rgba(26,11,16,.7);color:#fff;font-size:13px;padding:6px 12px}@keyframes kb{to{transform:scale(1.07)}}.cvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cscrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,11,16,.15),rgba(26,11,16,.72))}.cstage{z-index:2}.cvid+.cscrim+.cstage .cs h4,.cvid+.cscrim+.cstage .cs li{text-shadow:0 2px 10px rgba(0,0,0,.6)}.prompt p{color:#FFE8EF}.prompt small{color:#FFE2A8}</style>
 <link rel="stylesheet" href="../deck-ui.css?v=2">
 </head>
 <body>
@@ -425,7 +425,7 @@ html,body{background:#D8003E}
 <h2 class="rv" style="--i:0">مقطع: كيف <em>يتعلم</em> ولماذا نتحقق؟</h2>
 
 <div class="cols"><div class="clip rv" data-clip="A" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ١</div>
-<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>الذكاء الاصطناعي في ٢٥ ثانية</p></div></div></div>
+<div class="cv"><video class="cvid" src="video/A.mp4" poster="video/A.jpg" muted loop playsinline preload="none"></video><div class="cscrim"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>الذكاء الاصطناعي في ٢٥ ثانية</p></div></div></div>
 <div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="تشغيل/كتم التعليق الصوتي">🔊 الصوت</button><span class="ctime mono">٠:٢٠</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>تذكّري</h3><p>يتعلم من الأمثلة ويتوقع الأنسب، وقد يخطئ.</p></div><div class="card rv" style="--i:4"><h3>اسألي دائمًا</h3><p>من أين جاءت المعلومة؟ وهل تؤكدها مصادر أخرى؟</p></div></div></div>
 </div></section>
 
@@ -458,7 +458,7 @@ html,body{background:#D8003E}
 <h2 class="rv" style="--i:0">مقطع: كيف أكتب <em>طلبًا</em> جيدًا؟</h2>
 
 <div class="cols"><div class="clip rv" data-clip="B" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ٢</div>
-<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>أربعة عناصر لطلب واضح</p></div></div></div>
+<div class="cv"><video class="cvid" src="video/B.mp4" poster="video/B.jpg" muted loop playsinline preload="none"></video><div class="cscrim"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>أربعة عناصر لطلب واضح</p></div></div></div>
 <div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="تشغيل/كتم التعليق الصوتي">🔊 الصوت</button><span class="ctime mono">٠:٢٠</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>طلب ضعيف</h3><p>اشرحي الكسور.</p></div><div class="prompt rv" style="--i:4"><small>طلب جيد</small><p>اشرحي الكسور لطالبة في الصف الأول المتوسط بمثالين من الحياة اليومية، ثم اسأليني ثلاثة أسئلة تدريب واحدًا واحدًا، بلغة بسيطة.</p><button class="copy" data-cp>نسخ</button></div></div></div>
 </div></section>
 
@@ -481,7 +481,7 @@ html,body{background:#D8003E}
 <h2 class="rv" style="--i:0">مقطع: من الفكرة إلى <em>أداة</em> في الفصل</h2>
 
 <div class="cols"><div class="clip rv" data-clip="C" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ٣</div>
-<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>خمس خطوات من فكرتك إلى الشاشة</p></div></div></div>
+<div class="cv"><video class="cvid" src="video/C.mp4" poster="video/C.jpg" muted loop playsinline preload="none"></video><div class="cscrim"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>خمس خطوات من فكرتك إلى الشاشة</p></div></div></div>
 <div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="تشغيل/كتم التعليق الصوتي">🔊 الصوت</button><span class="ctime mono">٠:٢٠</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>ابدئي صغيرة</h3><p>أداة واحدة لدرس واحد ثم وسّعي.</p></div><div class="card rv" style="--i:4"><h3>جرّبي قبل العرض</h3><p>افتحي الأداة بنفسك وتأكدي من الدقة والوضوح.</p></div><div class="card rv" style="--i:5"><h3>احتفظي بنسخة</h3><p>الأداة ملف يمكن إعادة استخدامه كل فصل.</p></div></div></div>
 </div></section>
 
@@ -511,7 +511,7 @@ html,body{background:#D8003E}
 <h2 class="rv" style="--i:0">مقطع: أربعة أسئلة <em>قبل أن أثق</em></h2>
 
 <div class="cols"><div class="clip rv" data-clip="D" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ٤</div>
-<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>قاعدة التحقق في ٢٥ ثانية</p></div></div></div>
+<div class="cv"><video class="cvid" src="video/D.mp4" poster="video/D.jpg" muted loop playsinline preload="none"></video><div class="cscrim"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>قاعدة التحقق في ٢٥ ثانية</p></div></div></div>
 <div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="تشغيل/كتم التعليق الصوتي">🔊 الصوت</button><span class="ctime mono">٠:٢٠</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>من قال؟</h3><p>هل للمعلومة مصدر معروف؟</p></div><div class="card rv" style="--i:4"><h3>هل تؤكدها مصادر أخرى؟</h3><p>قارني بالكتاب ومصدر موثوق.</p></div><div class="card rv" style="--i:5"><h3>هل تناسب عمري وقيمنا؟</h3><p>المحتوى يخضع لمراجعة المعلمة.</p></div><div class="card rv" style="--i:6"><h3>هل خصوصيتي محفوظة؟</h3><p>لا بيانات شخصية في الطلب.</p></div></div></div>
 </div></section>
 
@@ -541,7 +541,7 @@ html,body{background:#D8003E}
 <h2 class="rv" style="--i:0">مقطع: حصة كاملة في <em>دقيقة</em></h2>
 
 <div class="cols"><div class="clip rv" data-clip="E" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ٥</div>
-<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>من التحضير إلى التقييم</p></div></div></div>
+<div class="cv"><video class="cvid" src="video/E.mp4" poster="video/E.jpg" muted loop playsinline preload="none"></video><div class="cscrim"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>من التحضير إلى التقييم</p></div></div></div>
 <div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="تشغيل/كتم التعليق الصوتي">🔊 الصوت</button><span class="ctime mono">٠:٢٠</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>قائمة جاهزية الحصة</h3><div class="chk" id="chk"><label><input type="checkbox"> الأداة جُرّبت ومراجعة</label><label><input type="checkbox"> لا بيانات حقيقية فيها</label><label><input type="checkbox"> سؤال التمهيد جاهز</label><label><input type="checkbox"> جدول التقييم مطبوع</label></div><div class="bar"><i id="chkBar"></i></div></div></div></div>
 </div></section>
 
@@ -681,14 +681,14 @@ const icon=k=>'<svg viewBox="0 0 24 24">'+(IC[k]||IC.spark).replace(/<(path|circ
 function speak(){}
 function showScene(c,k,i){const s=CL[k][i],st=$('.cstage',c);
  st.innerHTML=`<div class="cs"><div class="cicon">${icon(s.ic)}</div><h4>${s.t}</h4><ul>${s.l.map((x,j)=>`<li style="--i:${j}">${x}</li>`).join('')}</ul></div>`;sfx('pop')}
-function playClip(c){const k=c.dataset.clip,sc=CL[k],SC_MS=scMs(k),tot=DUR[k]*1000;stopClip(c);const au=aud(k);au.muted=!narrate;au.currentTime=0;au.play().catch(()=>{});const o={t:[]};clipState.set(c,o);
+function playClip(c){const k=c.dataset.clip,sc=CL[k],SC_MS=scMs(k),tot=DUR[k]*1000;stopClip(c);const vd=$('.cvid',c);if(vd){vd.currentTime=0;vd.play().catch(()=>{})}const au=aud(k);au.muted=!narrate;au.currentTime=0;au.play().catch(()=>{});const o={t:[]};clipState.set(c,o);
  const b=$('.cpr b',c);b.style.transition='none';b.style.width='0%';void b.offsetWidth;b.style.transition='width '+tot+'ms linear';b.style.width='100%';
  $('.cplay',c).textContent='↻ إعادة المقطع';
  sc.forEach((_,i)=>o.t.push(setTimeout(()=>showScene(c,k,i),i*SC_MS)));
  let rem=Math.round(tot/1000);const tt=$('.ctime',c);tt.textContent='٠:'+AR(String(rem).padStart(2,'0'));
  o.iv=setInterval(()=>{rem=Math.max(0,rem-1);tt.textContent='٠:'+AR(String(rem).padStart(2,'0'))},1000);
  o.t.push(setTimeout(()=>{clearInterval(o.iv);sfx('chime');$('.cplay',c).textContent='↻ إعادة المقطع'},tot))}
-function stopClip(c){const a=AUD[c.dataset.clip];if(a){a.pause();a.currentTime=0}const o=clipState.get(c);if(o){o.t.forEach(clearTimeout);clearInterval(o.iv)}}
+function stopClip(c){const vv=$('.cvid',c);if(vv)vv.pause();const a=AUD[c.dataset.clip];if(a){a.pause();a.currentTime=0}const o=clipState.get(c);if(o){o.t.forEach(clearTimeout);clearInterval(o.iv)}}
 function stopClips(){$$('.clip').forEach(c=>{stopClip(c);const k=c.dataset.clip;const b=$('.cpr b',c);b.style.transition='none';b.style.width='0%';$('.cplay',c).textContent='▶ تشغيل المقطع';
  $('.cstage',c).innerHTML='<div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>اضغطي لتشغيل المقطع</p></div>';$('.ctime',c).textContent='٠:'+AR(String(Math.round(DUR[k])));});
  }
