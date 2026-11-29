@@ -299,6 +299,7 @@ html,body{background:#D8003E}
 .hero-bio{margin-top:10px;display:flex;flex-direction:column;gap:2px;font-size:14px;line-height:1.7;background:rgba(120,0,30,.42);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:10px 16px;backdrop-filter:blur(8px);text-shadow:none}
 .hero-bio b{color:#FFE2A8;font-size:15px}
 </style>
+<link rel="stylesheet" href="deck-ui.css?v=2">
 </head>
 <body>
 <video id="bgv" src="bg-loop.mp4" poster="bg-poster.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
@@ -337,7 +338,7 @@ html,body{background:#D8003E}
 <button data-go="s-sum"><b>٥</b><span>الخلاصة<small>أهم ما تحتفظين به + اختبار قصير</small></span></button>
 <button data-go="s-idea"><b>٦</b><span>الفكرة<small>اختاري فكرة مشروعك وحوّليها إلى طلب</small></span></button>
 <button data-go="p1"><b>٧</b><span>التطبيق العملي<small>التجهيز، البناء مع معاينة حية، النشر</small></span></button>
-<button data-go="m-cover"><b>٨</b><span>المرحلة المتوسطة · بنات<small>مقدمة وقائمة محتوى ثم: نظري، تطبيقات، ضوابط، حصة عملية</small></span></button>
+<button onclick="location.href='middle/'"><b>٨</b><span>المرحلة المتوسطة · بنات (عرض مستقل ٢٥ شريحة)<small>الذكاء الاصطناعي في البيئة التعليمية: مقاطع تعليمية ومؤثرات وتنقل خاص</small></span></button>
 </div>
 </div></section>
 
@@ -663,64 +664,6 @@ html,body{background:#D8003E}
 <div class="prompt"><small>طلب النشر</small><p>اشرح لي خطوة بخطوة كيف أنشر هذا المشروع برابط مجاني، وانتظر موافقتي قبل أي أمر.</p><button class="copy" data-cp>نسخ</button></div>
 </div></section>
 
-<section class="sl" id="m-cover" data-sec="المرحلة المتوسطة"><div class="wrap" style="text-align:center;align-items:center">
-<div class="eyebrow mono">مرحلة جديدة · القسم ٦</div>
-<h2>المرحلة <em>المتوسطة</em> · بنات</h2>
-<p class="lead" style="max-width:720px">البيئة التعليمية في عصر الذكاء الاصطناعي: كيف نوظّفه داخل الفصل بأمان ووعي، وكيف تصنع المعلمة منه أدوات تخدم طالباتها.</p>
-<p class="mono" style="margin-top:10px;color:#fff;opacity:.85">اضغطي «التالي» للمقدمة</p></div></section>
-
-<section class="sl" id="m-intro" data-sec="المرحلة المتوسطة"><div class="wrap">
-<div class="eyebrow mono">المرحلة المتوسطة · المقدمة</div>
-<h2>لماذا هذا <em>القسم</em>؟</h2>
-<p class="lead">طالبات المرحلة المتوسطة يستخدمن التقنية يوميًا، والذكاء الاصطناعي صار جزءًا من بيئتهن. دورنا أن نقودهن لاستخدامه بوعي وأمان بدل تركهن يكتشفنه وحدهن.</p>
-<div class="grid g3">
-<div class="card"><h3>لمن؟</h3><p>معلمات ومدربات ومشرفات المرحلة المتوسطة للبنات.</p></div>
-<div class="card"><h3>ماذا نتعلم؟</h3><p>كيف نفهم الذكاء الاصطناعي في التعليم، ونبني أدوات لدروسنا، ونضع ضوابط الاستخدام.</p></div>
-<div class="card"><h3>ماذا تخرجين به؟</h3><p>خطة حصة جاهزة وثلاثة طلبات تنسخينها وتجرّبينها مع كلود كود.</p></div>
-</div></div></section>
-
-<section class="sl" id="m-toc" data-sec="المرحلة المتوسطة"><div class="wrap">
-<div class="eyebrow mono">المرحلة المتوسطة · قائمة المحتوى</div>
-<h2>قائمة <em>المحتوى</em></h2>
-<p class="lead">اضغطي على أي بند للانتقال إليه، أو اضغطي «التالي» لنبدأ بالترتيب.</p>
-<div class="tocg">
-<button data-go="m-intro"><b>١</b><span>المقدمة<small>لماذا هذا القسم ولمن؟</small></span></button>
-<button data-go="m-theory"><b>٢</b><span>نظري: البيئة التعليمية والذكاء الاصطناعي<small>الفرص ودور المعلمة وما لا يتغيّر</small></span></button>
-<button data-go="m-uses"><b>٣</b><span>تطبيقات داخل الفصل<small>ست أدوات تصنعها المعلمة</small></span></button>
-<button data-go="m-safe"><b>٤</b><span>الضوابط<small>الخصوصية والنزاهة والتحقق</small></span></button>
-<button class="wide" data-go="m-practice"><b>٥</b><span>عملي: حصة ٤٥ دقيقة<small>خطة الحصة وثلاثة طلبات جاهزة للنسخ</small></span></button>
-</div></div></section>
-
-<section class="sl" id="m-theory" data-sec="المرحلة المتوسطة"><div class="wrap">
-<div class="eyebrow mono">المرحلة المتوسطة · نظري</div>
-<h2>الذكاء الاصطناعي في <em>البيئة التعليمية</em></h2>
-<p class="lead">طالبة المرحلة المتوسطة في عمر البحث عن الهوية والفضول والاستقلال. الذكاء الاصطناعي يخدمها حين يكون أداة تعلّم بإشراف المعلمة، لا بديلًا عن التفكير.</p>
-<div class="cols fcols"><div class="info"><div class="ptag">الجانب النظري</div><div class="card"><h3>الفرص</h3><p>تعلّم يناسب وتيرة كل طالبة، تغذية راجعة فورية، وتنويع في طرق الشرح (مثال، قصة، جدول).</p></div><div class="card"><h3>دور المعلمة</h3><p>تبقى القائدة: تصمّم الهدف وتختار الأداة وتراجع المخرجات وتقيّم الفهم الحقيقي.</p></div><div class="card"><h3>ما لا يتغيّر</h3><p>المهارات الأساسية: القراءة والفهم والتحليل والكتابة. الذكاء الاصطناعي يدعمها ولا يعفي منها.</p></div></div>
-<div class="info"><div class="ptag">التطبيق العملي</div><div class="card"><h3>مفهوم يحتاج تدريسًا</h3><p>الذكاء الاصطناعي قد يخطئ ويبدو واثقًا. نعلّم الطالبات سؤال «من أين عرفتِ؟» والتحقق من أكثر من مصدر.</p></div><div class="card"><h3>الثقافة الرقمية</h3><p>تعريف الطالبات بما هو الذكاء الاصطناعي وكيف يتعلم وما حدوده، يسبق استخدامه.</p></div><div class="card"><h3>الهدف النهائي</h3><p>طالبة مفكرة تسأل وتتحقق وتبدع، وتستخدم التقنية لخدمة أهدافها.</p></div></div></div></div></section>
-
-<section class="sl" id="m-uses" data-sec="المرحلة المتوسطة"><div class="wrap">
-<div class="eyebrow mono">المرحلة المتوسطة · تطبيقات داخل الفصل</div>
-<h2>أدوات تصنعها المعلمة <em>لطالباتها</em></h2>
-<p class="lead">بكلود كود تبنين أدوات صغيرة مرتبطة بدرسك، وتعرضينها على شاشة الفصل أو ترسلينها رابطًا للطالبات.</p>
-<div class="grid g3">
-<div class="card"><h3>اللغة العربية</h3><p>اختبار تفاعلي في الإعراب أو الأساليب، وبطاقات مفردات مع أمثلة وشرح.</p></div><div class="card"><h3>العلوم</h3><p>صفحة تجربة افتراضية مبسّطة، أو مخطط تفاعلي لأجزاء الخلية أو الدورة المائية.</p></div><div class="card"><h3>الرياضيات</h3><p>مولّد تمارين متدرجة مع خطوات حل تظهر عند الطلب.</p></div><div class="card"><h3>اللغة الإنجليزية</h3><p>بطاقات مفردات بالنطق والمعنى بالعربي، وألعاب مطابقة.</p></div><div class="card"><h3>المهارات الرقمية</h3><p>مشروع «اصنعي صفحتك»: طالبة تصمّم صفحة تعريفية عن موهبتها بإشراف المعلمة.</p></div><div class="card"><h3>الموهبة والإبداع</h3><p>معرض إلكتروني لمشاريع الطالبات يعرض أعمالهن برابط واحد.</p></div>
-</div></div></section>
-
-<section class="sl" id="m-safe" data-sec="المرحلة المتوسطة"><div class="wrap">
-<div class="eyebrow mono">المرحلة المتوسطة · الضوابط</div>
-<h2>الاستخدام <em>الآمن</em> مع الطالبات</h2>
-<p class="lead">أي استخدام مع طالبات دون ١٨ سنة يحتاج ضوابط واضحة. هذه نقاط أساسية، وراجعي أنظمة المدرسة وإدارة التعليم قبل التطبيق.</p>
-<div class="grid g2">
-<div class="card"><h3>إدارة الأداة بيد المعلمة</h3><p>الحسابات في كلود وأدوات مشابهة مخصّصة للبالغين بحسب شروط الخدمة الحالية، فتتولى المعلمة التشغيل وتقدّم للطالبات النتائج الجاهزة. راجعي الشروط وقت التطبيق.</p></div><div class="card"><h3>حماية الخصوصية</h3><p>لا تُدخل أسماء الطالبات أو صورهن أو درجاتهن أو بيانات الأسر في أي أداة. استخدمي أسماء تجريبية.</p></div><div class="card"><h3>النزاهة الأكاديمية</h3><p>نصمّم الأنشطة بحيث تفكّر الطالبة وتشرح بأسلوبها، ولا تسلّم نتيجة جاهزة. نناقش معها «كيف وصلتِ للإجابة؟».</p></div><div class="card"><h3>التحقق والمحتوى</h3><p>تراجع المعلمة كل مخرج قبل عرضه: دقة المعلومة، مناسبة العمر، وسلامة اللغة. والموافقات التنظيمية من المدرسة وأولياء الأمور حسب الأنظمة.</p></div>
-</div></div></section>
-
-<section class="sl" id="m-practice" data-sec="المرحلة المتوسطة"><div class="wrap">
-<div class="eyebrow mono">المرحلة المتوسطة · عملي</div>
-<h2>حصة <em>٤٥ دقيقة</em> بالذكاء الاصطناعي</h2>
-<p class="lead">نموذج حصة جاهز: تُعدّ المعلمة الأداة قبل الحصة، وتنفّذ الطالبات النشاط بإشرافها.</p>
-<div class="cols fcols"><div class="info"><div class="ptag">التطبيق العملي</div><ol class="fsteps"><li>قبل الحصة: تبني المعلمة أداة الدرس بكلود كود وتراجعها.</li><li>٥ دقائق: تمهيد بسؤال مفتوح عن الموضوع.</li><li>١٥ دقيقة: الطالبات يجرّبن الأداة في مجموعات ويسجّلن ملاحظاتهن.</li><li>١٥ دقيقة: مناقشة: ما الصحيح؟ وما الذي يحتاج تحققًا؟</li><li>١٠ دقائق: ختام وتقييم قصير بسؤال تفكير.</li></ol><div class="card"><h3>معيار النجاح</h3><p>أن تشرح الطالبة بكلماتها ما تعلّمته، وتذكر مصدرًا تحقّقت منه.</p></div></div>
-<div class="info"><div class="ptag">طلبات للمعلمة</div><div class="prompt"><small>طلب ١</small><p>سوّي لي صفحة اختبار تفاعلي من ١٠ أسئلة اختيار من متعدد في درس الأساليب البلاغية للمرحلة المتوسطة، مع شرح مختصر بعد كل إجابة وبألوان هادئة وخط كبير للعرض على الشاشة.</p><button class="copy" data-cp>نسخ</button></div><div class="prompt"><small>طلب ٢</small><p>سوّي لي صفحة تجربة علمية مبسّطة عن الدورة المائية فيها مخطط تفاعلي تضغط الطالبة على كل مرحلة فيظهر شرحها وسؤال تفكير. بدون أي بيانات شخصية.</p><button class="copy" data-cp>نسخ</button></div><div class="prompt"><small>طلب ٣</small><p>سوّي لي معرضًا إلكترونيًا لمشاريع الطالبات فيه بطاقات بأسماء تجريبية وعنوان ووصف ومكان لصورة المشروع، عربي من اليمين لليسار.</p><button class="copy" data-cp>نسخ</button></div></div></div></div></section>
-
 <section class="sl" id="s-end" data-sec="الختام"><div class="wrap" style="text-align:center;align-items:center">
 <img src="../logo.png" alt="" style="width:92px;border-radius:50%">
 <div class="eyebrow mono">الختام</div><h2>شكرًا لك 🌷</h2>
@@ -742,9 +685,10 @@ function go(i){i=Math.max(0,Math.min(sl.length-1,i));sl.forEach((s,k)=>s.classLi
  $('#prev').style.visibility=i?'visible':'hidden';$('#next').style.visibility=i<sl.length-1?'visible':'hidden';history.replaceState(null,'','#'+sl[i].id);
  const st=sl[i].querySelector('.stage');
  if(window.__scenes){if(st)window.__scenes.mount(st);else window.__scenes.unmount()}
- if(sl[i].id==='s-scenes')playScene(sc)}
+ if(sl[i].id==='s-scenes')playScene(sc);if(window.__deck&&window.__deck.onChange)window.__deck.onChange(i)}
 window.addEventListener('scenes-ready',()=>go(cur));
 function goId(id){const k=sl.findIndex(s=>s.id===id);if(k>=0)go(k)}
+ window.__deck={go,goId,sl,get cur(){return cur}};
 $$('[data-go]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();goId(b.dataset.go)}));
 $('#next').onclick=()=>go(cur+1);$('#prev').onclick=()=>go(cur-1);
 addEventListener('keydown',e=>{if(e.target&&e.target.tagName==='INPUT'&&e.target.id!=='typer')return;
@@ -796,5 +740,6 @@ const h=location.hash.slice(1);const hi=sl.findIndex(s=>s.id===h);go(hi>0?hi:0);
 })();
 </script>
 <script type="module" src="scenes.js"></script>
+<script src="deck-ui.js?v=2" data-toc="s-toc" data-home="../" data-home-label="التسجيل" data-sound="off" data-key="main"></script>
 </body>
 </html>

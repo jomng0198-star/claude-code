@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الذكاء الاصطناعي في البيئة التعليمية · المرحلة المتوسطة | المدربة هيله فهد</title>
+<meta name="description" content="عرض تفاعلي مستقل من ٢٥ شريحة عن الذكاء الاصطناعي في البيئة التعليمية للمرحلة المتوسطة (بنات) مع مقاطع تعليمية ومؤثرات — المدربة هيله فهد.">
+<meta name="theme-color" content="#D8003E">
+<link rel="icon" href="../../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFE8EF;--paper:#FFF4F7;--flower:#D8003E;--stem:#B8862B;--line:#FFC2D4;--ink:#1A0B10;--core:#1A0B10;
+  --sage:#C98A9B;--taupe:#7A3F52;--rule:rgba(26,11,16,.14);
+  --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+.mono{font-family:"DM Mono",ui-monospace,monospace;letter-spacing:.04em}
+.serif{font-family:"Amiri",serif}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+
+/* ---------- header ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:calc(14px + var(--safe-t)) 22px 14px;pointer-events:none}
+header>*{pointer-events:auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 1px var(--rule)}
+.brand span{font-size:14px;color:var(--taupe)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 20px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s}
+.pill:hover{transform:translateY(-1px)}
+.pill.ghost{background:transparent;color:var(--ink)}
+
+/* ---------- hero ---------- */
+#hero{position:relative;height:100svh;min-height:560px;overflow:hidden;cursor:text;user-select:none;-webkit-user-select:none}
+#garden{position:absolute;inset:0;width:100%;height:100%;display:block}
+#typer{position:absolute;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px;caret-color:transparent;pointer-events:none;border:0}
+.hero-top{position:absolute;top:calc(92px + var(--safe-t));left:0;right:0;text-align:center;pointer-events:none}
+.kicker{display:inline-block;font-size:15px;color:var(--taupe);border:1px solid var(--rule);border-radius:999px;padding:4px 16px;background:rgba(255,244,247,.7)}
+.hero-bottom{position:absolute;left:22px;right:22px;bottom:calc(30px + var(--safe-b));display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;pointer-events:none}
+.hero-bottom>*{pointer-events:auto}
+.hints{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:var(--taupe);opacity:.9}
+.price-cta{display:flex;align-items:center;gap:14px}
+.price{display:flex;flex-direction:column;align-items:flex-start;line-height:1.1}
+.price b{font-family:"Amiri",serif;font-size:40px;font-weight:700}
+.price small{font-size:13px;color:var(--taupe)}
+
+/* ---------- sections ---------- */
+section.block{padding:90px 22px;max-width:1080px;margin:0 auto}
+.eyebrow{font-size:12px;color:var(--taupe);text-transform:uppercase}
+h2{font-family:"Amiri",serif;font-size:clamp(34px,5vw,54px);line-height:1.25;margin:6px 0 18px}
+h2 em{font-style:normal;color:var(--flower)}
+.lead{font-size:18px;color:#33202A;max-width:680px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:22px}
+.card h3{font-size:19px;margin-bottom:4px}
+.card p{color:#4A2A35;font-size:15px}
+.card .ic{width:40px;height:40px;margin-bottom:12px}
+.facts{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.facts div{padding:18px 4px;border-inline-start:1px solid var(--rule)}
+.facts div:first-child{border-inline-start:0}
+.facts small{display:block;font-size:12px;color:var(--taupe)}
+.facts b{font-size:20px}
+.facts s{color:var(--taupe);font-weight:400;font-size:14px}
+
+/* trainer */
+.trainer{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:center}
+.trainer .logo{width:100%;max-width:280px;border-radius:50%;box-shadow:0 30px 60px -30px rgba(26,11,16,.35)}
+.badges{display:grid;gap:12px;margin-top:22px}
+.badge{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:14px 16px}
+.badge .dot{flex:none;width:12px;height:12px;border-radius:50%;background:var(--flower);margin-top:9px}
+.badge b{display:block}
+.badge span{font-size:14px;color:#4A2A35}
+.license{margin-top:16px;display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:12px}
+.license img{width:150px;border-radius:10px;border:1px solid var(--rule);cursor:zoom-in}
+.license small{color:var(--taupe);font-size:13px}
+
+/* register */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 30px}
+.step{display:flex;gap:12px;align-items:flex-start}
+.step i{flex:none;font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700}
+.pay{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;margin-bottom:26px}
+.bank{background:var(--ink);color:var(--bg);border-radius:22px;padding:24px;position:relative;overflow:hidden}
+.bank h3{font-size:18px;display:flex;align-items:center;gap:10px}
+.bank .row{margin-top:14px}
+.bank small{display:block;font-size:12px;opacity:.65}
+.bank .val{display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 12px;margin-top:4px;direction:ltr}
+.bank .val code{font-family:"DM Mono",monospace;font-size:clamp(13px,3.6vw,17px);letter-spacing:.06em;word-break:break-all}
+.copy{flex:none;background:var(--bg);color:var(--ink);border:0;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.apple{border:1px dashed var(--rule);border-radius:22px;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:8px;background:var(--paper)}
+.apple .ap{display:inline-flex;align-items:center;gap:8px;background:#000;color:#fff;border-radius:10px;padding:10px 18px;font-weight:600;opacity:.35;align-self:flex-start;direction:ltr}
+.apple small{color:var(--taupe)}
+form{background:var(--paper);border:1px solid var(--rule);border-radius:26px;padding:28px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:600}
+label .req{color:var(--flower)}
+input[type=text],input[type=email],input[type=tel],textarea,select{font:inherit;font-size:16px;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:12px 14px;color:var(--ink);width:100%}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--stem);outline-offset:1px}
+textarea{min-height:90px;resize:vertical}
+.radios{display:flex;gap:10px;flex-wrap:wrap}
+.radios label{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);background:#fff;border-radius:12px;padding:10px 14px;font-weight:500;cursor:pointer}
+.radios label.dis{opacity:.45;cursor:not-allowed}
+.drop{border:1.5px dashed var(--sage);border-radius:14px;padding:18px;text-align:center;background:#fff;cursor:pointer;color:var(--taupe)}
+.drop.has{border-style:solid;border-color:var(--stem);color:var(--ink)}
+.drop input{display:none}
+.agree{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.agree input{margin-top:6px;width:18px;height:18px;accent-color:var(--flower)}
+.submit{margin-top:22px;width:100%;justify-content:center;font-size:18px;padding:16px;background:var(--flower);border-color:var(--flower);color:#fff}
+.err{color:var(--flower);font-size:13px;min-height:1em}
+.policy details{border-bottom:1px solid var(--rule);padding:16px 0}
+.policy summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between}
+.policy summary::after{content:"+";font-family:"DM Mono";color:var(--taupe)}
+.policy details[open] summary::after{content:"−"}
+.policy ul{margin:10px 22px 0;color:#4A2A35}
+footer{text-align:center;padding:40px 22px calc(40px + var(--safe-b));color:var(--taupe);font-size:13px;border-top:1px solid var(--rule)}
+footer img{width:56px;border-radius:50%;margin-bottom:8px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(26,11,16,.55);display:none;align-items:center;justify-content:center;padding:22px}
+.modal.on{display:flex}
+.modal .box{background:var(--bg);border-radius:26px;padding:30px;max-width:460px;text-align:center}
+.modal img.lic{max-width:100%;border-radius:12px}
+.modal h3{font-family:"Amiri",serif;font-size:34px}
+.toast{opacity:0;position:fixed;bottom:calc(24px + var(--safe-b));left:50%;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:999px;font-size:14px;transition:transform .3s;z-index:60}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:820px){
+  .g4{grid-template-columns:repeat(2,1fr)}.g3,.steps,.pay,.trainer{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,1fr)}.facts div:nth-child(3){border-inline-start:0}
+  .facts div:nth-child(n+3){border-top:1px solid var(--rule)}
+  .trainer .logo{max-width:200px;margin:0 auto}
+  .fields{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  header{padding:calc(10px + var(--safe-t)) 14px 10px}
+  .brand img{width:40px;height:40px}.brand span{display:none}
+  .pill{padding:9px 16px;font-size:14px}
+  .hints{gap:12px;font-size:11px}
+  .hero-bottom{left:14px;right:14px;bottom:calc(18px + var(--safe-b))}
+  .price b{font-size:32px}
+  section.block{padding:64px 16px}
+  form{padding:20px 16px}
+  .card{padding:18px}
+}
+@media (max-height:460px){.hints{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pill,.toast{transition:none}}
+
+html,body{height:100%;overflow:hidden}
+#deck{position:fixed;inset:0}
+.sl{position:absolute;inset:0;padding:calc(76px + var(--safe-t)) 26px calc(84px + var(--safe-b));overflow-y:auto;opacity:0;visibility:hidden;transform:translateX(-26px);transition:opacity .35s,transform .35s,visibility .35s}
+.sl.on{opacity:1;visibility:visible;transform:none}
+.sl.hero-sl{padding:0;overflow:hidden}
+.wrap{max-width:1040px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.sl h2{font-size:clamp(28px,4.6vw,46px);margin:2px 0 8px}
+.sl h3{font-size:19px}
+.sl .lead{font-size:clamp(15px,1.9vw,18px);max-width:none}
+#hero{height:100%;min-height:0}
+.bar-top{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + var(--safe-t)) 18px 10px;pointer-events:none}
+.bar-top>*{pointer-events:auto}
+.bar-top .brand img{width:40px;height:40px}
+.cnt{font-size:13px;color:var(--taupe);background:rgba(255,244,247,.88);border:1px solid var(--rule);border-radius:999px;padding:4px 14px;direction:ltr}
+.secname{font-size:13px;color:var(--taupe);background:rgba(255,244,247,.88);border:1px solid var(--rule);border-radius:999px;padding:4px 14px}
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:14px;padding:12px 18px calc(12px + var(--safe-b));background:linear-gradient(transparent,var(--bg) 40%)}
+.nav .pill{padding:10px 18px}
+.prog{flex:1;height:6px;border-radius:99px;background:var(--rule);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--flower);transition:width .3s}
+.ibtn{border:1px solid var(--rule);background:var(--paper);border-radius:999px;width:40px;height:40px;font-size:16px}
+.tabs{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}
+.tab{border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:8px 18px;font-weight:600;font-size:15px}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cols{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:stretch;margin-top:6px}
+.stage{position:relative;min-height:400px;border-radius:26px;border:1px solid var(--rule);background:radial-gradient(circle at 50% 38%,#FFF4F7 0,var(--paper) 55%,#F3D4DE 100%);overflow:hidden}
+.stage .hint{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-size:12px;color:var(--taupe);pointer-events:none}
+.stage .tagc{position:absolute;top:12px;inset-inline-start:14px;font-size:12px;color:var(--taupe);pointer-events:none}
+.nogl{display:grid;place-items:center;height:100%;color:var(--taupe);padding:20px;text-align:center}
+.info p{margin-bottom:10px;color:#33202A;font-size:15.5px}
+.items{display:grid;gap:8px;margin:10px 0}
+.it{text-align:start;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:10px 14px;display:block;width:100%;transition:border-color .15s,background .15s}
+.it b{display:block;font-size:15.5px}
+.it span{display:block;font-size:13.5px;color:#5B3442;margin-top:2px}
+.it.on{border-color:var(--flower);background:#FFE8EF}
+.ex{background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 14px;font-size:14px;margin-top:6px}
+.ex small{opacity:.65;display:block;font-size:11px}
+.say{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:16px 20px;font-size:16px}
+.note{font-size:13px;color:var(--taupe);margin-top:8px}
+.big{font-family:"Amiri",serif;font-size:clamp(20px,3vw,30px);line-height:1.55}
+.pt{display:grid;gap:9px;margin-top:10px}
+.pt>div{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:11px 15px;font-size:15px}
+.pt i{flex:none;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:14px}
+.prompt{position:relative;background:var(--ink);color:var(--bg);border-radius:16px;padding:12px 16px;margin:8px 0}
+.prompt small{display:block;font-size:12px;opacity:.65}
+.prompt p{font-size:14.5px;line-height:1.8;padding-inline-end:70px}
+.prompt .copy{position:absolute;top:10px;inset-inline-end:10px}
+.tocg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.tocg button{text-align:start;background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:14px 18px;display:flex;gap:14px;align-items:center;transition:transform .15s,border-color .15s}
+.tocg button:hover{transform:translateY(-2px);border-color:var(--flower)}
+.tocg b{font-family:"Amiri",serif;font-size:28px;color:var(--flower);min-width:34px}
+.tocg span{font-size:15.5px;font-weight:600}
+.tocg small{display:block;font-weight:400;color:var(--taupe);font-size:12.5px}
+.tocg .wide{grid-column:1/-1;align-items:flex-start}
+.subs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.subs a{font-size:12.5px;border:1px solid var(--rule);border-radius:999px;padding:3px 12px;background:var(--bg);cursor:pointer;font-weight:500;text-decoration:none}
+.subs a:hover{border-color:var(--flower)}
+.term{direction:ltr;background:#1b1917;color:#F6D9E2;border-radius:18px;overflow:hidden;font-family:"DM Mono",ui-monospace,monospace;font-size:13.5px;box-shadow:0 30px 60px -30px rgba(26,11,16,.5)}
+.term .th{display:flex;gap:7px;align-items:center;padding:10px 14px;background:#2A1119}
+.term .th i{width:11px;height:11px;border-radius:50%;background:#D8003E}.term .th i:nth-child(2){background:#d9a92b}.term .th i:nth-child(3){background:#5E8B4E}
+.term .th span{margin-left:10px;color:#B07B8B;font-size:12px}
+.term .tb{padding:14px 16px;min-height:300px;max-height:46vh;overflow:auto;line-height:1.75}
+.tl-u{color:#fff}.tl-u b{color:#D8003E}
+.tl-a{color:#F6D9E2}.tl-t{color:#C98A9B}.tl-q{color:#FFC2D4}.tl-ok{color:#8fc07a}
+.tl-u,.tl-a,.tl-t,.tl-q,.tl-ok{white-space:pre-wrap;display:block}
+.cur{display:inline-block;width:8px;height:15px;background:#F6D9E2;vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.roles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:8px}
+.role{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:16px}
+.role h3{margin-bottom:2px}
+.role .tag{display:inline-block;font-size:12px;background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--taupe);margin-bottom:6px}
+.role p{font-size:14px;color:#4A2A35}
+.role .prompt{margin:8px 0 0}
+.opt{display:block;width:100%;text-align:start;border:1px solid var(--rule);background:var(--paper);border-radius:14px;padding:12px 16px;margin-top:8px;font-size:16px}
+.opt.ok{background:#FBE3EA;border-color:var(--stem)}
+.opt.no{background:#FFD3E0;border-color:var(--flower)}
+.fm{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.fm label{font-size:13px;font-weight:600;display:block;margin-bottom:3px}
+.fm input{width:100%;font:inherit;font-size:15px;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:9px 12px}
+.fm .full{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:7px 16px;font-size:14.5px;font-weight:600}
+.chip.on{background:var(--ink);color:var(--bg)}
+.pv{display:grid;grid-template-columns:1fr 1.1fr;gap:18px;align-items:start}
+.mock{border:1px solid var(--rule);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -34px rgba(26,11,16,.5);transition:background .4s}
+.mock .url{background:#F3D4DE;padding:7px 12px;font-size:12px;color:#7A3F52;direction:ltr;display:flex;justify-content:space-between;gap:8px}
+.mock .pg{padding:18px;min-height:300px;transition:all .4s;font-family:"IBM Plex Sans Arabic",sans-serif}
+.mock h4{font-size:20px;margin-bottom:4px;font-family:"Amiri",serif;font-size:26px}
+.mock .sv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.mock .sv div{border:1px solid #bbb;padding:10px 4px;text-align:center;font-size:13px;border-radius:2px;transition:all .4s}
+.mock .fo{display:none;margin-top:8px}.mock .fo div{height:22px;border:1px solid #bbb;margin-bottom:6px}.mock .fo b{display:block;text-align:center;padding:6px;background:#bbb;font-size:13px}
+.mock .ok{display:none;margin-top:10px;font-size:13px;font-weight:700}
+.mock[data-s="2"] .pg,.mock[data-s="3"] .pg,.mock[data-s="4"] .pg{background:#FFE8EF}
+.mock[data-s="2"] h4,.mock[data-s="3"] h4,.mock[data-s="4"] h4{color:#D8003E}
+.mock[data-s="2"] .sv div,.mock[data-s="3"] .sv div,.mock[data-s="4"] .sv div{background:#FFF4F7;border-color:#D8003E;border-radius:14px;color:#1A0B10}
+.mock[data-s="3"] .fo,.mock[data-s="4"] .fo{display:block}
+.mock[data-s="3"] .fo b,.mock[data-s="4"] .fo b{background:#D8003E;color:#fff;border-radius:999px}
+.mock[data-s="3"] .fo div,.mock[data-s="4"] .fo div{border-radius:10px}
+.mock[data-s="4"] .ok{display:block;color:#3b7a2b}
+.stp{display:grid;gap:8px}
+.stp button{text-align:start;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:10px 14px;font-size:14.5px}
+.stp button b{display:block}
+.stp button.on{border-color:var(--flower);background:#FFE8EF}
+.checks{display:grid;gap:8px;margin-top:10px}
+.checks label{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:10px 14px;font-weight:500;cursor:pointer;font-size:15px}
+.checks input{width:20px;height:20px;margin-top:4px;accent-color:var(--flower);flex:none}
+.checks label.done{border-color:var(--stem);background:#FBE3EA}
+.bar{height:8px;background:var(--rule);border-radius:99px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:var(--flower);transition:width .3s}
+.cmp{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px;background:var(--paper);border-radius:14px;overflow:hidden}
+.cmp th,.cmp td{padding:9px 12px;border-bottom:1px solid var(--rule);text-align:start}
+.cmp th{background:var(--ink);color:var(--bg);font-weight:600}
+
+.fcols .card{margin-bottom:10px}.fcols .card h3{font-size:17px}.fcols .card p{font-size:14px}
+.ptag{display:inline-block;font-size:12px;background:var(--flower);color:#fff;border-radius:999px;padding:2px 12px;margin-bottom:8px;width:max-content}
+.fcols .prompt p{color:var(--bg);font-size:14px}.fcols .prompt{padding:10px 14px}.fsteps{list-style:arabic-indic;margin:0 0 6px;padding-inline-start:22px;font-size:14.5px;line-height:1.9;color:#33202A}
+@media (max-width:860px){.cols,.pv,.tocg,.roles,.fm{grid-template-columns:1fr}.stage{min-height:340px}.sl{padding-inline:16px}.secname{display:none}.nav .pill span{display:none}}
+@media (prefers-reduced-motion:reduce){.sl{transition:none}}
+
+/* ---------- crimson motion look ---------- */
+html,body{background:#D8003E}
+#bgv{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% center;z-index:0;background:#D8003E}
+.bar-top,.nav,#deck{position:relative;z-index:2}
+.bar-top,.nav{position:fixed}
+#deck{position:fixed;inset:0;z-index:2}
+.nav{background:linear-gradient(transparent,rgba(160,0,40,.55) 60%)}
+#bgv{transition:opacity .6s}body.inner #bgv{opacity:.85}
+.sl h2,.sl .eyebrow,.sl .lead,.sl .info>p,.sl .note,.sl>.wrap>p{color:#fff}
+.sl h2 em{color:#FFE2A8;font-style:normal}
+.sl .eyebrow{color:rgba(255,255,255,.85)}
+.card,.role,.stage,.it,.tocg button,.term,.cmp{box-shadow:0 10px 30px rgba(120,0,30,.22)}
+.stage{background:linear-gradient(#FFF4F7,#FFE0EA)}
+#hero{cursor:default;background:transparent}
+.kicker{color:#fff;background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.45);backdrop-filter:blur(6px)}
+.hero-title{position:absolute;left:5vw;bottom:calc(11vh + var(--safe-b));max-width:46vw;color:#fff;display:flex;flex-direction:column;gap:8px;align-items:flex-start;opacity:0;animation:ht 1s 1.6s forwards}
+.hero-title h1{font-family:"Amiri",serif;font-size:clamp(56px,9vw,128px);line-height:1;text-shadow:0 6px 30px rgba(110,0,30,.35)}
+.hero-title p{font-size:clamp(16px,2vw,24px);color:#FFE2A8}
+.hero-title small{font-size:13px;opacity:.85}
+@keyframes ht{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:860px){#bgv{object-position:84% center}.hero-title{left:5vw;right:5vw;max-width:none;bottom:calc(16vh + var(--safe-b))}}
+@media (prefers-reduced-motion:reduce){.hero-title{animation:none;opacity:1}}
+.prog{background:rgba(255,255,255,.28)}.prog i{background:#FFE2A8}
+.hero-title p,.hero-title small{text-shadow:0 2px 14px rgba(110,0,30,.9),0 0 3px rgba(110,0,30,.7)}
+@media (max-width:860px){.hero-title{bottom:calc(9vh + var(--safe-b))}.hero-title p{color:#fff}}
+.fsteps{background:rgba(255,244,247,.96);border-radius:18px;padding:14px 40px 14px 18px;box-shadow:0 10px 30px rgba(120,0,30,.22)}
+.ptag{background:#1A0B10;color:#FFE2A8}
+.hero-bio{margin-top:10px;display:flex;flex-direction:column;gap:2px;font-size:14px;line-height:1.7;background:rgba(120,0,30,.42);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:10px 16px;backdrop-filter:blur(8px);text-shadow:none}
+.hero-bio b{color:#FFE2A8;font-size:15px}
+/* ===== المرحلة المتوسطة: موشن جرافيك ===== */
+.rv{opacity:0;transform:translateY(16px)}
+.sl.on .rv{animation:rvin .7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i,0)*.09s + .12s)}
+@keyframes rvin{to{opacity:1;transform:none}}
+.hero-title{max-width:56vw}.hero-title h1{font-size:clamp(34px,5.6vw,80px);line-height:1.18}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0}
+.stat{background:rgba(255,244,247,.14);border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:14px;text-align:center;color:#fff;backdrop-filter:blur(6px)}
+.stat b{display:block;font-family:"Amiri",serif;font-size:clamp(34px,5vw,54px);line-height:1.1;color:#FFE2A8}
+.stat span{font-size:14px}
+.vis{background:linear-gradient(#FFF4F7,#FFE0EA);border-radius:22px;padding:14px;box-shadow:0 10px 30px rgba(120,0,30,.22);display:flex;align-items:center;justify-content:center}
+.vis svg{width:100%;height:auto;max-height:340px}
+.dsh{animation:dsh 1s linear infinite}@keyframes dsh{to{stroke-dashoffset:-24}}
+.pls circle,.nd{animation:pu 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.pls circle:nth-child(2){animation-delay:.25s}.pls circle:nth-child(3){animation-delay:.5s}
+@keyframes pu{50%{transform:scale(1.5);opacity:.65}}
+.nd{fill:#D8003E}
+.ln{stroke:#D8003E;stroke-opacity:.16;stroke-width:1.2}.ln.act{stroke-opacity:.85;stroke-dasharray:5 6;animation:dsh 1.1s linear infinite}
+.tipline{color:#FFE2A8;font-size:20px;font-weight:700;text-align:center;margin-top:12px}
+.ul{margin:6px 0 0;padding-inline-start:20px;line-height:1.9;font-size:15px;color:#33202A}
+.tl{display:flex;gap:8px}.tseg{background:#fff;border-radius:16px;padding:12px 12px 16px;position:relative;overflow:hidden;box-shadow:0 10px 30px rgba(120,0,30,.22);min-width:0}
+.tb{display:flex;align-items:baseline;gap:6px;margin-bottom:4px}.tb b{font-family:"Amiri",serif;font-size:30px;color:#D8003E}.tb span{font-size:12px;color:#7A3F52}
+.tseg p{font-size:13.5px;color:#33202A;line-height:1.6}
+.tseg::after{content:"";position:absolute;inset-inline:0;bottom:0;height:6px;background:#D8003E;transform-origin:right;transform:scaleX(0)}
+.sl.on .tseg::after{animation:grow 1s forwards;animation-delay:calc(var(--i)*.9s + .6s)}
+@keyframes grow{to{transform:scaleX(1)}}
+.subpanel{display:grid;gap:10px;grid-template-columns:1fr 1fr}.subpanel .prompt{grid-column:1/-1}
+.game,.quizbox{background:rgba(255,244,247,.96);border-radius:22px;padding:18px;color:#1A0B10;box-shadow:0 10px 30px rgba(120,0,30,.22)}
+.game .gq,.quizbox .lead{font-size:19px;font-weight:600;margin-bottom:10px;color:#1A0B10;max-width:none}
+.gf{margin-top:10px;font-size:15px;padding:10px 14px;border-radius:12px}.gf.ok{background:#FBE3EA;color:#1A0B10}.gf.no{background:#FFD3E0;color:#1A0B10}
+.gsc{font-size:13px;color:#7A3F52;margin-bottom:6px}
+.gbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quizbox .big{color:#1A0B10}
+.chk label{display:block;padding:6px 0;font-size:15px;color:#1A0B10}.chk input{margin-inline-end:8px;accent-color:#D8003E}
+.bar{height:8px;background:rgba(26,11,16,.14);border-radius:99px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;width:0;background:#D8003E;transition:width .3s}
+.endbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+/* المقاطع التعليمية */
+.clip{background:rgba(255,244,247,.96);border-radius:22px;padding:12px;box-shadow:0 10px 30px rgba(120,0,30,.22)}
+.ctag{font-size:12px;font-weight:700;color:#D8003E;margin:0 4px 8px}
+.cv{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#8A0026;min-height:200px}
+.cbg{position:absolute;inset:-40%;background:conic-gradient(from 0deg,#D8003E,#FF4F7F,#8A0026,#FF4F7F,#D8003E);filter:blur(46px);animation:spin 14s linear infinite;opacity:.9}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cstage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:14px;color:#fff;text-align:center}
+.cidle{display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer}.cidle p{font-size:15px;font-weight:600}
+.cplayic{width:64px;height:64px;stroke:#FFE2A8;fill:none;stroke-width:1.4;animation:pu 2s infinite}.cplayic path{fill:#FFE2A8;stroke:none}
+.cs{display:flex;flex-direction:column;align-items:center;gap:10px;animation:csin .5s both}
+.cicon{width:78px;height:78px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;animation:popin .6s both}
+.cicon svg{width:44px;height:44px;stroke:#FFE2A8;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cicon svg *{stroke-dasharray:1;stroke-dashoffset:1;animation:drw 1.2s .2s forwards}
+.cs h4{font-family:"Amiri",serif;font-size:clamp(22px,3.4vw,34px);line-height:1.2}
+.cs ul{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:clamp(13px,1.7vw,17px);margin:0;padding:0}
+.cs li{opacity:0;animation:rvin .6s forwards;animation-delay:calc(var(--i)*.9s + .5s)}
+@keyframes csin{from{opacity:0;transform:scale(.96)}}
+@keyframes popin{from{transform:scale(0)}60%{transform:scale(1.15)}}
+@keyframes drw{to{stroke-dashoffset:0}}
+.cbar{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.cplay,.cnar{border:0;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;background:#1A0B10;color:#fff;cursor:pointer}.cnar{background:#FFE0EA;color:#1A0B10}.cnar.on{background:#D8003E;color:#fff}
+.cpr{flex:1;min-width:80px;height:6px;border-radius:99px;background:rgba(26,11,16,.15);overflow:hidden}.cpr b{display:block;height:100%;width:0;background:#D8003E}
+.ctime{font-size:12px;color:#7A3F52}
+@media (max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.tl{flex-direction:column}.subpanel{grid-template-columns:1fr}.hero-title{max-width:none}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.sl.on .rv,.cbg,.dsh,.nd,.pls circle,.ln.act{animation:none}.tseg::after{transform:none}}
+</style>
+<link rel="stylesheet" href="../deck-ui.css?v=2">
+</head>
+<body>
+<video id="bgv" src="../bg-loop.mp4" poster="../bg-poster.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
+<div class="bar-top"><a class="brand" href="../../" aria-label="الرجوع للتسجيل"><img src="../../logo.png" alt="شعار helah_projects"></a><div style="display:flex;gap:8px;align-items:center"><span class="secname" id="secname"></span><span class="cnt mono" id="cnt"></span><button class="ibtn" id="fs" aria-label="ملء الشاشة">⛶</button></div></div>
+<main id="deck">
+
+<section class="sl hero-sl on" id="m-cover" data-sec="الغلاف"><div id="hero">
+<div class="hero-top"><span class="kicker">عرض مستقل · المرحلة المتوسطة · بنات</span></div>
+<div class="hero-title"><h1>الذكاء الاصطناعي في البيئة التعليمية</h1><p>دليل للمعلمة: نفهمه، نوظّفه، ونضبطه</p><small class="mono">٢٥ شريحة · مقاطع تعليمية · مؤثرات صوتية · الأسهم للتنقل</small>
+<div class="hero-bio"><b>عن المدربة</b><span>هيله فهد · مدربة معتمدة (شهادة معتمدة في تدريب المتدربين)</span><span>مصممة جرافيك برخصة من الإعلام · خبرة ٥ سنوات</span><span class="mono">helah_projects</span></div></div>
+</div></section>
+
+<section class="sl" id="m-intro" data-sec="المقدمة"><div class="wrap">
+<div class="eyebrow mono rv">المقدمة</div>
+<h2 class="rv" style="--i:0">لماذا هذا <em>العرض</em>؟</h2>
+<p class="lead rv" style="--i:1">طالبات المرحلة المتوسطة يستخدمن التقنية يوميًا، والذكاء الاصطناعي صار جزءًا من بيئتهن. دورنا أن نقودهن لاستخدامه بوعي وأمان بدل تركهن يكتشفنه وحدهن.</p>
+<div class="stats">
+<div class="stat rv" style="--i:2"><b data-count="5">٥</b><span>أقسام</span></div>
+<div class="stat rv" style="--i:3"><b data-count="25">٢٥</b><span>شريحة</span></div>
+<div class="stat rv" style="--i:4"><b data-count="5">٥</b><span>مقاطع تعليمية</span></div>
+<div class="stat rv" style="--i:5"><b data-count="45">٤٥</b><span>دقيقة حصة جاهزة</span></div></div>
+<div class="grid g3"><div class="card rv" style="--i:6"><h3>لمن؟</h3><p>معلمات ومشرفات ومدربات المرحلة المتوسطة للبنات.</p></div><div class="card rv" style="--i:7"><h3>ماذا نتعلم؟</h3><p>نفهم الذكاء الاصطناعي، ونوظّفه في الدروس، ونضع ضوابط الاستخدام الآمن.</p></div><div class="card rv" style="--i:8"><h3>ماذا تخرجين به؟</h3><p>خطة حصة جاهزة، وأدوات تبنينها لموادك، وطلبات تنسخينها وتجرّبينها.</p></div></div>
+</div></section>
+
+<section class="sl" id="m-toc" data-sec="قائمة المحتوى"><div class="wrap">
+<div class="eyebrow mono rv">قائمة المحتوى</div>
+<h2 class="rv" style="--i:0">قائمة <em>المحتوى</em></h2>
+<p class="lead rv" style="--i:1">اضغطي على أي قسم للانتقال إليه، أو اضغطي «التالي» لنبدأ بالترتيب. في كل قسم مقطع تعليمي متحرك.</p>
+<div class="tocg"><button class="rv" style="--i:2" data-go="a1"><b>١</b><span>فهم الذكاء الاصطناعي<small>الشرائح ٤–٧ · ما هو وكيف يتعلم وحدوده</small></span></button><button class="rv" style="--i:3" data-go="b1"><b>٢</b><span>البيئة التعليمية<small>الشرائح ٨–١١ · الفرص ودور المعلمة والمهارات</small></span></button><button class="rv" style="--i:4" data-go="c1"><b>٣</b><span>تطبيقات داخل الفصل<small>الشرائح ١٢–١٤ · أدوات موادك ومشاريع إبداعية</small></span></button><button class="rv" style="--i:5" data-go="d1"><b>٤</b><span>الضوابط والأخلاقيات<small>الشرائح ١٥–١٨ · الخصوصية والنزاهة والعمر</small></span></button><button class="rv" style="--i:6" data-go="e1"><b>٥</b><span>التطبيق العملي<small>الشرائح ١٩–٢٢ · حصة ٤٥ دقيقة وبناء الأداة</small></span></button><button class="rv" style="--i:7" data-go="m-sum"><b>٦</b><span>الخلاصة والاختبار والختام<small>الشرائح ٢٣–٢٥</small></span></button></div>
+</div></section>
+
+<section class="sl" id="a1" data-sec="القسم ١ · فهم الذكاء الاصطناعي"><div class="wrap">
+<div class="eyebrow mono rv">القسم ١ · فهم الذكاء الاصطناعي · ١ من ٤</div>
+<h2 class="rv" style="--i:0">ما هو <em>الذكاء الاصطناعي</em>؟</h2>
+<p class="lead rv" style="--i:1">برامج حاسوبية تتعلم من أمثلة كثيرة فتؤدي مهام تحتاج عادة إلى ذكاء بشري: فهم الكلام، الترجمة، التعرف على الصور، وكتابة النصوص.</p>
+<div class="cols"><div class="vis rv" style="--i:2"><svg viewBox="0 0 420 200" role="img" aria-label="مدخل ثم نموذج ثم مخرج">
+<defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#FFC2D4"/><stop offset="1" stop-color="#FFE2A8"/></linearGradient></defs>
+<rect x="10" y="60" width="100" height="80" rx="16" fill="#fff" stroke="#D8003E" stroke-width="2"/><text x="60" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#1A0B10">المدخل</text><text x="60" y="118" text-anchor="middle" font-size="11" fill="#7A3F52">سؤال أو صورة</text>
+<rect x="160" y="40" width="100" height="120" rx="20" fill="#D8003E"/><text x="210" y="92" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">النموذج</text><text x="210" y="115" text-anchor="middle" font-size="11" fill="#FFD3E0">تعلّم من أمثلة</text>
+<g class="pls"><circle cx="190" cy="132" r="4" fill="#FFE2A8"/><circle cx="210" cy="140" r="4" fill="#FFE2A8"/><circle cx="230" cy="132" r="4" fill="#FFE2A8"/></g>
+<rect x="310" y="60" width="100" height="80" rx="16" fill="#fff" stroke="#D8003E" stroke-width="2"/><text x="360" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#1A0B10">المخرج</text><text x="360" y="118" text-anchor="middle" font-size="11" fill="#7A3F52">جواب مقترح</text>
+<path d="M110 100H160M260 100H310" stroke="#B8862B" stroke-width="3" stroke-dasharray="6 6" class="dsh"/>
+<circle r="7" fill="#FFB400"><animateMotion dur="3s" repeatCount="indefinite" path="M110 100H160 M160 100H260 M260 100H310" keyPoints="0;.2;.8;1" keyTimes="0;.25;.75;1" calcMode="linear"/></circle>
+</svg></div><div class="info"><div class="card rv" style="--i:3"><h3>أين نراه حولنا؟</h3><p>التعرف على الصوت، الترجمة الفورية، اقتراحات المشاهدة، التصحيح الإملائي، الخرائط والمساعدات الذكية.</p></div><div class="card rv" style="--i:4"><h3>ما الذي يجعله «ذكيًا»؟</h3><p>قدرته على التقاط أنماط من بيانات كثيرة وتوقع الجواب الأنسب، لا أنه يفهم كما نفهم.</p></div><div class="card rv" style="--i:5"><h3>كيف نسميه للطالبات؟</h3><p>«أداة ذكية تساعدنا على التفكير»، وليس «عقلًا يفكر بدلًا عنا».</p></div></div></div>
+</div></section>
+
+<section class="sl" id="a2" data-sec="القسم ١ · فهم الذكاء الاصطناعي"><div class="wrap">
+<div class="eyebrow mono rv">القسم ١ · فهم الذكاء الاصطناعي · ٢ من ٤</div>
+<h2 class="rv" style="--i:0">كيف <em>يتعلم</em>؟</h2>
+<p class="lead rv" style="--i:1">تخيّلي شبكة من العقد المتصلة: تمرّ المعلومة من طبقة إلى أخرى حتى يخرج الجواب. كل خط نشط يمثل ارتباطًا تعلّمته الشبكة من الأمثلة.</p>
+<div class="cols"><div class="vis rv" style="--i:2"><svg id="net" viewBox="0 0 420 260" role="img" aria-label="شبكة عصبية متحركة"></svg></div><div class="info"><div class="card rv" style="--i:3"><h3>١ يرى أمثلة كثيرة</h3><p>نصوص وصور وأصوات بالملايين.</p></div><div class="card rv" style="--i:4"><h3>٢ يلتقط الأنماط</h3><p>يتعلم ما يتكرر وما يرتبط ببعضه.</p></div><div class="card rv" style="--i:5"><h3>٣ يتوقع</h3><p>عند سؤاله يختار الجواب الأنسب بحسب ما تعلّم.</p></div></div></div>
+</div></section>
+
+<section class="sl" id="a3" data-sec="القسم ١ · فهم الذكاء الاصطناعي"><div class="wrap">
+<div class="eyebrow mono rv">القسم ١ · فهم الذكاء الاصطناعي · ٣ من ٤</div>
+<h2 class="rv" style="--i:0">حدوده: <em>يخطئ</em> ويبدو واثقًا</h2>
+<p class="lead rv" style="--i:1">معرفة الحدود جزء من الثقافة الرقمية. هذه أهم أربع نقاط نعلّمها للطالبات.</p>
+<div class="grid g2"><div class="card rv" style="--i:2"><h3>الهلوسة</h3><p>قد يختلق معلومة أو مصدرًا يبدو صحيحًا وهو غير موجود.</p></div><div class="card rv" style="--i:3"><h3>التحيّز</h3><p>يتأثر بالبيانات التي تعلّم منها، فقد تكون إجاباته غير متوازنة.</p></div><div class="card rv" style="--i:4"><h3>لا يعرف سياقك</h3><p>لا يعرف طالباتك ولا منهجك إلا إذا ذكرتِ له ذلك.</p></div><div class="card rv" style="--i:5"><h3>لا يفهم كالإنسان</h3><p>لا يشعر ولا يدرك العواقب، فالقرار التربوي يبقى لك.</p></div></div><p class="tipline rv" style="--i:7">القاعدة الذهبية: الأداة تقترح، والمعلمة تقرر.</p>
+</div></section>
+
+<section class="sl" id="a4" data-sec="القسم ١ · فهم الذكاء الاصطناعي"><div class="wrap">
+<div class="eyebrow mono rv">القسم ١ · فهم الذكاء الاصطناعي · ٤ من ٤</div>
+<h2 class="rv" style="--i:0">مقطع: كيف <em>يتعلم</em> ولماذا نتحقق؟</h2>
+
+<div class="cols"><div class="clip rv" data-clip="A" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ١</div>
+<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>الذكاء الاصطناعي في ٢٥ ثانية</p></div></div></div>
+<div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="قراءة صوتية للنص">🔈 قراءة</button><span class="ctime mono">٠:٢٥</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>تذكّري</h3><p>يتعلم من الأمثلة ويتوقع الأنسب، وقد يخطئ.</p></div><div class="card rv" style="--i:4"><h3>اسألي دائمًا</h3><p>من أين جاءت المعلومة؟ وهل تؤكدها مصادر أخرى؟</p></div></div></div>
+</div></section>
+
+<section class="sl" id="b1" data-sec="القسم ٢ · البيئة التعليمية"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٢ · البيئة التعليمية · ١ من ٤</div>
+<h2 class="rv" style="--i:0">الفرص <em>والتحديات</em></h2>
+<p class="lead rv" style="--i:1">الذكاء الاصطناعي يخدم التعليم حين يُستخدم بإشراف وبهدف تربوي واضح.</p>
+<div class="grid g2"><div class="card rv" style="--i:2"><h3 style="color:#0b7a4b">الفرص</h3><ul class="ul"><li>تنويع طرق الشرح: مثال، قصة، جدول.</li><li>تغذية راجعة فورية على التدريبات.</li><li>توفير وقت التحضير للمعلمة.</li><li>أنشطة تناسب وتيرة كل طالبة.</li></ul></div><div class="card rv" style="--i:3"><h3 style="color:#D8003E">التحديات</h3><ul class="ul"><li>معلومات غير دقيقة تحتاج مراجعة.</li><li>الاعتماد الزائد وضعف التفكير المستقل.</li><li>خصوصية بيانات الطالبات.</li><li>فروق الإتاحة بين الطالبات.</li></ul></div></div>
+</div></section>
+
+<section class="sl" id="b2" data-sec="القسم ٢ · البيئة التعليمية"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٢ · البيئة التعليمية · ٢ من ٤</div>
+<h2 class="rv" style="--i:0">دور المعلمة: <em>قائدة</em> الأداة</h2>
+<p class="lead rv" style="--i:1">الأداة لا تعمل وحدها في الفصل. دورة صغيرة تتكرر مع كل نشاط:</p>
+<div class="cols"><div class="vis rv" style="--i:2"><svg viewBox="0 0 320 300" role="img" aria-label="دورة دور المعلمة">
+<circle cx="160" cy="150" r="95" fill="none" stroke="#FFC2D4" stroke-width="4" stroke-dasharray="3 9"/>
+<text x="160" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#1A0B10">المعلمة</text><text x="160" y="168" text-anchor="middle" font-size="12" fill="#7A3F52">القائدة</text>
+<g><circle cx="160" cy="48" r="34" fill="#D8003E"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="0s" repeatCount="indefinite"/></circle><text x="160" y="52" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تصمّمين الهدف</text></g><g><circle cx="255" cy="150" r="34" fill="#D8003E"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="2s" repeatCount="indefinite"/></circle><text x="255" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تختارين الأداة</text></g><g><circle cx="160" cy="252" r="34" fill="#D8003E"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="4s" repeatCount="indefinite"/></circle><text x="160" y="256" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تراجعين المخرج</text></g><g><circle cx="65" cy="150" r="34" fill="#D8003E"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="6s" repeatCount="indefinite"/></circle><text x="65" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تقيّمين الفهم</text></g></svg></div><div class="info"><div class="card rv" style="--i:3"><h3>تصمّمين الهدف</h3><p>ماذا أريد أن تتعلم الطالبة؟ هذا يسبق أي أداة.</p></div><div class="card rv" style="--i:4"><h3>تختارين الأداة</h3><p>هل الأداة مناسبة للعمر والدرس؟</p></div><div class="card rv" style="--i:5"><h3>تراجعين المخرج</h3><p>دقة المعلومة، سلامة اللغة، ومناسبة المحتوى.</p></div><div class="card rv" style="--i:6"><h3>تقيّمين الفهم</h3><p>هل شرحت الطالبة بكلماتها؟ هذا هو المعيار.</p></div></div></div>
+</div></section>
+
+<section class="sl" id="b3" data-sec="القسم ٢ · البيئة التعليمية"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٢ · البيئة التعليمية · ٣ من ٤</div>
+<h2 class="rv" style="--i:0">مهارات طالبة <em>اليوم</em></h2>
+<p class="lead rv" style="--i:1">هذه المهارات تحمي الطالبة وتجعل الذكاء الاصطناعي في خدمتها:</p>
+<div class="grid g3"><div class="card rv" style="--i:2"><h3>التفكير الناقد</h3><p>تسأل: هل هذا صحيح؟ ولماذا؟</p></div><div class="card rv" style="--i:3"><h3>صياغة السؤال</h3><p>تحوّل الفضول إلى سؤال واضح.</p></div><div class="card rv" style="--i:4"><h3>التحقق من المصادر</h3><p>تقارن الإجابة بالكتاب ومصدر موثوق.</p></div><div class="card rv" style="--i:5"><h3>الإبداع</h3><p>تضيف فكرتها الخاصة بدل نسخ الجاهز.</p></div><div class="card rv" style="--i:6"><h3>التعاون</h3><p>تناقش وتشارك زميلاتها نتائجها.</p></div><div class="card rv" style="--i:7"><h3>المسؤولية الرقمية</h3><p>تحمي بياناتها وتحترم الآخرين.</p></div></div>
+</div></section>
+
+<section class="sl" id="b4" data-sec="القسم ٢ · البيئة التعليمية"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٢ · البيئة التعليمية · ٤ من ٤</div>
+<h2 class="rv" style="--i:0">مقطع: كيف أكتب <em>طلبًا</em> جيدًا؟</h2>
+
+<div class="cols"><div class="clip rv" data-clip="B" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ٢</div>
+<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>أربعة عناصر لطلب واضح</p></div></div></div>
+<div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="قراءة صوتية للنص">🔈 قراءة</button><span class="ctime mono">٠:٢٥</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>طلب ضعيف</h3><p>اشرحي الكسور.</p></div><div class="prompt rv" style="--i:4"><small>طلب جيد</small><p>اشرحي الكسور لطالبة في الصف الأول المتوسط بمثالين من الحياة اليومية، ثم اسأليني ثلاثة أسئلة تدريب واحدًا واحدًا، بلغة بسيطة.</p><button class="copy" data-cp>نسخ</button></div></div></div>
+</div></section>
+
+<section class="sl" id="c1" data-sec="القسم ٣ · تطبيقات داخل الفصل"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٣ · تطبيقات داخل الفصل · ١ من ٣</div>
+<h2 class="rv" style="--i:0">أدوات <em>موادك</em></h2>
+<p class="lead rv" style="--i:1">اختاري المادة لترين فكرة الأداة وكيف تُستخدم والطلب الجاهز لبنائها بكلود كود.</p>
+<div class="tabs rv" style="--i:2" id="subTabs"><button class="tab on" data-sub="0">اللغة العربية</button><button class="tab" data-sub="1">العلوم</button><button class="tab" data-sub="2">الرياضيات</button><button class="tab" data-sub="3">اللغة الإنجليزية</button></div><div class="subpanel rv" style="--i:3" id="subPanel"></div>
+</div></section>
+
+<section class="sl" id="c2" data-sec="القسم ٣ · تطبيقات داخل الفصل"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٣ · تطبيقات داخل الفصل · ٢ من ٣</div>
+<h2 class="rv" style="--i:0">مشاريع <em>إبداعية</em></h2>
+<p class="lead rv" style="--i:1">أفكار تصلح لأنشطة المجموعات والمشاريع الصفية:</p>
+<div class="grid g3"><div class="card rv" style="--i:2"><h3>معرض مشاريع الصف</h3><p>صفحة تعرض أعمال الطالبات بأسماء تجريبية.</p></div><div class="card rv" style="--i:3"><h3>مدونة الصف</h3><p>تكتب الطالبات مقالات قصيرة وتراجعها المعلمة.</p></div><div class="card rv" style="--i:4"><h3>كتاب إلكتروني تفاعلي</h3><p>قصص أو ملخصات دروس بصور ورسوم.</p></div><div class="card rv" style="--i:5"><h3>خريطة مفاهيم</h3><p>ربط مفاهيم الدرس بشكل بصري.</p></div><div class="card rv" style="--i:6"><h3>دليل الموهوبة</h3><p>مشروع للطالبات الموهوبات يعرض اهتماماتهن.</p></div><div class="card rv" style="--i:7"><h3>مسابقة معلومات</h3><p>أسئلة تفاعلية لمراجعة الوحدة قبل الاختبار.</p></div></div>
+</div></section>
+
+<section class="sl" id="c3" data-sec="القسم ٣ · تطبيقات داخل الفصل"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٣ · تطبيقات داخل الفصل · ٣ من ٣</div>
+<h2 class="rv" style="--i:0">مقطع: من الفكرة إلى <em>أداة</em> في الفصل</h2>
+
+<div class="cols"><div class="clip rv" data-clip="C" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ٣</div>
+<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>خمس خطوات من فكرتك إلى الشاشة</p></div></div></div>
+<div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="قراءة صوتية للنص">🔈 قراءة</button><span class="ctime mono">٠:٢٥</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>ابدئي صغيرة</h3><p>أداة واحدة لدرس واحد ثم وسّعي.</p></div><div class="card rv" style="--i:4"><h3>جرّبي قبل العرض</h3><p>افتحي الأداة بنفسك وتأكدي من الدقة والوضوح.</p></div><div class="card rv" style="--i:5"><h3>احتفظي بنسخة</h3><p>الأداة ملف يمكن إعادة استخدامه كل فصل.</p></div></div></div>
+</div></section>
+
+<section class="sl" id="d1" data-sec="القسم ٤ · الضوابط والأخلاقيات"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٤ · الضوابط والأخلاقيات · ١ من ٤</div>
+<h2 class="rv" style="--i:0">حماية <em>الخصوصية</em></h2>
+<p class="lead rv" style="--i:1">قاعدة بسيطة تحمي الطالبات: لا بيانات حقيقية في أي أداة.</p>
+<div class="grid g2"><div class="card rv" style="--i:2"><h3 style="color:#D8003E">لا أُدخل أبدًا</h3><ul class="ul"><li>أسماء الطالبات وصورهن.</li><li>الدرجات والملفات الشخصية.</li><li>أرقام الجوالات والعناوين.</li><li>بيانات الأسر.</li></ul></div><div class="card rv" style="--i:3"><h3 style="color:#0b7a4b">أستخدم بدلًا من ذلك</h3><ul class="ul"><li>أسماء تجريبية (طالبة ١، طالبة ٢).</li><li>أمثلة عامة من المنهج.</li><li>بيانات مجهولة الهوية.</li><li>وصفًا عامًا للموقف دون تفاصيل.</li></ul></div></div>
+</div></section>
+
+<section class="sl" id="d2" data-sec="القسم ٤ · الضوابط والأخلاقيات"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٤ · الضوابط والأخلاقيات · ٢ من ٤</div>
+<h2 class="rv" style="--i:0">لعبة: استخدام <em>مسؤول</em> أم لا؟</h2>
+<p class="lead rv" style="--i:1">اقرئي الموقف واختاري. تنفع هذه اللعبة نشاطًا قصيرًا مع الطالبات.</p>
+<div class="game rv" style="--i:2" id="game"></div>
+</div></section>
+
+<section class="sl" id="d3" data-sec="القسم ٤ · الضوابط والأخلاقيات"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٤ · الضوابط والأخلاقيات · ٣ من ٤</div>
+<h2 class="rv" style="--i:0">العمر <em>والموافقات</em> والأنظمة</h2>
+<p class="lead rv" style="--i:1">نقاط تنظيمية أساسية. راجعي أنظمة المدرسة وإدارة التعليم قبل التطبيق.</p>
+<div class="grid g2"><div class="card rv" style="--i:2"><h3>الحسابات للبالغين</h3><p>بحسب شروط الخدمة الحالية لأدوات مثل كلود، الحسابات مخصصة للبالغين. راجعي الشروط وقت التطبيق.</p></div><div class="card rv" style="--i:3"><h3>المعلمة تشغّل</h3><p>تتولى المعلمة التشغيل، وتقدّم للطالبات النتائج الجاهزة أو أنشطة مبنية عليها.</p></div><div class="card rv" style="--i:4"><h3>الالتزام بالأنظمة</h3><p>اتبعي أنظمة وزارة التعليم وسياسة مدرستك في استخدام التقنية.</p></div><div class="card rv" style="--i:5"><h3>الموافقات</h3><p>احصلي على موافقة ولي الأمر والإدارة عند الحاجة وفق الأنظمة.</p></div></div>
+</div></section>
+
+<section class="sl" id="d4" data-sec="القسم ٤ · الضوابط والأخلاقيات"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٤ · الضوابط والأخلاقيات · ٤ من ٤</div>
+<h2 class="rv" style="--i:0">مقطع: أربعة أسئلة <em>قبل أن أثق</em></h2>
+
+<div class="cols"><div class="clip rv" data-clip="D" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ٤</div>
+<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>قاعدة التحقق في ٢٥ ثانية</p></div></div></div>
+<div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="قراءة صوتية للنص">🔈 قراءة</button><span class="ctime mono">٠:٢٥</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>من قال؟</h3><p>هل للمعلومة مصدر معروف؟</p></div><div class="card rv" style="--i:4"><h3>هل تؤكدها مصادر أخرى؟</h3><p>قارني بالكتاب ومصدر موثوق.</p></div><div class="card rv" style="--i:5"><h3>هل تناسب عمري وقيمنا؟</h3><p>المحتوى يخضع لمراجعة المعلمة.</p></div><div class="card rv" style="--i:6"><h3>هل خصوصيتي محفوظة؟</h3><p>لا بيانات شخصية في الطلب.</p></div></div></div>
+</div></section>
+
+<section class="sl" id="e1" data-sec="القسم ٥ · التطبيق العملي"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٥ · التطبيق العملي · ١ من ٤</div>
+<h2 class="rv" style="--i:0">خطة حصة <em>٤٥ دقيقة</em></h2>
+<p class="lead rv" style="--i:1">تُعدّ المعلمة الأداة قبل الحصة، وتنفّذ الطالبات النشاط بإشرافها.</p>
+<div class="tlw rv" style="--i:2"><div class="tl"><div class="tseg" style="flex:5;--i:0"><div class="tb"><b>٥</b><span>دقائق</span></div><p>تمهيد بسؤال مفتوح</p></div><div class="tseg" style="flex:15;--i:1"><div class="tb"><b>١٥</b><span>دقائق</span></div><p>تجربة الأداة في مجموعات</p></div><div class="tseg" style="flex:15;--i:2"><div class="tb"><b>١٥</b><span>دقائق</span></div><p>مناقشة: ما الصحيح؟ وما يحتاج تحققًا؟</p></div><div class="tseg" style="flex:10;--i:3"><div class="tb"><b>١٠</b><span>دقائق</span></div><p>ختام وتقييم قصير</p></div></div></div><div class="card rv" style="--i:7"><h3>قبل الحصة</h3><p>تبني المعلمة أداة الدرس بكلود كود، وتراجعها، وتجهّز سؤال التمهيد وسؤال التقييم.</p></div>
+</div></section>
+
+<section class="sl" id="e2" data-sec="القسم ٥ · التطبيق العملي"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٥ · التطبيق العملي · ٢ من ٤</div>
+<h2 class="rv" style="--i:0">ابني الأداة <em>بكلود كود</em></h2>
+<p class="lead rv" style="--i:1">ثلاثة طلبات جاهزة. انسخي وجرّبي، ثم عدّلي بما يناسب درسك.</p>
+<div class="cols fcols"><div class="info"><div class="ptag rv">الخطوات</div><ol class="fsteps rv" style="--i:2"><li>افتحي مجلدًا جديدًا باسم الدرس وشغّلي كلود كود فيه.</li><li>الصقي الطلب واطلبي الخطة أولًا.</li><li>جرّبي الصفحة وراجعي الدقة واللغة.</li><li>اعرضيها على شاشة الفصل أو أرسلي الرابط.</li></ol></div><div class="info"><div class="ptag rv">طلبات للنسخ</div><div class="prompt rv" style="--i:4"><small>طلب ١</small><p>سوّي لي صفحة اختبار تفاعلي من ١٠ أسئلة في درس الأساليب البلاغية للمرحلة المتوسطة، مع شرح مختصر بعد كل إجابة وبألوان هادئة وخط كبير للعرض على الشاشة.</p><button class="copy" data-cp>نسخ</button></div><div class="prompt rv" style="--i:5"><small>طلب ٢</small><p>سوّي لي صفحة تجربة علمية مبسّطة عن الدورة المائية فيها مخطط تفاعلي تضغط الطالبة على كل مرحلة فيظهر شرحها وسؤال تفكير، بدون أي بيانات شخصية.</p><button class="copy" data-cp>نسخ</button></div><div class="prompt rv" style="--i:6"><small>طلب ٣</small><p>سوّي لي معرضًا إلكترونيًا لمشاريع الطالبات فيه بطاقات بأسماء تجريبية وعنوان ووصف ومكان لصورة المشروع، عربي من اليمين لليسار.</p><button class="copy" data-cp>نسخ</button></div></div></div>
+</div></section>
+
+<section class="sl" id="e3" data-sec="القسم ٥ · التطبيق العملي"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٥ · التطبيق العملي · ٣ من ٤</div>
+<h2 class="rv" style="--i:0">تنفيذ النشاط <em>والتقييم</em></h2>
+<p class="lead rv" style="--i:1">وزّعي الطالبات في مجموعات من ٣–٤، لكل واحدة دور: قارئة، ومسجّلة، ومدقّقة، وعارضة. ثم قيّمي بهذا الجدول:</p>
+<table class="cmp rv" style="--i:2"><tr><th>المعيار</th><th>متقدم</th><th>متوسط</th><th>يحتاج دعمًا</th></tr><tr><td>الفهم</td><td>تشرح بكلماتها</td><td>تشرح بمساعدة</td><td>تنقل دون فهم</td></tr><tr><td>التحقق</td><td>تذكر مصدرًا تحققت منه</td><td>تذكر مصدرًا</td><td>لا تتحقق</td></tr><tr><td>الإبداع</td><td>تضيف فكرتها</td><td>تعدّل قليلًا</td><td>تنقل كما هو</td></tr><tr><td>المسؤولية</td><td>تحمي بياناتها</td><td>تنتبه أحيانًا</td><td>تشارك بيانات</td></tr></table>
+</div></section>
+
+<section class="sl" id="e4" data-sec="القسم ٥ · التطبيق العملي"><div class="wrap">
+<div class="eyebrow mono rv">القسم ٥ · التطبيق العملي · ٤ من ٤</div>
+<h2 class="rv" style="--i:0">مقطع: حصة كاملة في <em>دقيقة</em></h2>
+
+<div class="cols"><div class="clip rv" data-clip="E" style="--i:2"><div class="ctag">مقطع تعليمي · القسم ٥</div>
+<div class="cv"><div class="cbg"></div><div class="cstage"><div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>من التحضير إلى التقييم</p></div></div></div>
+<div class="cbar"><button class="cplay" type="button">▶ تشغيل المقطع</button><i class="cpr"><b></b></i><button class="cnar" type="button" title="قراءة صوتية للنص">🔈 قراءة</button><span class="ctime mono">٠:٢٥</span></div></div><div class="info"><div class="card rv" style="--i:3"><h3>قائمة جاهزية الحصة</h3><div class="chk" id="chk"><label><input type="checkbox"> الأداة جُرّبت ومراجعة</label><label><input type="checkbox"> لا بيانات حقيقية فيها</label><label><input type="checkbox"> سؤال التمهيد جاهز</label><label><input type="checkbox"> جدول التقييم مطبوع</label></div><div class="bar"><i id="chkBar"></i></div></div></div></div>
+</div></section>
+
+<section class="sl" id="m-sum" data-sec="الخلاصة"><div class="wrap">
+<div class="eyebrow mono rv">الخلاصة</div>
+<h2 class="rv" style="--i:0">أهم ما <em>نحتفظ به</em></h2>
+
+<div class="grid g3"><div class="card rv" style="--i:1"><h3>نفهم الأداة</h3><p>تتعلم من أمثلة وتتوقع الأنسب، وقد تخطئ.</p></div><div class="card rv" style="--i:2"><h3>المعلمة قائدة</h3><p>الهدف والاختيار والمراجعة والتقييم بيدك.</p></div><div class="card rv" style="--i:3"><h3>نعلّم التحقق</h3><p>سؤال «من أين عرفتِ؟» عادة يومية.</p></div><div class="card rv" style="--i:4"><h3>نحمي الخصوصية</h3><p>لا بيانات حقيقية في الأدوات.</p></div><div class="card rv" style="--i:5"><h3>نلتزم بالأنظمة</h3><p>الحسابات والموافقات حسب الأنظمة والشروط.</p></div><div class="card rv" style="--i:6"><h3>نبدأ صغيرة</h3><p>أداة واحدة، حصة واحدة، ثم نوسّع.</p></div></div>
+</div></section>
+
+<section class="sl" id="m-quiz" data-sec="الخلاصة"><div class="wrap">
+<div class="eyebrow mono rv">اختبار قصير</div>
+<h2 class="rv" style="--i:0">اختبري <em>فهمك</em></h2>
+
+<div class="quizbox rv" id="quiz" style="--i:2"></div>
+</div></section>
+
+<section class="sl" id="m-end" data-sec="الختام"><div class="wrap" style="text-align:center;align-items:center">
+<div class="eyebrow mono rv">الختام</div>
+<h2 class="rv" style="--i:0">شكرًا لكِ، وبالتوفيق في <em>حصتك</em></h2>
+<p class="lead rv" style="--i:1;max-width:680px">ابدئي بأداة واحدة لدرس واحد، وراجعي كل مخرج بنفسك، وخلي الطالبة تفكر أولًا.</p>
+<div class="endbtns rv" style="--i:2"><a class="pill" href="../">عرض كلود كود الرئيسي</a><a class="pill ghost" href="../../#register" style="background:rgba(255,255,255,.18);color:#fff;border-color:#fff">التسجيل في الدورة</a><button class="pill ghost" id="again" style="background:rgba(255,255,255,.18);color:#fff;border-color:#fff">↻ العودة للغلاف</button></div>
+<p class="mono rv" style="--i:3;color:#fff;opacity:.85;margin-top:12px">المدربة هيله فهد · helah_projects</p>
+</div></section>
+
+</main>
+<div class="nav"><button class="pill ghost" id="prev">→ <span>السابق</span></button><div class="prog"><i id="pg"></i></div><button class="pill" id="next"><span>التالي</span> ←</button></div>
+<div class="toast" id="toast">تم النسخ ✓</div>
+<script>
+(function(){
+const $=(s,r)=>(r||document).querySelector(s),$$=(s,r)=>[...(r||document).querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const sl=$$('.sl');let cur=0;window.__slide=0;
+const sfx=n=>{const f=window.__sfx&&window.__sfx[n];if(f)f()};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+/* ---------- التنقل ---------- */
+function go(i){i=Math.max(0,Math.min(sl.length-1,i));
+ sl.forEach((s,k)=>s.classList.toggle('on',k===i));cur=i;window.__slide=i;document.body.classList.toggle('inner',i>0);
+ $('#cnt').textContent=AR(i+1)+' / '+AR(sl.length);$('#secname').textContent=sl[i].dataset.sec||'';$('#pg').style.width=((i+1)/sl.length*100)+'%';sl[i].scrollTop=0;
+ $('#prev').style.visibility=i?'visible':'hidden';$('#next').style.visibility=i<sl.length-1?'visible':'hidden';history.replaceState(null,'','#'+sl[i].id);
+ stopClips();counters(sl[i]);
+ if(sl[i].id==='m-quiz')rq();if(sl[i].id==='d2')gameInit();
+ if(window.__deck&&window.__deck.onChange)window.__deck.onChange(i)}
+function goId(id){const k=sl.findIndex(s=>s.id===id);if(k>=0)go(k)}
+window.__deck={go,goId,sl,get cur(){return cur}};
+$$('[data-go]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();goId(b.dataset.go)}));
+$('#next').onclick=()=>go(cur+1);$('#prev').onclick=()=>go(cur-1);
+$('#fs').onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen()};
+addEventListener('keydown',e=>{if(e.target&&(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA'))return;
+ if(e.key==='ArrowLeft'||e.key==='PageDown'){e.preventDefault();go(cur+1)}else if(e.key==='ArrowRight'||e.key==='PageUp'){e.preventDefault();go(cur-1)}
+ else if(e.key==='Home')go(0);else if(e.key==='End')go(sl.length-1)});
+let sx=0,sy=0;addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{if(e.target.closest&&e.target.closest('input,.cv'))return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>70&&Math.abs(dy)<50)go(dx<0?cur+1:cur-1)},{passive:true});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cp]');if(!b)return;const t=b.parentElement.querySelector('p').textContent;
+ (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{toast('تم النسخ ✓');sfx('pop')}).catch(()=>toast('انسخي النص يدويًا'))});
+$('#again').onclick=()=>go(0);
+/* ---------- عدّادات ---------- */
+function counters(s){$$('[data-count]',s).forEach(el=>{const n=+el.dataset.count,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1100);el.textContent=AR(Math.round(n*p));if(p<1)requestAnimationFrame(f)})(t0)})}
+/* ---------- شبكة عصبية متحركة ---------- */
+(function(){const svg=$('#net');if(!svg)return;const L=[3,5,5,2],X=[50,150,270,370],pos=L.map((n,li)=>Array.from({length:n},(_,k)=>[X[li],(k+1)*260/(n+1)]));
+ let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;let h='';
+ for(let a=0;a<L.length-1;a++)pos[a].forEach(p=>pos[a+1].forEach(q=>{h+=`<line class="ln${rnd()<.4?' act':''}" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" style="animation-delay:${(rnd()*1.2).toFixed(2)}s"/>`}));
+ pos.forEach((l,li)=>l.forEach(p=>{h+=`<circle class="nd" cx="${p[0]}" cy="${p[1]}" r="${li===3?11:9}" style="animation-delay:${(rnd()*2).toFixed(2)}s"/>`}));
+ h+='<text x="50" y="252" text-anchor="middle" font-size="12" fill="#7A3F52">مدخل</text><text x="210" y="252" text-anchor="middle" font-size="12" fill="#7A3F52">طبقات التعلّم</text><text x="370" y="252" text-anchor="middle" font-size="12" fill="#7A3F52">جواب</text>';svg.innerHTML=h})();
+/* ---------- أدوات المواد ---------- */
+const SUBJ=[
+ {i:'اختبار إعراب تفاعلي مع شرح بعد كل إجابة.',u:'تعرضه المعلمة على الشاشة وتناقش الإجابات مع الطالبات.',p:'سوّي لي صفحة اختبار تفاعلي من ١٠ أسئلة في الإعراب للمرحلة المتوسطة مع شرح مختصر بعد كل إجابة وخط كبير للعرض على الشاشة.'},
+ {i:'مخطط تفاعلي لدورة الماء يظهر شرح كل مرحلة عند الضغط.',u:'نشاط مجموعات: كل مجموعة تشرح مرحلة وتجيب عن سؤال التفكير.',p:'سوّي لي صفحة مخطط تفاعلي عن الدورة المائية، تضغط الطالبة على كل مرحلة فيظهر شرحها وسؤال تفكير، بدون أي بيانات شخصية.'},
+ {i:'مولّد تمارين متدرجة مع خطوات الحل عند الطلب.',u:'تدريب فردي ثم مقارنة الحلول مع المجموعة.',p:'سوّي لي صفحة تولّد تمارين في المعادلات من خطوة واحدة بثلاث مستويات صعوبة، وزر يظهر خطوات الحل، وزر طباعة.'},
+ {i:'بطاقات مفردات بمعنى عربي وجملة مثال ولعبة مطابقة.',u:'مراجعة سريعة في أول الحصة أو آخرها.',p:'سوّي لي بطاقات مفردات إنجليزية لوحدة دراسية فيها المعنى بالعربي وجملة مثال ولعبة مطابقة بسيطة.'}];
+function subj(k){$$('#subTabs .tab').forEach((b,i)=>b.classList.toggle('on',i===k));const d=SUBJ[k];
+ $('#subPanel').innerHTML=`<div class="card"><h3>فكرة الأداة</h3><p>${d.i}</p></div><div class="card"><h3>في الفصل</h3><p>${d.u}</p></div><div class="prompt"><small>الطلب الجاهز</small><p>${d.p}</p><button class="copy" data-cp>نسخ</button></div>`}
+$$('#subTabs .tab').forEach((b,k)=>b.onclick=()=>{subj(k);sfx('pop')});subj(0);
+/* ---------- لعبة ---------- */
+const GM=[['طلبتُ من الأداة شرح الدرس بمثال ثم سألتها أسئلة تدريب.',1,'ممتاز: استخدمتِ الأداة لتتعلمي وتتدربي.'],
+ ['نسخت إجابة الواجب كما هي وسلّمتها.',0,'هذا يستبدل تفكيرك بتفكير الأداة. الأفضل أن تشرحي بكلماتك.'],
+ ['عدّلت مسودتي بعد اقتراحات الأداة وكتبت ما استفدته منها.',1,'استخدام مسؤول: التفكير والتعديل منكِ والأداة مساعدة.'],
+ ['وثقتُ بمعلومة من الأداة دون مقارنتها بالكتاب.',0,'قد تخطئ الأداة، فلا بد من التحقق من مصدر آخر.'],
+ ['كتبت اسمي ورقم جوالي وصورتي في الطلب.',0,'لا نشارك بياناتنا الشخصية مع أي أداة.']];
+let gi=0,gs=0;
+function gameInit(){gi=0;gs=0;gr()}
+function gr(){const z=$('#game');if(gi>=GM.length){z.innerHTML=`<p class="big">نتيجتك: ${AR(gs)} من ${AR(GM.length)}${gs===GM.length?' — أحسنتِ':''}</p><button class="tab" id="gagain">↻ إعادة اللعبة</button>`;$('#gagain').onclick=gameInit;sfx('chime');return}
+ const g=GM[gi];z.innerHTML=`<div class="gsc">الموقف ${AR(gi+1)} من ${AR(GM.length)}</div><p class="gq">${g[0]}</p><div class="gbtns"><button class="opt" data-v="1">استخدام مسؤول</button><button class="opt" data-v="0">غير مسؤول</button></div><div id="gf"></div>`;
+ $$('#game .opt').forEach(b=>b.onclick=()=>{const ok=+b.dataset.v===g[1];if(ok)gs++;sfx(ok?'ok':'no');$$('#game .opt').forEach(x=>{x.disabled=true;if(+x.dataset.v===g[1])x.classList.add('ok');else if(x===b)x.classList.add('no')});
+  $('#gf').innerHTML=`<div class="gf ${ok?'ok':'no'}"><b>${ok?'صحيح.':'ليس تمامًا.'}</b> ${g[2]}</div><button class="tab" id="gnext" style="margin-top:10px">التالي ←</button>`;$('#gnext').onclick=()=>{gi++;gr()}})}
+/* ---------- اختبار ---------- */
+const Q=[{q:'من يقرر في النهاية ما يُعرض على الطالبات؟',o:['المعلمة بعد المراجعة','الأداة وحدها','أي طالبة'],a:0},
+ {q:'ما معنى «الهلوسة» في الذكاء الاصطناعي؟',o:['أن يتوقف عن العمل','أن يختلق معلومة تبدو صحيحة','أن يترجم بسرعة'],a:1},
+ {q:'أي هذه البيانات لا نُدخلها في أي أداة؟',o:['أمثلة عامة من المنهج','أسماء تجريبية','أسماء الطالبات وأرقام جوالاتهن'],a:2},
+ {q:'ما معيار نجاح النشاط في الحصة؟',o:['أن تشرح الطالبة بكلماتها وتذكر مصدرًا تحققت منه','أن تنتهي أسرع من غيرها','أن تنسخ الجواب كما هو'],a:0},
+ {q:'ما أفضل مبدأ نعلّمه للطالبات عند استخدام الأدوات الذكية؟',o:['نصدّق أي إجابة واثقة','نسأل: من أين عرفتِ؟ ونتحقق','نترك الأداة تفكر بدلًا عنا'],a:1}];
+let qi=0,qs=0;
+function rq(){qi=0;qs=0;rqq()}
+function rqq(){const z=$('#quiz');if(qi>=Q.length){z.innerHTML=`<p class="big">نتيجتك: ${AR(qs)} من ${AR(Q.length)}${qs===Q.length?' — ما شاء الله':''}</p><button class="tab" id="rq">↻ أعيدي الاختبار</button>`;$('#rq').onclick=rq;sfx('chime');return}
+ const q=Q[qi];z.innerHTML=`<p class="lead"><b>${AR(qi+1)} / ${AR(Q.length)} — ${q.q}</b></p>`+q.o.map((t,k)=>`<button class="opt" data-k="${k}">${t}</button>`).join('');
+ $$('#quiz .opt').forEach(b=>b.onclick=()=>{const k=+b.dataset.k,ok=k===q.a;if(ok)qs++;sfx(ok?'ok':'no');$$('#quiz .opt').forEach(x=>{x.disabled=true;if(+x.dataset.k===q.a)x.classList.add('ok');else if(x===b)x.classList.add('no')});setTimeout(()=>{qi++;rqq()},1000)})}
+/* ---------- قائمة الجاهزية ---------- */
+const cks=$$('#chk input');cks.forEach(c=>c.onchange=()=>{const n=cks.filter(x=>x.checked).length;$('#chkBar').style.width=(n/cks.length*100)+'%';sfx(c.checked?'pop':'click');if(n===cks.length)sfx('ok')});
+/* ---------- المقاطع التعليمية ---------- */
+const IC={brain:'<circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"/>',
+ book:'<path d="M4 5c3-1 6-1 8 1v14c-2-2-5-2-8-1zM20 5c-3-1-6-1-8 1v14c2-2 5-2 8-1z"/>',spark:'<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/>',
+ q:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 115 .5c0 1.5-2.5 2-2.5 3.5M12 17h.01"/>',check:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
+ shield:'<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/>',lock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>',
+ bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 11c.7.6 1 1.3 1 2h5c0-.7.3-1.4 1-2A6 6 0 0012 3z"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ users:'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 3-6 6-6s6 2.5 6 6M15 14c3 0 6 2 6 5"/>',pencil:'<path d="M4 20l1-4L16 5l3 3L8 19z"/>',
+ screen:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>'};
+const CL={
+ A:[{ic:'brain',t:'ما هو الذكاء الاصطناعي؟',l:['برامج تتعلم من أمثلة كثيرة','لا يفهم كالإنسان بل يلتقط أنماطًا']},
+    {ic:'book',t:'التدريب',l:['يُعرض عليه كم هائل من النصوص والصور','فيتعلم ما يتكرر وما يرتبط ببعضه']},
+    {ic:'spark',t:'التوقّع',l:['عند سؤاله يتوقع الجواب الأنسب','وليس بالضرورة الأصح']},
+    {ic:'q',t:'لهذا قد يخطئ',l:['يبدو واثقًا حتى لو أخطأ','فنتحقق دائمًا من المعلومة']},
+    {ic:'check',t:'تذكّري',l:['أداة قوية نقودها نحن','ولا تقودنا هي']}],
+ B:[{ic:'target',t:'١ الهدف',l:['ماذا أريد بالضبط؟','مثال: شرح الكسور']},
+    {ic:'users',t:'٢ السياق',l:['لمن؟ وفي أي صف؟','المرحلة المتوسطة، الصف الأول']},
+    {ic:'pencil',t:'٣ الشكل',l:['كيف أريد الجواب؟','مثالان وثلاثة أسئلة تدريب']},
+    {ic:'bulb',t:'٤ المعيار',l:['لغة بسيطة وخطوات واضحة','سؤال واحد في كل مرة']},
+    {ic:'check',t:'النتيجة',l:['ضعيف: اشرحي الكسور','جيد: طلب بالعناصر الأربعة']}],
+ C:[{ic:'bulb',t:'١ الفكرة',l:['أداة لدرس واحد','مثال: اختبار تفاعلي']},
+    {ic:'pencil',t:'٢ الطلب',l:['نكتب الطلب بالقالب','الهدف، الصف، المحتوى، الشكل']},
+    {ic:'screen',t:'٣ التجربة',l:['نفتح الصفحة ونجرّبها','ونتأكد من الدقة والوضوح']},
+    {ic:'spark',t:'٤ التعديل',l:['نعدّل بجملة واحدة','مثال: كبّري الخط']},
+    {ic:'users',t:'٥ العرض',l:['نعرضها على شاشة الفصل','أو نرسل رابطها للطالبات']}],
+ D:[{ic:'q',t:'١ من قال؟',l:['هل للمعلومة مصدر معروف؟']},
+    {ic:'book',t:'٢ هل تؤكدها مصادر أخرى؟',l:['قارني بالكتاب ومصدر موثوق']},
+    {ic:'shield',t:'٣ هل تناسب عمري وقيمنا؟',l:['المحتوى يراجعه المعلمة قبل العرض']},
+    {ic:'lock',t:'٤ هل خصوصيتي محفوظة؟',l:['لا أسماء ولا صور ولا أرقام']},
+    {ic:'check',t:'القاعدة',l:['نثق بعد التحقق','لا قبله']}],
+ E:[{ic:'pencil',t:'قبل الحصة',l:['نبني الأداة بكلود كود','ونراجعها بأنفسنا']},
+    {ic:'clock',t:'٥ دقائق · تمهيد',l:['سؤال مفتوح عن الموضوع']},
+    {ic:'users',t:'١٥ دقيقة · تجربة',l:['المجموعات تجرّب الأداة','وتسجّل ملاحظاتها']},
+    {ic:'q',t:'١٥ دقيقة · مناقشة',l:['ما الصحيح؟','وما الذي يحتاج تحققًا؟']},
+    {ic:'check',t:'١٠ دقائق · ختام',l:['سؤال تقييم قصير','تشرح الطالبة بكلماتها']}]};
+const SC_MS=5000,clipState=new WeakMap();let narrate=false;
+const icon=k=>'<svg viewBox="0 0 24 24">'+(IC[k]||IC.spark).replace(/<(path|circle|rect)\b/g,'<$1 pathLength="1"')+'</svg>';
+function voiceAr(){const v=(window.speechSynthesis&&speechSynthesis.getVoices())||[];return v.find(x=>/^ar/i.test(x.lang))||null}
+function speak(t){if(!narrate||!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t),v=voiceAr();u.lang='ar-SA';if(v)u.voice=v;u.rate=.95;speechSynthesis.speak(u)}
+function showScene(c,k,i){const s=CL[k][i],st=$('.cstage',c);
+ st.innerHTML=`<div class="cs"><div class="cicon">${icon(s.ic)}</div><h4>${s.t}</h4><ul>${s.l.map((x,j)=>`<li style="--i:${j}">${x}</li>`).join('')}</ul></div>`;sfx('pop');speak(s.t+'. '+s.l.join('. '))}
+function playClip(c){const k=c.dataset.clip,sc=CL[k],tot=sc.length*SC_MS;stopClip(c);const o={t:[]};clipState.set(c,o);
+ const b=$('.cpr b',c);b.style.transition='none';b.style.width='0%';void b.offsetWidth;b.style.transition='width '+tot+'ms linear';b.style.width='100%';
+ $('.cplay',c).textContent='↻ إعادة المقطع';
+ sc.forEach((_,i)=>o.t.push(setTimeout(()=>showScene(c,k,i),i*SC_MS)));
+ let rem=Math.round(tot/1000);const tt=$('.ctime',c);tt.textContent='٠:'+AR(String(rem).padStart(2,'0'));
+ o.iv=setInterval(()=>{rem=Math.max(0,rem-1);tt.textContent='٠:'+AR(String(rem).padStart(2,'0'))},1000);
+ o.t.push(setTimeout(()=>{clearInterval(o.iv);sfx('chime');$('.cplay',c).textContent='↻ إعادة المقطع'},tot))}
+function stopClip(c){const o=clipState.get(c);if(o){o.t.forEach(clearTimeout);clearInterval(o.iv)}}
+function stopClips(){$$('.clip').forEach(c=>{stopClip(c);const k=c.dataset.clip;const b=$('.cpr b',c);b.style.transition='none';b.style.width='0%';$('.cplay',c).textContent='▶ تشغيل المقطع';
+ $('.cstage',c).innerHTML='<div class="cidle"><svg viewBox="0 0 24 24" class="cplayic"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg><p>اضغطي لتشغيل المقطع</p></div>';$('.ctime',c).textContent='٠:'+AR(String(CL[k].length*SC_MS/1000));});
+ if(window.speechSynthesis)speechSynthesis.cancel()}
+$$('.clip').forEach(c=>{$('.cplay',c).onclick=()=>playClip(c);$('.cstage',c).addEventListener('click',e=>{if(e.target.closest('.cidle'))playClip(c)});
+ $('.cnar',c).onclick=e=>{if(!window.speechSynthesis){toast('القراءة الصوتية غير متاحة في هذا المتصفح');return}
+  if(!narrate&&!voiceAr()){toast('لا يتوفر صوت عربي في جهازك');return}narrate=!narrate;$$('.cnar').forEach(x=>x.classList.toggle('on',narrate));if(!narrate)speechSynthesis.cancel();toast(narrate?'القراءة الصوتية مفعّلة':'القراءة الصوتية متوقفة')}});
+if(window.speechSynthesis)speechSynthesis.getVoices();
+const h=location.hash.slice(1);const hi=sl.findIndex(s=>s.id===h);go(hi>0?hi:0);
+})();
+
+</script>
+<script src="../deck-ui.js?v=2" data-toc="m-toc" data-home="../" data-home-label="كلود كود" data-sound="on" data-key="middle"></script>
+</body>
+</html>
