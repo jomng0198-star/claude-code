@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إتقان كتابة البرومبت · خريطة الكورس التفاعلية | المدربة هيله فهد</title>
+<meta name="description" content="١٠ دروس مشروحة بالتفصيل، معادلة البرومبت القوي، قبل وبعد، قوالب جاهزة للنسخ، وتحدّي نهاية الكورس.">
+<meta name="theme-color" content="#D8003E">
+<link rel="icon" href="../../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFE8EF;--paper:#FFF4F7;--flower:#D8003E;--stem:#B8862B;--line:#FFC2D4;--ink:#1A0B10;--taupe:#7A3F52;
+  --rule:rgba(26,11,16,.14);--gold:#FFE2A8;--good:#1E9E6A;--bad:#D8003E;
+  --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:#D8003E}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:#fff;background:#D8003E;line-height:1.7;-webkit-tap-highlight-color:transparent;overflow-x:hidden;min-height:100vh}
+button{font:inherit;cursor:pointer;border:0}
+.mono{font-family:"DM Mono",ui-monospace,monospace;letter-spacing:.04em}
+#bgv{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% center;z-index:0;background:#D8003E;opacity:.85}
+.wrap{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:0 22px}
+@media(min-width:861px){.wrap{padding-right:84px}}
+
+/* top bar */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:30;background:rgba(120,0,30,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.28);padding-top:var(--safe-t)}
+.topbar .in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:10px 22px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;font-size:14px}
+.brand img{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.5)}
+.prog{flex:1;display:flex;align-items:center;gap:10px}
+.prog .track{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.28);overflow:hidden}
+.prog .fill{height:100%;width:0;border-radius:99px;background:var(--gold);transition:width .5s cubic-bezier(.4,1.2,.4,1)}
+.prog .lbl{font-size:13px;font-weight:700;white-space:nowrap;color:#fff}
+main{position:relative;z-index:2;padding-top:calc(74px + var(--safe-t));padding-bottom:calc(100px + var(--safe-b))}
+
+/* hero */
+.hero-card{position:relative;margin:22px 0 6px;background:rgba(120,0,30,.42);border:1px solid rgba(255,255,255,.35);border-radius:28px;padding:42px 40px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 18px 50px rgba(110,0,30,.35);overflow:hidden}
+.pillk{display:inline-block;font-size:15px;color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 16px;background:rgba(255,255,255,.16)}
+.hero-card h1{font-family:"Amiri",serif;font-size:clamp(44px,7vw,84px);line-height:1.1;margin-top:14px;text-shadow:0 6px 30px rgba(110,0,30,.35)}
+.hero-card .sub{font-size:clamp(17px,2.2vw,24px);color:var(--gold);margin-top:10px;max-width:640px}
+.chips{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:8px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.hero-bio{margin-top:18px;font-size:14px;line-height:1.8;color:#fff;opacity:.95}
+.hero-bio b{color:var(--gold)}
+
+/* tabs */
+.tabs{position:sticky;top:calc(64px + var(--safe-t));z-index:25;display:flex;gap:8px;background:rgba(255,244,247,.95);border:1px solid rgba(255,255,255,.6);padding:8px;border-radius:18px;box-shadow:0 10px 30px rgba(120,0,30,.25);margin:22px 0;flex-wrap:wrap}
+.tab{flex:1;min-width:120px;padding:12px 14px;border-radius:12px;background:transparent;color:var(--taupe);font-weight:700;font-size:16px;transition:.18s}
+.tab.active{background:var(--flower);color:#fff}
+.tab:hover:not(.active){background:#FFE8EF;color:var(--ink)}
+.section{display:none;animation:fade .35s ease}
+.section.show{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:6px 4px 20px}
+.sec-head h2{font-family:"Amiri",serif;font-size:clamp(30px,4.6vw,46px);line-height:1.25;color:#fff}
+.sec-head p{color:rgba(255,255,255,.92);margin-top:4px}
+
+/* lessons */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;align-items:start}
+.lesson{position:relative;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:20px;padding:22px;transition:box-shadow .2s;overflow:hidden;scroll-margin-top:140px;box-shadow:0 10px 30px rgba(120,0,30,.22)}
+.lesson::before{content:"";position:absolute;top:0;right:0;width:100%;height:5px;background:linear-gradient(90deg,var(--c1),var(--c2))}
+.lesson:hover{box-shadow:0 18px 44px rgba(120,0,30,.35)}
+.lesson .num{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-family:"Amiri",serif;font-size:26px;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.lesson .ltitle{font-size:20px;font-weight:700;margin-top:14px;line-height:1.4}
+.lesson .lshort{color:#4A2A36;font-size:15px;margin-top:8px;min-height:44px}
+.lesson .ltag{font-size:12.5px;font-weight:600;color:var(--flower);background:var(--bg);padding:4px 11px;border-radius:99px}
+.lesson .lrow{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.explain-btn{background:var(--flower);color:#fff;padding:10px 18px;font-size:15px;font-weight:600;border-radius:999px;transition:transform .15s}
+.explain-btn:hover{transform:translateY(-1px)}
+.lesson .studied{position:absolute;top:16px;left:16px;width:26px;height:26px;border-radius:50%;background:var(--good);color:#fff;display:none;place-items:center;font-size:15px}
+.lesson.studied-on .studied{display:grid}
+.lesson.open{grid-column:1/-1}
+.detail{display:none;margin-top:22px;border-top:2px dashed var(--line);padding-top:8px;animation:fade .3s}
+.lesson.open .detail{display:block}
+.dsec{padding:18px 0;border-bottom:1px solid var(--rule)}
+.dsec:last-child{border-bottom:none}
+.dlabel{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:17px;color:var(--flower);background:var(--bg);padding:6px 14px;border-radius:12px;margin-bottom:12px}
+.dsec p{font-size:16.5px;line-height:1.9}
+.dsec p+p{margin-top:10px}
+.elist{display:flex;flex-direction:column;gap:12px}
+.elem{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.elem .en{font-weight:700;font-size:17px;display:flex;align-items:center;gap:8px}
+.elem .en .ed{width:9px;height:9px;border-radius:50%;background:var(--flower)}
+.elem .edesc{font-size:15.5px;line-height:1.75;margin-top:6px}
+.elem .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.mini .mbox{border-radius:11px;padding:11px 13px;font-weight:500;font-size:14.5px;line-height:1.65}
+.mini .mw{background:#FFD3E0;border:1px solid #F5A3BC}
+.mini .mg{background:#E3F6EC;border:1px solid #A9DFC2}
+.mini .mt{font-weight:700;font-size:12.5px;display:block;margin-bottom:4px}
+.mini .mw .mt{color:var(--bad)}.mini .mg .mt{color:var(--good)}
+.ex2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ex2 .ebox{border-radius:14px;padding:16px 18px}
+.ex2 .ew{background:#FFE3EB;border:1px solid #F5A3BC}
+.ex2 .es{background:#E8F7EF;border:1px solid #A9DFC2}
+.ex2 .eh{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:14px;padding:6px 12px;border-radius:99px;margin-bottom:10px}
+.ex2 .ew .eh{background:#FFC2D4;color:#B0002F}
+.ex2 .es .eh{background:#BDEBD2;color:#0F7A4E}
+.ex2 .etxt{font-weight:500;font-size:16px;line-height:1.75;background:#fff;border:1px solid var(--rule);border-radius:11px;padding:13px}
+.whybetter{margin-top:14px;background:#FFF1D6;border:1px solid #F1D58A;border-radius:12px;padding:14px 16px;font-size:15.5px;line-height:1.8}
+.whybetter b{color:var(--stem)}
+.notes{list-style:none;display:flex;flex-direction:column;gap:9px}
+.notes li{position:relative;padding-right:26px;font-size:16px;line-height:1.75}
+.notes li::before{content:"⚠️";position:absolute;right:0;top:1px;font-size:15px}
+.tipbox{background:#FFF1D6;border:1px solid #F1D58A;border-radius:14px;padding:16px 18px;font-weight:600;font-size:16px;line-height:1.75;display:flex;gap:12px;align-items:flex-start}
+.tipbox .tk{font-size:24px}
+
+/* formula */
+.formula-eq{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:center;margin-bottom:24px}
+.fpart{background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:16px;padding:16px 20px;cursor:pointer;transition:.2s;text-align:center;box-shadow:0 10px 30px rgba(120,0,30,.22)}
+.fpart:hover{transform:translateY(-4px)}
+.fpart .fic{font-size:24px}.fpart .fname{font-weight:700;font-size:16px;margin-top:6px}
+.fplus{font-size:26px;font-weight:700;color:var(--gold)}
+.fdetail{background:var(--paper);color:var(--ink);border:2px dashed var(--flower);border-radius:18px;padding:22px 24px;min-height:90px;box-shadow:0 10px 30px rgba(120,0,30,.22)}
+.fdetail .fd-name{font-weight:700;font-size:20px;color:var(--flower);display:flex;align-items:center;gap:10px}
+.fdetail .fd-desc{margin-top:8px;line-height:1.75}
+.fdetail .fd-ex{margin-top:12px;background:var(--bg);border-radius:12px;padding:12px 14px;font-weight:500;font-size:15px;color:var(--taupe)}
+.fdetail .fd-ex b{color:var(--flower)}
+
+/* before/after */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ba .col{border-radius:20px;padding:24px;box-shadow:0 10px 30px rgba(120,0,30,.22);color:var(--ink)}
+.ba .weak{background:#FFE3EB;border:1px solid #F5A3BC}
+.ba .strong{background:#E8F7EF;border:1px solid #A9DFC2}
+.ba .htag{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:7px 14px;border-radius:99px;margin-bottom:14px}
+.ba .weak .htag{background:#FFC2D4;color:#B0002F}.ba .strong .htag{background:#BDEBD2;color:#0F7A4E}
+.ba .ptext{font-weight:500;font-size:17px;line-height:1.75;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:16px}
+.ba .why{margin-top:14px;font-size:14.5px;color:#4A2A36;font-weight:500}
+.ba .why span{display:inline-block;background:var(--bg);color:var(--flower);font-weight:600;border-radius:8px;padding:3px 9px;margin:3px 0 0;font-size:13px}
+
+/* copy cards */
+.copycard{background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:20px;padding:24px;box-shadow:0 10px 30px rgba(120,0,30,.22);position:relative;overflow:hidden}
+.copycard::before{content:"";position:absolute;top:0;right:0;width:6px;height:100%;background:linear-gradient(180deg,var(--flower),var(--stem))}
+.copycard h3{font-size:20px;display:flex;align-items:center;gap:10px}
+.copycard .codebox{margin-top:14px;background:var(--ink);color:#FFE8EF;border-radius:14px;padding:20px;font-size:15.5px;line-height:1.95;white-space:pre-wrap;direction:rtl}
+.copycard .codebox .hl{color:var(--gold);font-weight:700}
+.copy-btn{margin-top:16px;background:var(--flower);color:#fff;padding:12px 24px;font-size:16px;font-weight:600;border-radius:999px;display:inline-flex;align-items:center;gap:8px;transition:transform .15s}
+.copy-btn:hover{transform:translateY(-1px)}
+
+/* challenge */
+.challenge-hero{background:rgba(120,0,30,.42);border:1px solid rgba(255,255,255,.35);border-radius:24px;padding:30px;text-align:center;margin-bottom:22px;backdrop-filter:blur(8px)}
+.challenge-hero .em{font-size:46px}.challenge-hero h3{font-family:"Amiri",serif;font-size:clamp(26px,4vw,36px);margin-top:8px}
+.challenge-hero p{color:var(--gold);margin-top:8px;font-size:17px}
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.step{background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:18px;padding:20px;box-shadow:0 10px 30px rgba(120,0,30,.22);display:flex;gap:14px;align-items:flex-start;transition:.2s}
+.step:hover{transform:translateY(-3px)}
+.step .sn{flex:none;width:40px;height:40px;border-radius:12px;background:var(--flower);color:var(--gold);display:grid;place-items:center;font-family:"Amiri",serif;font-size:24px}
+.step .stx b{font-size:17px;display:block}.step .stx span{color:#4A2A36;font-size:14.5px}
+
+/* toast + footer */
+.toast{position:fixed;bottom:calc(30px + var(--safe-b));left:50%;transform:translateX(-50%) translateY(30px);background:var(--ink);color:#fff;padding:14px 26px;border-radius:999px;font-weight:600;font-size:16px;box-shadow:0 14px 40px rgba(0,0,0,.35);display:flex;align-items:center;gap:10px;opacity:0;pointer-events:none;transition:.35s;z-index:60}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.toast .tk{width:26px;height:26px;border-radius:50%;background:var(--good);display:grid;place-items:center}
+footer{text-align:center;color:rgba(255,255,255,.9);margin-top:40px;font-size:14px}
+@media(max-width:860px){
+  .hero-card{padding:28px 22px}
+  .ba,.ex2,.elem .mini{grid-template-columns:1fr}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .tabs{top:calc(62px + var(--safe-t));flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tab{flex:none;min-width:0;white-space:nowrap;padding:11px 16px}
+  .brand span{display:none}
+}
+@media (prefers-reduced-motion:reduce){.section,.detail{animation:none}}
+</style>
+<link rel="stylesheet" href="../deck-ui.css?v=2">
+</head>
+<body>
+<video id="bgv" src="../bg-loop.mp4" poster="../bg-poster.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
+
+<div class="topbar"><div class="in">
+  <a class="brand" href="../../" aria-label="الرجوع للتسجيل"><img src="../../logo.png" alt="شعار helah_projects"><span>إتقان كتابة البرومبت</span></a>
+  <div class="prog">
+    <span class="lbl" id="progLbl">٠ / ١٠ دروس</span>
+    <div class="track"><div class="fill" id="progFill"></div></div>
+    <span class="lbl mono" id="progPct">0%</span>
+  </div>
+</div></div>
+
+<main><div class="wrap">
+  <header class="hero-card">
+    <span class="pillk">كورس تفاعلي · مجتمع تمكّن AI</span>
+    <h1>إتقان كتابة البرومبت</h1>
+    <p class="sub">من فكرة مبعثرة إلى Prompt واضح يعطي نتائج أقوى</p>
+    <div class="chips">
+      <span class="chip">📚 ١٠ دروس مشروحة بالتفصيل</span>
+      <span class="chip">🧩 معادلة البرومبت القوي</span>
+      <span class="chip">⚡ قوالب جاهزة + تحدّي</span>
+    </div>
+    <div class="hero-bio"><b>المدربة هيله فهد</b> · مدربة معتمدة · مصممة جرافيك برخصة من الإعلام · خبرة ٥ سنوات · <span class="mono">helah_projects</span></div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-sec="roadmap">🗺️ الدروس</button>
+    <button class="tab" data-sec="formula">🧪 معادلة البرومبت</button>
+    <button class="tab" data-sec="examples">⚖️ قبل وبعد</button>
+    <button class="tab" data-sec="template">📋 القالب</button>
+    <button class="tab" data-sec="challenge">🏆 التحدّي</button>
+  </nav>
+
+  <section class="section show" id="roadmap" data-sec="الكورس">
+    <div class="sec-head"><div>
+      <h2>🗺️ دروس الكورس</h2>
+      <p>اضغطي «شرح الدرس» على أي كرت ليتوسّع ويظهر لك الشرح التعليمي الكامل خطوة بخطوة.</p>
+    </div></div>
+    <div class="grid" id="lessonGrid"></div>
+  </section>
+
+  <section class="section" id="formula" data-sec="الكورس">
+    <div class="sec-head"><div><h2>🧪 معادلة البرومبت القوي</h2><p>اضغطي أي عنصر لتشوفي شرحه ومثاله السريع.</p></div></div>
+    <div class="formula-eq" id="formulaEq"></div>
+    <div class="fdetail" id="formulaDetail">
+      <div class="fd-name">👆 اضغطي أي عنصر من المعادلة فوق</div>
+      <div class="fd-desc">كل عنصر يضيف وضوحًا لطلبك، وكل ما زاد الوضوح، قلّ تخمين الأداة وصارت النتيجة أقرب لمرادك.</div>
+    </div>
+  </section>
+
+  <section class="section" id="examples" data-sec="الكورس">
+    <div class="sec-head">
+      <div><h2>⚖️ قبل وبعد</h2><p>نفس الفكرة… طلبين، ونتيجتين مختلفتين تمامًا.</p></div>
+      <button class="copy-btn" style="margin:0" onclick="cycleExample()">🔄 مثال آخر</button>
+    </div>
+    <div class="ba" id="baBox"></div>
+  </section>
+
+  <section class="section" id="template" data-sec="الكورس">
+    <div class="sec-head"><div><h2>📋 خلّي AI يساعدك</h2><p>قوالب جاهزة — اضغطي «نسخ» واستخدميها فورًا.</p></div></div>
+    <div style="display:grid;gap:18px">
+      <div class="copycard">
+        <h3>🤝 خلّي الذكاء الاصطناعي يكتب البرومبت لك</h3>
+        <div class="codebox" id="tpl1">ساعدني أكتب Prompt احترافي.
+اسألني الأسئلة المهمة أولًا،
+ثم حوّل إجاباتي إلى Prompt واضح ومقسّم.</div>
+        <button class="copy-btn" onclick="copyTpl('tpl1')">📋 نسخ قالب البرومبت</button>
+      </div>
+      <div class="copycard">
+        <h3>🧱 القالب الشامل (املئي الفراغات)</h3>
+        <div class="codebox" id="tpl2"><span class="hl">الدور:</span> تصرّف كـ [خبير في المجال].
+<span class="hl">السياق:</span> أنا [من أنت + مشروعك].
+<span class="hl">الهدف:</span> [النتيجة المحددة].
+<span class="hl">الجمهور:</span> [لمن هذا المخرَج].
+<span class="hl">التفاصيل:</span> [أرقام/نقاط يجب ذكرها].
+<span class="hl">القيود:</span> [الطول + النبرة + الممنوعات].
+<span class="hl">شكل المخرجات:</span> [نقاط/جدول/خطوات].
+قبل أن تبدأ، اسألني عن أي معلومة ناقصة.</div>
+        <button class="copy-btn" onclick="copyTpl('tpl2')">📋 نسخ القالب الشامل</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="challenge" data-sec="الكورس">
+    <div class="sec-head"><div><h2>🏆 تحدّي نهاية الكورس</h2><p>طبّقي كل ما تعلمتيه في مهمة واحدة.</p></div></div>
+    <div class="challenge-hero">
+      <div class="em">🚀</div>
+      <h3>اكتبي فكرة عندك… وحوّليها إلى Prompt احترافي</h3>
+      <p>خذي أي فكرة مبعثرة في راسك، وامشي على الخطوات التالية حتى تطلعي ببرومبت قوي.</p>
+    </div>
+    <div class="steps" id="challengeSteps"></div>
+    <div style="text-align:center;margin-top:24px">
+      <button class="copy-btn" style="font-size:17px;padding:14px 28px" onclick="toast('شاركي مشروعك في المجتمع بوسم #تحدي_تمكّن 🎉');sfx('chime')">📨 شاركي مشروعك بوسم #تحدي_تمكّن</button>
+    </div>
+  </section>
+
+  <footer>مادة تعليمية تفاعلية · «تمكّن AI» · تقديم المدربة هيله فهد</footer>
+</div></main>
+
+<div class="toast" id="toast"><span class="tk">✓</span><span id="toastMsg">تم النسخ!</span></div>
+
+<script>
+const sfx=n=>{const f=window.__sfx&&window.__sfx[n];if(f)f()};
+const palette=[['#D8003E','#FF5C8A'],['#B8862B','#E8B94F'],['#A0002F','#D8003E'],['#7A3F52','#C98A9B'],['#D8003E','#B8862B'],['#B0002F','#FF7AA0'],['#B8862B','#D8003E'],['#7A3F52','#D8003E'],['#D8003E','#E8B94F'],['#A0002F','#B8862B']];
+const lessons=[
+{
+ t:"وش هو Prompt؟", short:"أبسط وأهم فكرة في الكورس: ما هو البرومبت، ولماذا يصنع فرق النتائج.",
+ idea:"في هذا الدرس بنفهم أبسط وأهم فكرة في الكورس كله: البرومبت هو ببساطة «الطلب» اللي تكتبينه للذكاء الاصطناعي. وكل ما وضّحتي طلبك، طلعت النتيجة أقرب لمرادك.",
+ concept:["أي كلام تكتبينه لـ ChatGPT أو Claude اسمه Prompt — يعني «المُوجِّه» أو «الطلب». مو مصطلح تقني معقّد، هو فقط رسالتك للأداة.","النقطة المفصلية: الأداة ليست محرك بحث مثل قوقل يجيب لك صفحة جاهزة. تخيّليها موظفًا ذكيًا جدًا وسريعًا، لكنه يجهل كل شيء عنك وعن شغلك إلا ما تقولينه له بنفسك. فإذا أعطيتيه طلبًا عامًا، رجّع لك نتيجة عامة. وإذا وصّفتي بدقة، رجّع شيئًا يشبه ما في رأسك."],
+ elements:[
+  {name:"البرومبت = طلبك",desc:"كل جملة ترسلينها للأداة هي برومبت، سواء كانت سؤالًا أو أمرًا أو وصف مهمة."},
+  {name:"الأداة لا تقرأ أفكارك",desc:"هي تعرف فقط ما كتبتيه. أي معلومة ناقصة، تخمّنها بنفسها — وقد تخمّن غير ما تريدين."},
+  {name:"النتيجة مرآة للطلب",desc:"طلب ضعيف ← نتيجة ضعيفة. طلب واضح ← نتيجة قوية. هذي القاعدة نبني عليها الكورس كله."}],
+ why:"لأن الكثير يظن أن المشكلة في الأداة، والحقيقة أن المشكلة غالبًا في طريقة الطلب. فهم هذي الفكرة يغيّر نتائجك من اليوم الأول.",
+ how:"قبل ما ترسلين أي طلب، اسألي نفسك: لو أعطيت هذا الكلام لشخص غريب لا يعرفني، هل بيفهم وش أبي بالضبط؟ لو الجواب «لا»، معناه طلبك يحتاج توضيح.",
+ weak:"اكتب عن التسويق.",
+ better:"اكتب 3 نصائح تسويقية لصاحب متجر إلكتروني صغير ميزانيته محدودة، كل نصيحة في سطرين، وعملية يقدر يطبّقها هذا الأسبوع.",
+ whyBetter:"الطلب الأول ما حدّد لمن، ولا كم نصيحة، ولا الشكل، فتطلع إجابة عامة تصلح لأي أحد. الطلب الثاني حدّد الجمهور (متجر صغير)، والعدد (3)، والشكل (سطرين)، والقيد (ميزانية محدودة) — فطلعت نتيجة مفصّلة ومفيدة.",
+ extra:"جرّبي نفس الفكرة مرتين: مرة «اكتب لي بوست عن النوم»، ومرة «اكتب بوست قصير لرائد أعمال مشغول يذكّره أن قلة النوم تضر إنتاجيته، بنبرة صديق صريح، في جملتين». بتشوفين الفرق بعينك.",
+ notes:["الأداة لا تتضايق من كثرة التوضيح — كل ما وضّحتي أكثر، ساعدتيها تساعدك.","لا تتوقعي نتيجة ممتازة من طلب من كلمتين.","البرومبت مهارة تتعلّم بالممارسة، مو موهبة."],
+ tip:"ابدئي كل طلب بتحديد «وش أبي بالضبط» — هذي وحدها ترفع جودة نتائجك."
+},
+{
+ t:"ليه جودة البرومبت تفرق؟", short:"السبب العميق وراء فرق النتائج: كيف تتعامل الأداة مع الغموض.",
+ idea:"نفهم اليوم السبب العميق وراء فرق النتائج: الأداة عند أي غموض تملأ الفراغ بتخمين من عندها، وكل فراغ يبعدك عن مرادك.",
+ concept:["تخيّلي أن الذكاء الاصطناعي «يكره الفراغ». أي معلومة ناقصة في طلبك، ما يتركها فاضية — يعبّيها بتخمين. تقولين «اكتب لي إيميل»؟ هو الحين يخمّن: لمن؟ بأي نبرة؟ رسمي أو ودّي؟ طويل أو قصير؟ كل تخمين منها يبعدك خطوة عن اللي في راسك.","يعني ببساطة: كل فراغ تتركينه في الطلب = قرار تسلّمينه للأداة تقرره عنك. أحيانًا تصيب بالصدفة، وغالبًا تطلع بشيء عام لا يشبهك."],
+ elements:[
+  {name:"الأداة تخمّن عند الغموض",desc:"كل تفصيلة ناقصة تملؤها الأداة بافتراض، وقد لا يكون افتراضها هو ما تريدينه."},
+  {name:"الغموض يكلّفك وقتًا",desc:"كلما زاد الغموض، دخلتِ في دوامة: اكتبي، عدّلي، أعيدي… عشر دقائق في طلب كان يطلع صح من أول مرة."},
+  {name:"الوضوح = توفير",desc:"تحسين البرومبت ليس رفاهية، هو ما يوفّر وقتك ومجهودك ويقلّل المحاولات الفاشلة."}],
+ why:"لأنك لما تفهمين أن سبب النتائج الضعيفة هو «الفراغات»، يصير عندك حافز حقيقي لسدّها بدل لوم الأداة.",
+ how:"بعد ما تكتبين طلبك، اقرئيه وابحثي عن أي سؤال تركتيه بدون جواب (لمن؟ كم الطول؟ أي نبرة؟ أي شكل؟) وكمّليه قبل الإرسال.",
+ weak:"لخّص لي هذا التقرير.",
+ better:"لخّص هذا التقرير في 5 نقاط لمدير مشغول، ركّز على الأرقام والقرارات المطلوبة فقط، وتجاهل التفاصيل التقنية.",
+ whyBetter:"الأول ترك للأداة تخمّن: كم نقطة؟ لمن؟ وش المهم؟ فتطلع خلاصة عامة. الثاني سدّ هذي الفراغات (5 نقاط، لمدير، الأرقام والقرارات)، فطلعت خلاصة جاهزة للاستخدام.",
+ extra:"خذي طلب «سوّ لي خطة محتوى» ولاحظي كم سؤال خمّنته الأداة (المنصة؟ المدة؟ المجال؟)، ثم أعيديه: «سوّ خطة محتوى لإنستقرام، 7 أيام، لحساب يعلّم الذكاء الاصطناعي للمبتدئين، منشور واحد يوميًا، نبرة ودّية».",
+ notes:["إعادة المحاولة 10 مرات ليست «طبيعية» — غالبًا علامة على طلب ناقص.","الأرقام والتفاصيل المحددة تقلّل التخمين بشكل كبير."],
+ tip:"اعتبري كل فراغ في طلبك «قرارًا» — قرّريه أنتِ بدل ما تتركينه للأداة."
+},
+{
+ t:"مكونات البرومبت القوي", short:"الدرس المحوري: وصفة البرومبت من 8 مكوّنات، كل واحد بمثاله.",
+ idea:"هذا أهم درس في الكورس. بنتعلّم «وصفة» البرومبت القوي: ثمانية مكوّنات، لما تعرفينها بتعرفين بالضبط وش ينقص أي طلب.",
+ concept:["مثل ما الطبخة لها مكوّنات، البرومبت القوي له مكوّنات. مو لازم تستخدمين الثمانية كل مرة، لكن معرفتها تخليك تشخّصين ضعف أي طلب فورًا.","خلينا نمشي على المكوّنات وحدة وحدة، وكل وحدة مع مثال ضعيف ومثال أفضل عشان توضح لك تمامًا."],
+ elements:[
+  {name:"الهدف",desc:"الهدف يعني ماذا تريدين من الأداة أن تفعل بالضبط — النتيجة، مو الموضوع. إذا كان الهدف غامضًا، تطلع النتيجة مشتتة.",weak:"اكتب لي إعلان",better:"اكتب لي إعلان إنستغرام للترويج لورشة n8n للمبتدئين بأسلوب بسيط ومقنع"},
+  {name:"السياق",desc:"السياق يعطي الأداة خلفية عن موقفك واستخدامك: هل هذا لمنتج؟ دورة؟ جمهور مبتدئ؟ بدونه تشتغل الأداة في الفراغ.",weak:"اكتب بوست عن دورتي",better:"أنا مدرّبة في مجتمع تمكّن AI، عندي دورة تعلّم كتابة البرومبت للمبتدئين، اكتب بوست يعرّف بها"},
+  {name:"الدور",desc:"تطلبين من الأداة «تصرّف كأنك…» فتضبط مستوى وأسلوب الجواب. الخبير يكتب غير المبتدئ.",weak:"اكتب نصائح تصميم",better:"تصرّف كمصمم واجهات محترف، واكتب 3 نصائح لتحسين تصميم لوحة تحكم"},
+  {name:"الجمهور",desc:"من الذي سيقرأ أو يشاهد المحتوى؟ الكلام للمبتدئين يختلف تمامًا عن الكلام للمختصين.",weak:"اشرح لي n8n",better:"اشرح لي ما هو n8n لشخص مبتدئ تمامًا لا يعرف شيئًا عن البرمجة"},
+  {name:"التفاصيل",desc:"المعلومات الخاصة بطلبك: الأرقام، الأسماء، النقاط التي يجب أن تُذكر. هي ما يمنع التخمين.",weak:"اكتب عن الورشة",better:"اكتب عن ورشة n8n يوم السبت 8 مساءً، مدتها ساعة، عملية بالكامل، يخرج منها المشارك بأول أتمتة جاهزة"},
+  {name:"القيود",desc:"الحدود والممنوعات: الطول، اللغة، النبرة، «بدون مصطلحات معقدة». تحميك من نتيجة خارجة عن مسارك.",weak:"اكتب لي شرح",better:"اكتب شرحًا في 4 أسطر فقط، بعربي بسيط، وبدون أي مصطلحات تقنية"},
+  {name:"شكل المخرجات",desc:"كيف تريدين الناتج؟ نقاط؟ جدول؟ فقرة؟ خطوات مرقّمة؟ من أكثر ما يُنسى، ومن أكثر ما يغيّر النتيجة.",weak:"أعطني أفكار محتوى",better:"أعطني 7 أفكار محتوى على شكل جدول بأعمدة: اليوم، الفكرة، نوع المنشور"},
+  {name:"الأمثلة",desc:"تعطين الأداة مثالًا على الشكل الذي تريدينه: «أبيه يطلع زي كذا». أقوى تقنية لأنها تختصر شرحًا طويلًا.",weak:"اكتب بنبرة حماسية",better:"اكتب بنبرة حماسية مثل هذه الجملة: «ما يحتاج تكون مبرمج عشان تأتمت شغلك!»"}],
+ why:"لأن هذي المكوّنات هي «العمود الفقري» لكل برومبت محترف. أي درس جاي بنطبّق فيه هذي الوصفة، فإتقانها هنا يسهّل كل ما بعده.",
+ how:"اكتبي طلبك، ثم مرّريه على المكوّنات الثمانية كقائمة فحص: هل حدّدتُ الهدف؟ السياق؟ الدور؟ الجمهور؟ التفاصيل؟ القيود؟ الشكل؟ المثال؟ أي مكوّن ناقص ومهم، أضيفيه.",
+ weak:"اكتب لي إعلان عن ورشة n8n.",
+ better:"تصرّف كخبير تسويق (الدور). أنا مدرّبة في تمكّن AI عندي ورشة n8n مباشرة (السياق). اكتب بوست يحمّس للتسجيل (الهدف) موجّه لمبتدئين (الجمهور). الورشة السبت 8م، ساعة، عملية (التفاصيل). 5 أسطر، نبرة قريبة، بدون مصطلحات مخيفة (القيود). فقرة + سطر CTA + 3 إيموجي (الشكل). مثال للنبرة: «ما يحتاج تكون مبرمج…» (مثال).",
+ whyBetter:"الأول كلمة واحدة تترك كل شيء للأداة. الثاني يجمع المكوّنات الثمانية، فيخرج إعلانًا جاهزًا للنشر تقريبًا بلا تعديل. هذا هو الفرق الذي تصنعه الوصفة.",
+ extra:"جرّبي تكتبين برومبت لمهمة عندك وتعنونين كل جملة بالمكوّن اللي تمثّله، بالضبط مثل المثال فوق. هذي أسرع طريقة تثبّتين فيها الوصفة في ذهنك.",
+ notes:["مو لازم الثمانية في كل طلب صغير — استخدمي ما يناسب المهمة.","أكثر مكوّنين منسيين: «شكل المخرجات» و«الأمثلة» — انتبهي لهما.","لا تخلطي بين الهدف (النتيجة) والموضوع (المجال)."],
+ tip:"احفظي هذا الدرس وارجعي له — هو مرجعك في كل برومبت تكتبينه."
+},
+{
+ t:"كيف نخلي AI يساعدنا يكتب Prompt؟", short:"حيلتان تريّحانك: الأداة تكتب لك البرومبت، أو تسألك قبل التنفيذ.",
+ idea:"حيلتان تريّحانك تمامًا: تخلّين الأداة نفسها تكتب لك البرومبت، أو تخلّينها تسألك أسئلة قبل ما تنفّذ. مثاليتان لمن تتجمّد أمام الصفحة الفاضية.",
+ concept:["كثير من المبتدئات يتجمّدن: «ما أعرف أصيغ الطلب صح». الحل أن نستعين بالأداة نفسها.","الحيلة الأولى: بدل ما تطلبين النتيجة مباشرة، اطلبي «برومبت». تعطين الأداة فكرتك الخام بكلامك العادي، وتقولين لها: حوّلي هالفكرة إلى برومبت احترافي.","الحيلة الثانية: تضيفين جملة سحرية في آخر طلبك: «قبل ما تبدأ، اسألني الأسئلة اللي تحتاجها». فترجع لك الأداة بأسئلة ذكية، تجاوبين عليها، وتطلع النتيجة مفصّلة لك تمامًا."],
+ elements:[
+  {name:"اطلبي برومبت قبل النتيجة",desc:"أعطي الأداة فكرتك الخام واطلبي منها أن تصيغها كبرومبت احترافي كامل، ثم شغّليه."},
+  {name:"الجملة السحرية: اسألني أولًا",desc:"«قبل أن تبدأ، اسألني الأسئلة المهمة» — تقلب الأداة من منفّذ أعمى إلى شريك يفهم قبل أن ينفّذ."},
+  {name:"أنتِ المخرجة",desc:"لا ترسلي البرومبت الناتج بشكل أعمى — اقرئيه، عبّي الفراغات، واحذفي ما لا يناسبك."}],
+ why:"لأنها تزيل أكبر عائق أمام المبتدئة: «ما أعرف من وين أبدأ». تقدرين تحصلين على برومبت احترافي حتى لو ما تتقنين الصياغة بعد.",
+ how:"استخدمي هذي الصيغة: «أبي أسوي [فكرتك]. اكتب لي برومبت احترافي أعطيه لـ Claude أو ChatGPT يشمل الدور والسياق والهدف والجمهور والقيود وشكل المخرجات، وإذا فيه معلومة ناقصة حط مكانها فراغ أعبّيه».",
+ weak:"اكتب لي محتوى عن الذكاء الاصطناعي.",
+ better:"أبي أبني سلسلة 10 منشورات تعرّف المبتدئين بالذكاء الاصطناعي ببساطة. اكتب لي برومبت احترافي أعطيه لـ Claude لتصميم السلسلة، يشمل الدور والجمهور والهدف وشكل كل منشور، واترك فراغات لأي معلومة تحتاجها مني.",
+ whyBetter:"الأول يطلب النتيجة مباشرة بطلب عام فتطلع عامة. الثاني يطلب «برومبت» منظّمًا أولًا، فتحصلين على أداة قوية تشغّلينها بعد مراجعتها.",
+ extra:"للمهام الكبيرة، جرّبي «اسألني أولًا»: «أبغى أطلق كورس عن كتابة البرومبت. قبل ما تكتب الخطة، اسألني كل الأسئلة اللازمة، وبعد ما أجاوب اكتب الخطة كاملة».",
+ notes:["لا تأخذي البرومبت الناتج دون مراجعة.","كل ما أعطيتي فكرة خام أوضح، طلع البرومبت الناتج أقوى.","في «اسألني أولًا»: جاوبي على كل الأسئلة بجدية عشان تطلع النتيجة مكتملة."],
+ tip:"إذا تجمّدتي ولا تعرفين من وين تبدئين، خلّي الأداة تكتب لك البرومبت أو تسألك — هذا أسرع مخرج."
+},
+{
+ t:"Prompts للمحتوى والكتابة", short:"كيف تكتبين برومبت يطلّع محتوى يشبهك أنتِ، مو محتوى آلي بارد.",
+ idea:"نتعلّم نكتب برومبت يطلّع محتوى يشبهك أنتِ، مو محتوى «روبوت» بارد يحس القارئ إنه آلي.",
+ concept:["أكثر شكوى: «المحتوى اللي يطلع من AI يحس فيه إنه آلي». السبب غالبًا أن البرومبت ما حدّد النبرة ولا الجمهور ولا الزاوية.","عشان يطلع محتواك بصوتك، حدّدي خمسة أشياء قبل أي طلب محتوى: لمن (الجمهور)، بأي نبرة (جدّية/ودّية/جريئة)، وش الزاوية أو الفكرة المختلفة، وش الشكل (تغريدة/بوست/سكربت ريل)، ووش الـ CTA (وش تبين القارئ يسوي بعد ما يخلص)."],
+ elements:[
+  {name:"الجمهور",desc:"لمن تكتبين بالضبط؟ مبتدئون؟ رواد أعمال؟ أمهات؟ هذا يغيّر كل كلمة في المحتوى."},
+  {name:"النبرة",desc:"الطريقة التي تتكلمين بها: رسمية، ودّية، جريئة، تحفيزية. النبرة هي ما يجعل المحتوى يشبهك أنتِ."},
+  {name:"الزاوية",desc:"الفكرة أو وجهة النظر المختلفة. بدل «نصائح إنتاجية» عامة → «الإنتاجية إنك تحذف الأكثر، مو تسوي أكثر»."},
+  {name:"الشكل",desc:"تغريدة قصيرة؟ بوست لينكدإن؟ سكربت ريل 30 ثانية؟ حدّدي المنصة والطول بدقة."},
+  {name:"الـ CTA",desc:"الدعوة للفعل: وش تبين القارئ يسوي؟ يعلّق؟ يحفظ؟ يسجّل؟ بدونها يضيع المحتوى."}],
+ why:"لأن المحتوى هو أكثر استخدام يومي للأداة، وتحديد هذي الخمسة يحوّل النتيجة من «عامة مكرّرة» إلى «تشبهك ولها شخصية».",
+ how:"حيلة ذهبية للصوت الخاص: أعطي الأداة عيّنة من كتابتك وقولي «اكتب بنفس أسلوب هذا النص» وألصقي بوستًا قديمًا لك، فتقلّد نبرتك بشكل مذهل.",
+ weak:"اكتب لي تغريدة عن الإنتاجية.",
+ better:"اكتب تغريدة لرواد أعمال مشغولين، الزاوية: «الإنتاجية مو إنك تسوي أكثر، إنك تحذف الأكثر»، نبرة جريئة ومختصرة، أقل من 200 حرف، بدون هاشتاقات، تنتهي بفكرة تخلّيهم يعيدون التغريد.",
+ whyBetter:"الأول بلا جمهور ولا نبرة ولا زاوية، فتطلع تغريدة مكرّرة يكتبها أي أحد. الثاني حدّد الخمسة، فطلعت تغريدة لها شخصية وقابلة للانتشار.",
+ extra:"للريلز: «اكتب سكربت ريل 30 ثانية عن أكبر غلط في كتابة البرومبت، يبدأ بخطّاف قوي في أول 3 ثوانٍ، نبرة قريبة، وينتهي بدعوة لمتابعة الحساب».",
+ notes:["إذا ما حدّدتي النبرة، توقّعي محتوى آليًا.","لا تنسي الـ CTA — المحتوى بلا دعوة فعل يضيع.","ابني «ملف نبرة» خاص فيك (جمهور + نبرة) تعيدين استخدامه كل مرة."],
+ tip:"احتفظي ببرومبت محتوى جاهز فيه نبرتك وجمهورك، وغيّري فيه الموضوع فقط كل مرة."
+},
+{
+ t:"Prompts للتحليل والملفات", short:"خلّي الأداة تطلّع لك زبدة الملف القابلة للتنفيذ، لا تلخيصًا سطحيًا.",
+ idea:"نخلّي الأداة تقرأ ملفك أو تقريرك وتطلّع لك الزبدة القابلة للتنفيذ، مو مجرد تلخيص سطحي.",
+ concept:["ترفعين ملف PDF أو تلصقين تقرير، وتطلبين تحليلًا. لكن فيه فرق كبير بين «لخّص لي» وبين تحليل احترافي.","القاعدة الأهم: حدّدي «ليش تحلّلين» قبل «وش تحلّلين». تبين تاخذين قرار؟ تعرفين المخاطر؟ تقارنين أرقام؟ الهدف يحدّد كل شيء. وبدل ما تطلبين تلخيصًا، اطلبي مخرجات قابلة للتنفيذ: رؤى، مخاطر، توصيات."],
+ elements:[
+  {name:"حدّدي هدف التحليل",desc:"«ليش تحلّلين» قبل «وش تحلّلين». الهدف يوجّه الأداة لما يهمك فعلًا بدل تلخيص كل شيء."},
+  {name:"اطلبي مخرجات تنفيذية",desc:"رؤى + مخاطر + توصيات + جدول أرقام — بدل إعادة صياغة عامة للتقرير."},
+  {name:"قيد الأمان: لا تخترع",desc:"أخطر شي أن تعبّي الأداة فراغًا برقم من خيالها. اكتبي: «اعتمد على الملف فقط، وإذا معلومة ناقصة قل غير متوفرة، ولا تخترع أرقام»."},
+  {name:"حدّدي جمهور التحليل",desc:"تحليل لمدير مالي يختلف عن تحليل لفريق تسويق — نفس الملف، مخرجات مختلفة."}],
+ why:"لأن التحليل الخاطئ أو المخترع قد يُبنى عليه قرار غلط. هذا الدرس يحميك ويعطيك تقارير تثقين فيها فعلًا.",
+ how:"اكتبي: «حلّل [الملف] من زاوية [هدفك] لـ [الجمهور]. أعطني: 5 رؤى، 3 مخاطر، 3 توصيات، وجدول أرقام. اعتمد على الملف فقط ولا تخترع».",
+ weak:"لخّص هذا التقرير.",
+ better:"حلّل التقرير المرفق لصاحب متجر يبي يقرر وين يصرف ميزانية الإعلان: 5 رؤى، 3 مخاطر، 3 توصيات قابلة للتنفيذ، وجدول بأهم الأرقام. اعتمد فقط على ما في الملف، وإذا معلومة ناقصة اكتب «غير متوفرة»، ولا تخترع أرقام.",
+ whyBetter:"الأول يعطي خلاصة عامة قد تخترع فيها الأداة أرقامًا. الثاني يحدّد الزاوية والجمهور والمخرجات وقيد الأمان، فيخرج تقريرًا تنفيذيًا موثوقًا.",
+ extra:"لتحليل محادثات العملاء: «اقرأ هذي المحادثات وطلّع لي أكثر 3 شكاوى تكرارًا، مع اقتباس مثال لكل شكوى، واقتراح حل عملي لكل وحدة. لا تضف شكاوى غير موجودة».",
+ notes:["لا تثقي في الأرقام بشكل أعمى — تحقّقي من المهم منها بنفسك.","قسّمي الملف الكبير على أجزاء بدل تحليله دفعة واحدة.","أخفي البيانات الحساسة قبل رفع أي ملف."],
+ tip:"أضيفي دائمًا قيد «لا تخترع» في أي برومبت تحليل — هو أهم سطر في التقرير."
+},
+{
+ t:"Prompts لـ Claude Design", short:"كيف تصفين تصميمك ليبني Claude Design داشبورد أو Prototype يشبه فكرتك.",
+ idea:"نتعلّم نطلب من Claude Design يبني Prototype أو Dashboard قريب جدًا من فكرتنا، مو تصميم عام لا يشبه ما في راسنا.",
+ concept:["Claude Design يقدر يبني واجهات وتصاميم، لكن النتيجة تعتمد كليًا على دقة وصفك. «صمم لي داشبورد» تطلع عامة.","عشان تطلبين تصميم صح، فكّري مثل صاحبة المنتج، وحدّدي خمسة أشياء: الغرض (يعرض إيش ولمن)، الأقسام أو الشاشات، المكوّنات داخل كل قسم (بطاقات أرقام؟ رسم؟ جدول؟)، البيانات (الأرقام التي تظهر)، والأسلوب البصري (ألوان، فاتح/غامق، عربي RTL). واطلبي دائمًا بيانات تجريبية حتى لا يطلع التصميم فاضيًا."],
+ elements:[
+  {name:"الغرض",desc:"هذا التصميم يعرض ماذا ولمن؟ «لوحة متابعة مهام» تختلف تمامًا عن «لوحة مبيعات»."},
+  {name:"الأقسام",desc:"ما الأجزاء الرئيسية في الشاشة؟ عددّيها بوضوح (نظرة عامة، تفاصيل، تقارير…)."},
+  {name:"المكوّنات",desc:"داخل كل قسم: بطاقات أرقام (KPI)؟ رسم بياني؟ جدول؟ تقويم؟ حدّدي نوع كل عنصر."},
+  {name:"البيانات",desc:"ما الأرقام والمؤشرات التي تظهر بالضبط؟ واطلبي «بيانات تجريبية واقعية» لتعبئة التصميم."},
+  {name:"الأسلوب",desc:"الألوان، فاتح أو غامق، بسيط أو غني، واللغة والاتجاه (عربي RTL)."}],
+ why:"لأن التصميم البصري أصعب ما يوصف بالكلام، فكل ما دقّقتي في الوصف، طلع أقرب لتخيّلك ووفّرتي على نفسك جولات إعادة.",
+ how:"ابدئي بالهيكل: «أعطني تخطيط الأقسام أولًا»، راجعي، ثم «صمّم القسم الأول بالتفصيل». التقسيم على مراحل يعطيك سيطرة كاملة.",
+ weak:"صمم لي داشبورد",
+ better:"صمم لي Prototype لداشبورد عربي RTL لإدارة المهام، يحتوي على KPI Cards، جدول مهام، تقويم، ومساعد AI، بألوان فاتحة وبيانات وهمية، وقابل للربط لاحقًا مع Database و API. ابدأ بتخطيط الأقسام ثم التفاصيل.",
+ whyBetter:"الأول كلمة واحدة تترك كل شي للأداة فتطلع عامة. الثاني حدّد اللغة والاتجاه، والمكوّنات بدقة، والأسلوب، والبيانات، وقابلية التوسّع — فيخرج تصميم يشبه فكرتك.",
+ extra:"لداشبورد محتوى: «صمم Prototype لداشبورد فاتح لمتابعة أداء محتوى، 3 أقسام: نظرة عامة فيها 4 بطاقات أرقام، رسم خطي لنمو المتابعين، وجدول أعلى 5 منشورات. بيانات تجريبية واقعية».",
+ notes:["«بيانات تجريبية» تمنع التصميم الفاضي.","حدّدي نوع كل عنصر (رقم/رسم/جدول) صراحة.","لا تطلبي التصميم كاملًا دفعة واحدة — ابدئي بالهيكل ثم فصّلي."],
+ tip:"صفي تصميمك كأنك تشرحينه لمصمم بشري لأول مرة — كل تفصيلة تتخيّلينها، اكتبيها."
+},
+{
+ t:"Prompts لـ n8n و Workflows", short:"خلّي الأداة تخطّط لك أتمتة n8n خطوة بخطوة حتى بلا خبرة تقنية.",
+ idea:"نتعلّم نطلب من الأداة تخطّط لنا أتمتة (Workflow) في n8n خطوة بخطوة، حتى لو ما عندنا خبرة تقنية.",
+ concept:["كثير عندهم فكرة أتمتة بس ما يعرفون كيف يرتّبونها. الأداة تقدر تخطّط لك الـ Workflow كامل، بشرط توصفينه صح.","سر وصف أي أتمتة: فكّري فيها كجملة واحدة: «لما يصير [محفّز]، سوّ [خطوات]، عشان يطلع [نتيجة]». هذي الجملة هي قلب أي Workflow. وبعدها تحدّدين للأداة: المحفّز (Trigger)، الخطوات بالترتيب، والأدوات/التكاملات."],
+ elements:[
+  {name:"المحفّز (Trigger)",desc:"الحدث الذي يبدأ الأتمتة: وصل إيميل؟ تعبّى نموذج؟ وقت محدد كل يوم؟ بدونه لا توجد أتمتة."},
+  {name:"الخطوات (Steps)",desc:"ماذا يحدث بعد المحفّز، خطوة خطوة وبالترتيب الصحيح."},
+  {name:"التكاملات (Integrations)",desc:"الأدوات المستخدمة: Gmail؟ Google Sheets؟ Slack؟ نموذج AI؟"},
+  {name:"الشروط",desc:"إذا فيه قرار في الأتمتة: «إذا كان كذا سوّ كذا، وإلا سوّ ذاك»."},
+  {name:"للـ AI Agent",desc:"حدّدي وظيفته، وش يقرأ، وش القرارات اللي ياخذها، ومتى يتوقف ويرجع لك."}],
+ why:"لأن الأتمتة توفّر ساعات من العمل المتكرر، وتخطيطها الصحيح هو الفرق بين Workflow يشتغل وآخر يخربط.",
+ how:"اكتبي: «ساعدني أخطّط Workflow في n8n. الهدف: [جملة لما يصير… سوّ… عشان…]. حدّد المحفّز، كل خطوة بالترتيب، التكاملات، والشروط. اعرض المخطط كقائمة مرقّمة».",
+ weak:"ساعدني أسوي أتمتة في n8n.",
+ better:"ساعدني أخطّط Workflow في n8n: لما يجي عميل جديد عبر Google Form، يتسجّل في Google Sheets، ويوصله إيميل ترحيبي، وأنا أنبّه في Slack. حدّد لي المحفّز، كل خطوة (Node) بالترتيب، التكاملات المطلوبة، وأي شرط منطقي. اعرض المخطط كقائمة مرقّمة، ثم اسألني إن أبي تفاصيل إعداد أي خطوة.",
+ whyBetter:"الأول كلمة عامة لا تعرف الأداة من وين تبدأ. الثاني يعطي جملة الأتمتة كاملة (محفّز ← خطوات ← نتيجة) والتكاملات، فيخرج مخططًا واضحًا قابلًا للبناء في n8n.",
+ extra:"لأتمتة دعم العملاء: «لما يوصل إيميل في صندوق الدعم، صنّفه، اكتب ردًا مقترحًا، واحفظه كمسودّة. وإذا كان شكوى، نبّهني في Slack. حدّد المحفّز والخطوات والتكاملات».",
+ notes:["دائمًا حدّدي المحفّز — بدونه ما فيه أتمتة.","لا تنسي التكاملات والشروط المنطقية.","الهدف هنا «التخطيط»؛ البناء الفعلي في n8n خطوة تالية."],
+ tip:"صيغي أي أتمتة بجملة «لما يصير… سوّ… عشان…» قبل ما تكتبين البرومبت — تتضح لك الفكرة تلقائيًا."
+},
+{
+ t:"أخطاء شائعة في كتابة البرومبت", short:"7 أخطاء تخرّب نتائجك — وكيف تصحّحين كل واحد فورًا.",
+ idea:"نجمع أكثر الأخطاء شيوعًا التي تخرّب النتائج، ونتعلّم تصحيح كل واحد فورًا.",
+ concept:["معظم النتائج الضعيفة سببها أخطاء متكرّرة بسيطة. لما تعرفينها، تمسكينها بسرعة وتصلحينها بدل الإحباط.","خلينا نمشي على أهم سبعة أخطاء، كل خطأ وعلاجه المباشر، عشان تصير عندك «قائمة تشخيص» ترجعين لها."],
+ elements:[
+  {name:"الطلب الفضفاض",desc:"«اكتب عن كذا» بلا تفصيل. العلاج: حدّدي لمن، ليش، الشكل، القيود."},
+  {name:"نسيان شكل المخرجات",desc:"تطلبين وما تقولين نقاط أو جدول أو فقرة. العلاج: حدّدي الشكل دائمًا."},
+  {name:"طلب كل شيء مرة واحدة",desc:"مهمة ضخمة في رسالة واحدة فتطلع سطحية. العلاج: قسّميها على مراحل، وراجعي بين كل مرحلة."},
+  {name:"بلا سياق",desc:"تتوقعين الأداة تعرف مشروعك. العلاج: عرّفيها بنفسك ووضعك باختصار."},
+  {name:"الاستسلام من أول محاولة",desc:"تطلع نتيجة متوسطة فتقولين «الأداة ضعيفة». العلاج: البرومبت الأول مسوّدة — حسّني."},
+  {name:"الثقة العمياء بالأرقام",desc:"الأداة أحيانًا تخترع. العلاج: قيد «لا تخترع، وقل إن لم تكن متأكدًا»، وتحقّقي من المهم."},
+  {name:"قيود متناقضة",desc:"«مختصر جدًا ومفصّل وشامل في سطرين». العلاج: قيود واضحة ومتّسقة."}],
+ why:"لأن إصلاح خطأ واحد من هذي القائمة يرفع جودة نتيجتك فورًا، وغالبًا يكون سبب إحباطك خطأ بسيط منها.",
+ how:"لما تطلع نتيجة مو زينة، مرّري طلبك على هذي القائمة وابحثي أي خطأ وقعتي فيه، وصلحيه ثم أعيدي الطلب.",
+ weak:"اكتب محتوى احترافي وقصير ومفصّل وشامل عن كل شي في التسويق.",
+ better:"اكتب 5 نصائح تسويقية لأصحاب المتاجر الصغيرة المبتدئين، كل نصيحة في سطرين، عملية وقابلة للتطبيق فورًا، نبرة مباشرة، على شكل قائمة مرقّمة.",
+ whyBetter:"الأول يجمع عدة أخطاء معًا: قيود متناقضة (قصير + مفصّل + شامل)، فضفاض، بلا جمهور ولا شكل. الثاني واضح ومتّسق ومحدّد الجمهور والشكل.",
+ extra:"راجعي آخر برومبت كتبتيه وحاولي تكتشفين أي خطأ من السبعة فيه — غالبًا بتلقين أكثر من واحد، وإصلاحها يغيّر النتيجة تمامًا.",
+ notes:["الوقوع في أكثر من خطأ معًا هو الغالب.","أكثر خطأين شيوعًا: الفضفضة ونسيان شكل المخرجات.","احتفظي بهذي القائمة كـ«تشخيص سريع» لأي نتيجة ضعيفة."],
+ tip:"علّقي قائمة الأخطاء السبعة أمامك، ومرّري عليها أي طلب قبل الإرسال."
+},
+{
+ t:"التطبيق النهائي", short:"العملية الكاملة: من فكرة مبعثرة في راسك إلى برومبت احترافي.",
+ idea:"ندمج كل ما تعلّمناه في عملية واحدة: من فكرة مبعثرة في راسك إلى برومبت احترافي كامل، في خمس خطوات واضحة.",
+ concept:["هذا الدرس هو الذروة. ناخذ فكرة فوضوية، زي اللي تجي في بالك بالضبط، ونحوّلها لبرومبت محترف عبر خمس خطوات.","مثال على فكرة مبعثرة: «أبي شي يساعدني في المحتوى… يمكن خطة… وأبي كمان أتمتة ترسلها… ومدري ودّي بداشبورد أتابع». فوضى، صح؟ نرتّبها بالخطوات الخمس."],
+ elements:[
+  {name:"1) فرّغي الفكرة",desc:"اكتبي كل اللي في راسك بدون ترتيب ولا حكم. بس طلّعيه على الورق أولًا."},
+  {name:"2) مرّريها على فلتر الوضوح",desc:"اسألي: لمن؟ ليش؟ وش الشكل؟ وش القيود؟ هنا تتضح الفكرة (مثلًا: المقصود خطة محتوى لإنستقرام لمبتدئين)."},
+  {name:"3) ركّبي بالمكوّنات الثمانية",desc:"حطي الدور، السياق، الهدف، الجمهور، التفاصيل، القيود، الشكل، ومثال. صار عندك هيكل متين."},
+  {name:"4) اسألني أولًا + مراحل",desc:"لأن المهمة كبيرة، أضيفي «اسألني أولًا» وقسّميها: خطة أولًا، بعدين الأتمتة، بعدين الداشبورد."},
+  {name:"5) شغّلي وحسّني",desc:"شغّلي، قيّمي الناتج، وعدّلي البرومبت (أضف/احذف/مثال)، واطلبي من الأداة تنقد طلبك."}],
+ why:"لأنها العملية التي تحوّلين بها أي فكرة غامضة إلى نتيجة احترافية، في أي مجال، طوال رحلتك مع الأدوات.",
+ how:"امشي على الخطوات الخمس بالترتيب على فكرة حقيقية عندك، ولا تقفزي للبرومبت النهائي قبل تفريغ الفكرة.",
+ weak:"أبي شي يساعدني في المحتوى ويمكن أتمتة وداشبورد.",
+ better:"تصرّف كخبير محتوى (الدور). السياق: أبني حساب إنستقرام يعلّم AI للمبتدئين. الهدف: خطة محتوى 14 يوم. الجمهور: مبتدئون فضوليون. التفاصيل: منشور يومي تعليمي وتحفيزي. القيود: نبرة قريبة، عربي بسيط، بلا مصطلحات معقّدة. الشكل: جدول (اليوم، الفكرة، النوع، CTA). قبل ما تبدأ اسألني أي معلومة ناقصة. (الأتمتة والداشبورد مرحلتين لاحقتين.)",
+ whyBetter:"الأول فكرة فوضوية تجمع ثلاث مهام دفعة واحدة. الثاني نتيجة المرحلة الأولى من العملية: مهمة واحدة واضحة بالمكوّنات الثمانية، والباقي مؤجّل لمراحل.",
+ extra:"طبّقي العملية على فكرتك أنتِ الآن: فرّغيها، مرّريها على فلتر الوضوح، ركّبيها، أضيفي «اسألني أولًا»، ثم شغّلي وحسّني. هذا مشروعك الأول في الكورس.",
+ notes:["لا تقفزي للبرومبت النهائي دون تفريغ الفكرة أولًا.","لا تبني كل شي (خطة + أتمتة + داشبورد) دفعة واحدة.","لا تتخطّي خطوة التحسين الأخيرة."],
+ tip:"احفظي الخطوات الخمس كـ«مسار ثابت» تمشين عليه مع أي فكرة جديدة."
+}
+];
+
+const formula=[
+ {ic:"🎯",name:"الهدف",desc:"النتيجة المحددة اللي تبيها — مو الموضوع.",ex:"بدل «اكتب عن المنتج» → <b>«اكتب وصف يقنع الزائر يضغط شراء»</b>"},
+ {ic:"🧭",name:"السياق",desc:"معلومات عنك وعن وضعك تحوّل النتيجة من عامة لمفصّلة لك.",ex:"<b>«أنا مدرّبة في تمكّن AI وأطلق ورشة n8n…»</b>"},
+ {ic:"🎭",name:"الدور",desc:"«تصرّف كأنك…» تضبط مستوى وأسلوب الجواب.",ex:"<b>«تصرّف كخبير تسويق محتوى محترف»</b>"},
+ {ic:"📝",name:"التفاصيل",desc:"الأرقام والأسماء والنقاط اللي لازم تنذكر — تمنع التخمين.",ex:"<b>«الورشة السبت 8م، مدتها ساعة، عملية»</b>"},
+ {ic:"🚧",name:"القيود",desc:"الحدود والممنوعات: الطول، النبرة، اللغة.",ex:"<b>«5 أسطر، عربي بسيط، بدون مصطلحات»</b>"},
+ {ic:"📦",name:"شكل المخرجات",desc:"كيف تبي الناتج؟ أكثر شي ينساه الناس.",ex:"<b>«جدول بأعمدة: اليوم، الفكرة، النوع»</b>"},
+ {ic:"💡",name:"الأمثلة",desc:"«أبيه يطلع زي كذا» — أقوى تقنية على الإطلاق.",ex:"<b>«مثال للنبرة: ما يحتاج تكون مبرمج…»</b>"}
+];
+
+const challengeSteps=[
+ ["اكتبي الفكرة","فرّغي كل اللي في راسك بدون ترتيب."],
+ ["حدّدي الهدف","وش النتيجة المحددة اللي تبيها بالضبط؟"],
+ ["حدّدي المخرجات","نقاط؟ جدول؟ تصميم؟ خطة؟ حدّدي الشكل."],
+ ["خلي AI يسألك","أضيفي «قبل ما تبدأ، اسألني الأسئلة المهمة»."],
+ ["حسّني البرومبت","شغّلي، قيّمي، وعدّلي البرومبت (أضف/احذف/مثال)."],
+ ["شاركيه في المجتمع","انشري البرومبت + النتيجة بوسم #تحدي_تمكّن."]
+];
+
+const baPairs=[
+ {weak:"صمم لي داشبورد",strong:"صمم لي Prototype لداشبورد عربي RTL لإدارة المهام، يحتوي على KPI Cards، جدول، تقويم، ومساعد AI، بألوان فاتحة وبيانات وهمية، وقابل للربط لاحقًا مع Database و API.",why:["حدّد اللغة والاتجاه","عدّد المكوّنات بدقة","قيود الأسلوب والبيانات","قابلية التوسّع"]},
+ {weak:"اكتب لي بوست عن الذكاء الاصطناعي",strong:"اكتب بوست لمجتمع تمكّن AI موجّه لمبتدئين مترددين، هدفه يطمئنهم إن البداية سهلة، 5 أسطر، نبرة قريبة محفّزة، ينتهي بسؤال يشجّع التفاعل.",why:["جمهور محدد","هدف واضح","قيود الطول والنبرة","CTA في النهاية"]},
+ {weak:"حلّل لي هالتقرير",strong:"حلّل التقرير لصاحب متجر يقرّر ميزانية إعلانه: 5 رؤى، 3 مخاطر، 3 توصيات، وجدول أرقام. اعتمد على الملف فقط ولا تخترع أرقام.",why:["زاوية تحليل واضحة","مخرجات تنفيذية","قيد أمان ضد الاختراع"]}
+];
+
+/* ===== render lessons ===== */
+const grid=document.getElementById('lessonGrid');
+function elementsHTML(els){
+  return '<div class="elist">'+els.map(e=>{
+    let mini='';
+    if(e.weak&&e.better){
+      mini=`<div class="mini">
+        <div class="mbox mw"><span class="mt">❌ ضعيف</span>${e.weak}</div>
+        <div class="mbox mg"><span class="mt">✅ أفضل</span>${e.better}</div></div>`;
+    }
+    return `<div class="elem"><div class="en"><span class="ed"></span>${e.name}</div><div class="edesc">${e.desc}</div>${mini}</div>`;
+  }).join('')+'</div>';
+}
+function detailHTML(l){
+  return `<div class="detail">
+    <div class="dsec"><div class="dlabel">💡 فكرة الدرس</div><p>${l.idea}</p></div>
+    <div class="dsec"><div class="dlabel">📖 شرح المفهوم ببساطة</div>${l.concept.map(c=>`<p>${c}</p>`).join('')}</div>
+    <div class="dsec"><div class="dlabel">🧩 العناصر / المكوّنات</div>${elementsHTML(l.elements)}</div>
+    <div class="dsec"><div class="dlabel">⭐ لماذا هذا الدرس مهم؟</div><p>${l.why}</p></div>
+    <div class="dsec"><div class="dlabel">✍️ كيف نكتبه داخل البرومبت؟</div><p>${l.how}</p></div>
+    <div class="dsec"><div class="dlabel">⚖️ مثال ضعيف ومثال أفضل</div>
+      <div class="ex2">
+        <div class="ebox ew"><span class="eh">❌ Prompt ضعيف</span><div class="etxt">${l.weak}</div></div>
+        <div class="ebox es"><span class="eh">✅ Prompt أفضل</span><div class="etxt">${l.better}</div></div>
+      </div>
+      <div class="whybetter"><b>ليش الثاني أفضل؟</b> ${l.whyBetter}</div>
+    </div>
+    <div class="dsec"><div class="dlabel">🔁 مثال عملي إضافي</div><p>${l.extra}</p></div>
+    <div class="dsec"><div class="dlabel">📌 ملاحظات مهمة</div><ul class="notes">${l.notes.map(n=>`<li>${n}</li>`).join('')}</ul></div>
+    <div class="dsec"><div class="dlabel">⚡ نصيحة سريعة</div><div class="tipbox"><span class="tk">💡</span><div>${l.tip}</div></div></div>
+  </div>`;
+}
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const studied=new Set();
+lessons.forEach((l,i)=>{
+  const c=palette[i%palette.length];
+  const el=document.createElement('div');
+  el.className='lesson';el.id='lesson-'+i;
+  el.style.setProperty('--c1',c[0]);el.style.setProperty('--c2',c[1]);
+  el.innerHTML=`<div class="studied">✓</div>
+    <div class="num">${AR(i+1)}</div>
+    <div class="ltitle">${l.t}</div>
+    <div class="lshort">${l.short}</div>
+    <div class="lrow">
+      <span class="ltag">الدرس ${AR(i+1)}</span>
+      <button class="explain-btn" data-i="${i}">📖 شرح الدرس</button>
+    </div>
+    ${detailHTML(l)}`;
+  grid.appendChild(el);
+});
+grid.addEventListener('click',e=>{
+  const b=e.target.closest('.explain-btn');if(!b)return;
+  const i=+b.dataset.i;const card=document.getElementById('lesson-'+i);
+  const opening=!card.classList.contains('open');
+  card.classList.toggle('open');
+  b.innerHTML=opening?'▲ إخفاء الشرح':'📖 شرح الدرس';
+  if(opening){
+    const firstTime=!studied.has(i);
+    studied.add(i);card.classList.add('studied-on');updateProgress();
+    if(firstTime)sfx('ok');
+    setTimeout(()=>card.scrollIntoView({behavior:'smooth',block:'start'}),120);
+  }
+});
+function updateProgress(){
+  const p=Math.round(studied.size/lessons.length*100);
+  document.getElementById('progFill').style.width=p+'%';
+  document.getElementById('progPct').textContent=p+'%';
+  document.getElementById('progLbl').textContent=AR(studied.size)+' / '+AR(lessons.length)+' دروس';
+  if(studied.size===lessons.length){toast('أنهيتِ كل الدروس 🎉');sfx('chime')}
+}
+
+/* ===== formula ===== */
+const eq=document.getElementById('formulaEq');
+formula.forEach((f,i)=>{
+  if(i>0){const p=document.createElement('span');p.className='fplus';p.textContent='+';eq.appendChild(p);}
+  const el=document.createElement('div');el.className='fpart';
+  el.innerHTML=`<div class="fic">${f.ic}</div><div class="fname">${f.name}</div>`;
+  el.onclick=()=>{
+    document.getElementById('formulaDetail').innerHTML=
+     `<div class="fd-name">${f.ic} ${f.name}</div><div class="fd-desc">${f.desc}</div><div class="fd-ex">مثال سريع: ${f.ex}</div>`;
+    [...eq.querySelectorAll('.fpart')].forEach(x=>x.style.outline='');
+    el.style.outline='3px solid var(--flower)';el.style.outlineOffset='2px';
+    sfx('pop');
+  };
+  eq.appendChild(el);
+});
+
+/* ===== challenge ===== */
+const cs=document.getElementById('challengeSteps');
+challengeSteps.forEach((s,i)=>{
+  const el=document.createElement('div');el.className='step';
+  el.innerHTML=`<div class="sn">${AR(i+1)}</div><div class="stx"><b>${s[0]}</b><span>${s[1]}</span></div>`;
+  cs.appendChild(el);
+});
+
+/* ===== before/after ===== */
+let baIndex=0;
+function renderBA(){
+  const p=baPairs[baIndex];
+  document.getElementById('baBox').innerHTML=`
+   <div class="col weak"><span class="htag">❌ Prompt ضعيف</span>
+     <div class="ptext">${p.weak}</div>
+     <div class="why">المشكلة: عام، بلا جمهور، بلا شكل، بلا قيود.</div></div>
+   <div class="col strong"><span class="htag">✅ Prompt قوي</span>
+     <div class="ptext">${p.strong}</div>
+     <div class="why">ليش أقوى؟ ${p.why.map(w=>`<span>${w}</span>`).join(' ')}</div></div>`;
+}
+renderBA();
+function cycleExample(){baIndex=(baIndex+1)%baPairs.length;renderBA();sfx('pop')}
+
+/* ===== التبويبات + ربطها بالأزرار الجانبية والصوت ===== */
+const tabs=[...document.querySelectorAll('.tab')],secs=[...document.querySelectorAll('.section')];
+let cur=0;
+function go(i){
+  i=Math.max(0,Math.min(secs.length-1,i));
+  tabs.forEach((x,k)=>x.classList.toggle('active',k===i));
+  secs.forEach((x,k)=>x.classList.toggle('show',k===i));
+  cur=i;window.scrollTo({top:0,behavior:'smooth'});
+  if(window.__deck&&window.__deck.onChange)window.__deck.onChange(i);
+}
+function goId(id){const k=secs.findIndex(s=>s.id===id);if(k>=0)go(k)}
+window.__deck={go,goId,sl:secs,get cur(){return cur}};
+tabs.forEach((t,i)=>{t.onclick=()=>go(i)});
+
+/* ===== copy + toast ===== */
+function copyTpl(id){
+  const txt=document.getElementById(id).innerText;
+  const ok=()=>{toast('تم نسخ القالب! الصقيه في ChatGPT أو Claude 📋');sfx('pop')};
+  const fb=()=>{try{const a=document.createElement('textarea');a.value=txt;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}catch(e){toast('حدّدي النص وانسخيه يدويًا')}};
+  try{navigator.clipboard.writeText(txt).then(ok,fb)}catch(e){fb()}
+}
+let toastT;
+function toast(msg){
+  document.getElementById('toastMsg').textContent=msg;
+  const t=document.getElementById('toast');t.classList.add('show');
+  clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600);
+}
+</script>
+<script src="../deck-ui.js?v=2" data-home="../" data-home-label="كلود كود" data-sound="on" data-key="promptcourse"></script>
+</body>
+</html>
