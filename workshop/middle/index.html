@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>البيئة التعليمية في الذكاء الاصطناعي · المرحلة المتوسطة | المدربة هيله فهد</title>
 <meta name="description" content="عرض تفاعلي مستقل من ٢٥ شريحة عن البيئة التعليمية في الذكاء الاصطناعي للمرحلة المتوسطة (بنات) مع مقاطع تعليمية ومؤثرات — المدربة هيله فهد.">
-<meta name="theme-color" content="#D8003E">
-<link rel="icon" href="../../logo.png">
+<meta name="theme-color" content="#916848">
+<link rel="icon" href="img/logo-mjma.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FFE8EF;--paper:#FFF4F7;--flower:#D8003E;--stem:#B8862B;--line:#FFC2D4;--ink:#1A0B10;--core:#1A0B10;
-  --sage:#C98A9B;--taupe:#7A3F52;--rule:rgba(26,11,16,.14);
+  --bg:#F5E9DC;--paper:#FBF5EF;--flower:#916848;--stem:#B8862B;--line:#E6CFB4;--ink:#2E1D12;--core:#2E1D12;
+  --sage:#B99677;--taupe:#7A5A44;--rule:rgba(46,29,18,.14);
   --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -39,7 +39,7 @@ header>*{pointer-events:auto}
 #garden{position:absolute;inset:0;width:100%;height:100%;display:block}
 #typer{position:absolute;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px;caret-color:transparent;pointer-events:none;border:0}
 .hero-top{position:absolute;top:calc(92px + var(--safe-t));left:0;right:0;text-align:center;pointer-events:none}
-.kicker{display:inline-block;font-size:15px;color:var(--taupe);border:1px solid var(--rule);border-radius:999px;padding:4px 16px;background:rgba(255,244,247,.7)}
+.kicker{display:inline-block;font-size:15px;color:var(--taupe);border:1px solid var(--rule);border-radius:999px;padding:4px 16px;background:rgba(251,245,239,.7)}
 .hero-bottom{position:absolute;left:22px;right:22px;bottom:calc(30px + var(--safe-b));display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;pointer-events:none}
 .hero-bottom>*{pointer-events:auto}
 .hints{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:var(--taupe);opacity:.9}
@@ -53,12 +53,12 @@ section.block{padding:90px 22px;max-width:1080px;margin:0 auto}
 .eyebrow{font-size:12px;color:var(--taupe);text-transform:uppercase}
 h2{font-family:"Amiri",serif;font-size:clamp(34px,5vw,54px);line-height:1.25;margin:6px 0 18px}
 h2 em{font-style:normal;color:var(--flower)}
-.lead{font-size:18px;color:#33202A;max-width:680px}
+.lead{font-size:18px;color:#3B2A1E;max-width:680px}
 .grid{display:grid;gap:14px}
 .g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
 .card{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:22px}
 .card h3{font-size:19px;margin-bottom:4px}
-.card p{color:#4A2A35;font-size:15px}
+.card p{color:#4E3727;font-size:15px}
 .card .ic{width:40px;height:40px;margin-bottom:12px}
 .facts{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .facts div{padding:18px 4px;border-inline-start:1px solid var(--rule)}
@@ -69,12 +69,12 @@ h2 em{font-style:normal;color:var(--flower)}
 
 /* trainer */
 .trainer{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:center}
-.trainer .logo{width:100%;max-width:280px;border-radius:50%;box-shadow:0 30px 60px -30px rgba(26,11,16,.35)}
+.trainer .logo{width:100%;max-width:280px;border-radius:50%;box-shadow:0 30px 60px -30px rgba(46,29,18,.35)}
 .badges{display:grid;gap:12px;margin-top:22px}
 .badge{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:14px 16px}
 .badge .dot{flex:none;width:12px;height:12px;border-radius:50%;background:var(--flower);margin-top:9px}
 .badge b{display:block}
-.badge span{font-size:14px;color:#4A2A35}
+.badge span{font-size:14px;color:#4E3727}
 .license{margin-top:16px;display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:12px}
 .license img{width:150px;border-radius:10px;border:1px solid var(--rule);cursor:zoom-in}
 .license small{color:var(--taupe);font-size:13px}
@@ -117,12 +117,12 @@ textarea{min-height:90px;resize:vertical}
 .policy summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between}
 .policy summary::after{content:"+";font-family:"DM Mono";color:var(--taupe)}
 .policy details[open] summary::after{content:"−"}
-.policy ul{margin:10px 22px 0;color:#4A2A35}
+.policy ul{margin:10px 22px 0;color:#4E3727}
 footer{text-align:center;padding:40px 22px calc(40px + var(--safe-b));color:var(--taupe);font-size:13px;border-top:1px solid var(--rule)}
 footer img{width:56px;border-radius:50%;margin-bottom:8px}
 
 /* modal */
-.modal{position:fixed;inset:0;z-index:50;background:rgba(26,11,16,.55);display:none;align-items:center;justify-content:center;padding:22px}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(46,29,18,.55);display:none;align-items:center;justify-content:center;padding:22px}
 .modal.on{display:flex}
 .modal .box{background:var(--bg);border-radius:26px;padding:30px;max-width:460px;text-align:center}
 .modal img.lic{max-width:100%;border-radius:12px}
@@ -164,8 +164,8 @@ html,body{height:100%;overflow:hidden}
 .bar-top{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + var(--safe-t)) 18px 10px;pointer-events:none}
 .bar-top>*{pointer-events:auto}
 .bar-top .brand img{width:40px;height:40px}
-.cnt{font-size:13px;color:var(--taupe);background:rgba(255,244,247,.88);border:1px solid var(--rule);border-radius:999px;padding:4px 14px;direction:ltr}
-.secname{font-size:13px;color:var(--taupe);background:rgba(255,244,247,.88);border:1px solid var(--rule);border-radius:999px;padding:4px 14px}
+.cnt{font-size:13px;color:var(--taupe);background:rgba(251,245,239,.88);border:1px solid var(--rule);border-radius:999px;padding:4px 14px;direction:ltr}
+.secname{font-size:13px;color:var(--taupe);background:rgba(251,245,239,.88);border:1px solid var(--rule);border-radius:999px;padding:4px 14px}
 .nav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:14px;padding:12px 18px calc(12px + var(--safe-b));background:linear-gradient(transparent,var(--bg) 40%)}
 .nav .pill{padding:10px 18px}
 .prog{flex:1;height:6px;border-radius:99px;background:var(--rule);overflow:hidden}
@@ -175,16 +175,16 @@ html,body{height:100%;overflow:hidden}
 .tab{border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:8px 18px;font-weight:600;font-size:15px}
 .tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .cols{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:stretch;margin-top:6px}
-.stage{position:relative;min-height:400px;border-radius:26px;border:1px solid var(--rule);background:radial-gradient(circle at 50% 38%,#FFF4F7 0,var(--paper) 55%,#F3D4DE 100%);overflow:hidden}
+.stage{position:relative;min-height:400px;border-radius:26px;border:1px solid var(--rule);background:radial-gradient(circle at 50% 38%,#FBF5EF 0,var(--paper) 55%,#EAD6C2 100%);overflow:hidden}
 .stage .hint{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-size:12px;color:var(--taupe);pointer-events:none}
 .stage .tagc{position:absolute;top:12px;inset-inline-start:14px;font-size:12px;color:var(--taupe);pointer-events:none}
 .nogl{display:grid;place-items:center;height:100%;color:var(--taupe);padding:20px;text-align:center}
-.info p{margin-bottom:10px;color:#33202A;font-size:15.5px}
+.info p{margin-bottom:10px;color:#3B2A1E;font-size:15.5px}
 .items{display:grid;gap:8px;margin:10px 0}
 .it{text-align:start;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:10px 14px;display:block;width:100%;transition:border-color .15s,background .15s}
 .it b{display:block;font-size:15.5px}
-.it span{display:block;font-size:13.5px;color:#5B3442;margin-top:2px}
-.it.on{border-color:var(--flower);background:#FFE8EF}
+.it span{display:block;font-size:13.5px;color:#6B4A35;margin-top:2px}
+.it.on{border-color:var(--flower);background:#F5E9DC}
 .ex{background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 14px;font-size:14px;margin-top:6px}
 .ex small{opacity:.65;display:block;font-size:11px}
 .say{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:16px 20px;font-size:16px}
@@ -207,25 +207,25 @@ html,body{height:100%;overflow:hidden}
 .subs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .subs a{font-size:12.5px;border:1px solid var(--rule);border-radius:999px;padding:3px 12px;background:var(--bg);cursor:pointer;font-weight:500;text-decoration:none}
 .subs a:hover{border-color:var(--flower)}
-.term{direction:ltr;background:#1b1917;color:#F6D9E2;border-radius:18px;overflow:hidden;font-family:"DM Mono",ui-monospace,monospace;font-size:13.5px;box-shadow:0 30px 60px -30px rgba(26,11,16,.5)}
-.term .th{display:flex;gap:7px;align-items:center;padding:10px 14px;background:#2A1119}
-.term .th i{width:11px;height:11px;border-radius:50%;background:#D8003E}.term .th i:nth-child(2){background:#d9a92b}.term .th i:nth-child(3){background:#5E8B4E}
-.term .th span{margin-left:10px;color:#B07B8B;font-size:12px}
+.term{direction:ltr;background:#1b1917;color:#EEDDCB;border-radius:18px;overflow:hidden;font-family:"DM Mono",ui-monospace,monospace;font-size:13.5px;box-shadow:0 30px 60px -30px rgba(46,29,18,.5)}
+.term .th{display:flex;gap:7px;align-items:center;padding:10px 14px;background:#2E1D12}
+.term .th i{width:11px;height:11px;border-radius:50%;background:#916848}.term .th i:nth-child(2){background:#d9a92b}.term .th i:nth-child(3){background:#5E8B4E}
+.term .th span{margin-left:10px;color:#B99677;font-size:12px}
 .term .tb{padding:14px 16px;min-height:300px;max-height:46vh;overflow:auto;line-height:1.75}
-.tl-u{color:#fff}.tl-u b{color:#D8003E}
-.tl-a{color:#F6D9E2}.tl-t{color:#C98A9B}.tl-q{color:#FFC2D4}.tl-ok{color:#8fc07a}
+.tl-u{color:#fff}.tl-u b{color:#916848}
+.tl-a{color:#EEDDCB}.tl-t{color:#B99677}.tl-q{color:#E6CFB4}.tl-ok{color:#8fc07a}
 .tl-u,.tl-a,.tl-t,.tl-q,.tl-ok{white-space:pre-wrap;display:block}
-.cur{display:inline-block;width:8px;height:15px;background:#F6D9E2;vertical-align:-2px;animation:bl 1s steps(1) infinite}
+.cur{display:inline-block;width:8px;height:15px;background:#EEDDCB;vertical-align:-2px;animation:bl 1s steps(1) infinite}
 @keyframes bl{50%{opacity:0}}
 .roles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:8px}
 .role{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:16px}
 .role h3{margin-bottom:2px}
 .role .tag{display:inline-block;font-size:12px;background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--taupe);margin-bottom:6px}
-.role p{font-size:14px;color:#4A2A35}
+.role p{font-size:14px;color:#4E3727}
 .role .prompt{margin:8px 0 0}
 .opt{display:block;width:100%;text-align:start;border:1px solid var(--rule);background:var(--paper);border-radius:14px;padding:12px 16px;margin-top:8px;font-size:16px}
-.opt.ok{background:#FBE3EA;border-color:var(--stem)}
-.opt.no{background:#FFD3E0;border-color:var(--flower)}
+.opt.ok{background:#F4E8DA;border-color:var(--stem)}
+.opt.no{background:#EAD7C1;border-color:var(--flower)}
 .fm{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
 .fm label{font-size:13px;font-weight:600;display:block;margin-bottom:3px}
 .fm input{width:100%;font:inherit;font-size:15px;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:9px 12px}
@@ -234,29 +234,29 @@ html,body{height:100%;overflow:hidden}
 .chip{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:7px 16px;font-size:14.5px;font-weight:600}
 .chip.on{background:var(--ink);color:var(--bg)}
 .pv{display:grid;grid-template-columns:1fr 1.1fr;gap:18px;align-items:start}
-.mock{border:1px solid var(--rule);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -34px rgba(26,11,16,.5);transition:background .4s}
-.mock .url{background:#F3D4DE;padding:7px 12px;font-size:12px;color:#7A3F52;direction:ltr;display:flex;justify-content:space-between;gap:8px}
+.mock{border:1px solid var(--rule);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -34px rgba(46,29,18,.5);transition:background .4s}
+.mock .url{background:#EAD6C2;padding:7px 12px;font-size:12px;color:#7A5A44;direction:ltr;display:flex;justify-content:space-between;gap:8px}
 .mock .pg{padding:18px;min-height:300px;transition:all .4s;font-family:"IBM Plex Sans Arabic",sans-serif}
 .mock h4{font-size:20px;margin-bottom:4px;font-family:"Amiri",serif;font-size:26px}
 .mock .sv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
 .mock .sv div{border:1px solid #bbb;padding:10px 4px;text-align:center;font-size:13px;border-radius:2px;transition:all .4s}
 .mock .fo{display:none;margin-top:8px}.mock .fo div{height:22px;border:1px solid #bbb;margin-bottom:6px}.mock .fo b{display:block;text-align:center;padding:6px;background:#bbb;font-size:13px}
 .mock .ok{display:none;margin-top:10px;font-size:13px;font-weight:700}
-.mock[data-s="2"] .pg,.mock[data-s="3"] .pg,.mock[data-s="4"] .pg{background:#FFE8EF}
-.mock[data-s="2"] h4,.mock[data-s="3"] h4,.mock[data-s="4"] h4{color:#D8003E}
-.mock[data-s="2"] .sv div,.mock[data-s="3"] .sv div,.mock[data-s="4"] .sv div{background:#FFF4F7;border-color:#D8003E;border-radius:14px;color:#1A0B10}
+.mock[data-s="2"] .pg,.mock[data-s="3"] .pg,.mock[data-s="4"] .pg{background:#F5E9DC}
+.mock[data-s="2"] h4,.mock[data-s="3"] h4,.mock[data-s="4"] h4{color:#916848}
+.mock[data-s="2"] .sv div,.mock[data-s="3"] .sv div,.mock[data-s="4"] .sv div{background:#FBF5EF;border-color:#916848;border-radius:14px;color:#2E1D12}
 .mock[data-s="3"] .fo,.mock[data-s="4"] .fo{display:block}
-.mock[data-s="3"] .fo b,.mock[data-s="4"] .fo b{background:#D8003E;color:#fff;border-radius:999px}
+.mock[data-s="3"] .fo b,.mock[data-s="4"] .fo b{background:#916848;color:#fff;border-radius:999px}
 .mock[data-s="3"] .fo div,.mock[data-s="4"] .fo div{border-radius:10px}
 .mock[data-s="4"] .ok{display:block;color:#3b7a2b}
 .stp{display:grid;gap:8px}
 .stp button{text-align:start;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:10px 14px;font-size:14.5px}
 .stp button b{display:block}
-.stp button.on{border-color:var(--flower);background:#FFE8EF}
+.stp button.on{border-color:var(--flower);background:#F5E9DC}
 .checks{display:grid;gap:8px;margin-top:10px}
 .checks label{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:10px 14px;font-weight:500;cursor:pointer;font-size:15px}
 .checks input{width:20px;height:20px;margin-top:4px;accent-color:var(--flower);flex:none}
-.checks label.done{border-color:var(--stem);background:#FBE3EA}
+.checks label.done{border-color:var(--stem);background:#F4E8DA}
 .bar{height:8px;background:var(--rule);border-radius:99px;overflow:hidden;margin-top:12px}
 .bar i{display:block;height:100%;width:0;background:var(--flower);transition:width .3s}
 .cmp{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px;background:var(--paper);border-radius:14px;overflow:hidden}
@@ -265,86 +265,86 @@ html,body{height:100%;overflow:hidden}
 
 .fcols .card{margin-bottom:10px}.fcols .card h3{font-size:17px}.fcols .card p{font-size:14px}
 .ptag{display:inline-block;font-size:12px;background:var(--flower);color:#fff;border-radius:999px;padding:2px 12px;margin-bottom:8px;width:max-content}
-.fcols .prompt p{color:var(--bg);font-size:14px}.fcols .prompt{padding:10px 14px}.fsteps{list-style:arabic-indic;margin:0 0 6px;padding-inline-start:22px;font-size:14.5px;line-height:1.9;color:#33202A}
+.fcols .prompt p{color:var(--bg);font-size:14px}.fcols .prompt{padding:10px 14px}.fsteps{list-style:arabic-indic;margin:0 0 6px;padding-inline-start:22px;font-size:14.5px;line-height:1.9;color:#3B2A1E}
 @media (max-width:860px){.cols,.pv,.tocg,.roles,.fm{grid-template-columns:1fr}.stage{min-height:340px}.sl{padding-inline:16px}.secname{display:none}.nav .pill span{display:none}}
 @media (prefers-reduced-motion:reduce){.sl{transition:none}}
 
 /* ---------- crimson motion look ---------- */
-html,body{background:#D8003E}
-#bgv{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% center;z-index:0;background:#D8003E}
+html,body{background:#916848}
+#bgv{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% center;z-index:0;background:#916848}
 .bar-top,.nav,#deck{position:relative;z-index:2}
 .bar-top,.nav{position:fixed}
 #deck{position:fixed;inset:0;z-index:2}
-.nav{background:linear-gradient(transparent,rgba(160,0,40,.55) 60%)}
+.nav{background:linear-gradient(transparent,rgba(92,58,38,.55) 60%)}
 #bgv{transition:opacity .6s}body.inner #bgv{opacity:.85}
 .sl h2,.sl .eyebrow,.sl .lead,.sl .info>p,.sl .note,.sl>.wrap>p{color:#fff}
-.sl h2 em{color:#FFE2A8;font-style:normal}
+.sl h2 em{color:#F0D3A4;font-style:normal}
 .sl .eyebrow{color:rgba(255,255,255,.85)}
-.card,.role,.stage,.it,.tocg button,.term,.cmp{box-shadow:0 10px 30px rgba(120,0,30,.22)}
-.stage{background:linear-gradient(#FFF4F7,#FFE0EA)}
+.card,.role,.stage,.it,.tocg button,.term,.cmp{box-shadow:0 10px 30px rgba(92,58,38,.22)}
+.stage{background:linear-gradient(#FBF5EF,#F2E3D2)}
 #hero{cursor:default;background:transparent}
 .kicker{color:#fff;background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.45);backdrop-filter:blur(6px)}
 .hero-title{position:absolute;left:5vw;bottom:calc(11vh + var(--safe-b));max-width:46vw;color:#fff;display:flex;flex-direction:column;gap:8px;align-items:flex-start;opacity:0;animation:ht 1s 1.6s forwards}
 .hero-title h1{font-family:"Amiri",serif;font-size:clamp(56px,9vw,128px);line-height:1;text-shadow:0 6px 30px rgba(110,0,30,.35)}
-.hero-title p{font-size:clamp(16px,2vw,24px);color:#FFE2A8}
+.hero-title p{font-size:clamp(16px,2vw,24px);color:#F0D3A4}
 .hero-title small{font-size:13px;opacity:.85}
 @keyframes ht{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media (max-width:860px){#bgv{object-position:84% center}.hero-title{left:5vw;right:5vw;max-width:none;bottom:calc(16vh + var(--safe-b))}}
 @media (prefers-reduced-motion:reduce){.hero-title{animation:none;opacity:1}}
-.prog{background:rgba(255,255,255,.28)}.prog i{background:#FFE2A8}
+.prog{background:rgba(255,255,255,.28)}.prog i{background:#F0D3A4}
 .hero-title p,.hero-title small{text-shadow:0 2px 14px rgba(110,0,30,.9),0 0 3px rgba(110,0,30,.7)}
 @media (max-width:860px){.hero-title{bottom:calc(9vh + var(--safe-b))}.hero-title p{color:#fff}}
-.fsteps{background:rgba(255,244,247,.96);border-radius:18px;padding:14px 40px 14px 18px;box-shadow:0 10px 30px rgba(120,0,30,.22)}
-.ptag{background:#1A0B10;color:#FFE2A8}
-.hero-bio{margin-top:10px;display:flex;flex-direction:column;gap:2px;font-size:14px;line-height:1.7;background:rgba(120,0,30,.42);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:10px 16px;backdrop-filter:blur(8px);text-shadow:none}
-.hero-bio b{color:#FFE2A8;font-size:15px}
+.fsteps{background:rgba(251,245,239,.96);border-radius:18px;padding:14px 40px 14px 18px;box-shadow:0 10px 30px rgba(92,58,38,.22)}
+.ptag{background:#2E1D12;color:#F0D3A4}
+.hero-bio{margin-top:10px;display:flex;flex-direction:column;gap:2px;font-size:14px;line-height:1.7;background:rgba(92,58,38,.42);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:10px 16px;backdrop-filter:blur(8px);text-shadow:none}
+.hero-bio b{color:#F0D3A4;font-size:15px}
 /* ===== المرحلة المتوسطة: موشن جرافيك ===== */
 .rv{opacity:0;transform:translateY(16px)}
 .sl.on .rv{animation:rvin .7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i,0)*.09s + .12s)}
 @keyframes rvin{to{opacity:1;transform:none}}
 .hero-title{max-width:56vw}.hero-title h1{font-size:clamp(34px,5.6vw,80px);line-height:1.18}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0}
-.stat{background:rgba(255,244,247,.14);border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:14px;text-align:center;color:#fff;backdrop-filter:blur(6px)}
-.stat b{display:block;font-family:"Amiri",serif;font-size:clamp(34px,5vw,54px);line-height:1.1;color:#FFE2A8}
+.stat{background:rgba(251,245,239,.14);border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:14px;text-align:center;color:#fff;backdrop-filter:blur(6px)}
+.stat b{display:block;font-family:"Amiri",serif;font-size:clamp(34px,5vw,54px);line-height:1.1;color:#F0D3A4}
 .stat span{font-size:14px}
-.vis{background:linear-gradient(#FFF4F7,#FFE0EA);border-radius:22px;padding:14px;box-shadow:0 10px 30px rgba(120,0,30,.22);display:flex;align-items:center;justify-content:center}
+.vis{background:linear-gradient(#FBF5EF,#F2E3D2);border-radius:22px;padding:14px;box-shadow:0 10px 30px rgba(92,58,38,.22);display:flex;align-items:center;justify-content:center}
 .vis svg{width:100%;height:auto;max-height:340px}
 .dsh{animation:dsh 1s linear infinite}@keyframes dsh{to{stroke-dashoffset:-24}}
 .pls circle,.nd{animation:pu 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 .pls circle:nth-child(2){animation-delay:.25s}.pls circle:nth-child(3){animation-delay:.5s}
 @keyframes pu{50%{transform:scale(1.5);opacity:.65}}
-.nd{fill:#D8003E}
-.ln{stroke:#D8003E;stroke-opacity:.16;stroke-width:1.2}.ln.act{stroke-opacity:.85;stroke-dasharray:5 6;animation:dsh 1.1s linear infinite}
-.tipline{color:#FFE2A8;font-size:20px;font-weight:700;text-align:center;margin-top:12px}
-.ul{margin:6px 0 0;padding-inline-start:20px;line-height:1.9;font-size:15px;color:#33202A}
-.tl{display:flex;gap:8px}.tseg{background:#fff;border-radius:16px;padding:12px 12px 16px;position:relative;overflow:hidden;box-shadow:0 10px 30px rgba(120,0,30,.22);min-width:0}
-.tb{display:flex;align-items:baseline;gap:6px;margin-bottom:4px}.tb b{font-family:"Amiri",serif;font-size:30px;color:#D8003E}.tb span{font-size:12px;color:#7A3F52}
-.tseg p{font-size:13.5px;color:#33202A;line-height:1.6}
-.tseg::after{content:"";position:absolute;inset-inline:0;bottom:0;height:6px;background:#D8003E;transform-origin:right;transform:scaleX(0)}
+.nd{fill:#916848}
+.ln{stroke:#916848;stroke-opacity:.16;stroke-width:1.2}.ln.act{stroke-opacity:.85;stroke-dasharray:5 6;animation:dsh 1.1s linear infinite}
+.tipline{color:#F0D3A4;font-size:20px;font-weight:700;text-align:center;margin-top:12px}
+.ul{margin:6px 0 0;padding-inline-start:20px;line-height:1.9;font-size:15px;color:#3B2A1E}
+.tl{display:flex;gap:8px}.tseg{background:#fff;border-radius:16px;padding:12px 12px 16px;position:relative;overflow:hidden;box-shadow:0 10px 30px rgba(92,58,38,.22);min-width:0}
+.tb{display:flex;align-items:baseline;gap:6px;margin-bottom:4px}.tb b{font-family:"Amiri",serif;font-size:30px;color:#916848}.tb span{font-size:12px;color:#7A5A44}
+.tseg p{font-size:13.5px;color:#3B2A1E;line-height:1.6}
+.tseg::after{content:"";position:absolute;inset-inline:0;bottom:0;height:6px;background:#916848;transform-origin:right;transform:scaleX(0)}
 .sl.on .tseg::after{animation:grow 1s forwards;animation-delay:calc(var(--i)*.9s + .6s)}
 @keyframes grow{to{transform:scaleX(1)}}
 .subpanel{display:grid;gap:10px;grid-template-columns:1fr 1fr}.subpanel .prompt{grid-column:1/-1}
-.game,.quizbox{background:rgba(255,244,247,.96);border-radius:22px;padding:18px;color:#1A0B10;box-shadow:0 10px 30px rgba(120,0,30,.22)}
-.game .gq,.quizbox .lead{font-size:19px;font-weight:600;margin-bottom:10px;color:#1A0B10;max-width:none}
-.gf{margin-top:10px;font-size:15px;padding:10px 14px;border-radius:12px}.gf.ok{background:#FBE3EA;color:#1A0B10}.gf.no{background:#FFD3E0;color:#1A0B10}
-.gsc{font-size:13px;color:#7A3F52;margin-bottom:6px}
+.game,.quizbox{background:rgba(251,245,239,.96);border-radius:22px;padding:18px;color:#2E1D12;box-shadow:0 10px 30px rgba(92,58,38,.22)}
+.game .gq,.quizbox .lead{font-size:19px;font-weight:600;margin-bottom:10px;color:#2E1D12;max-width:none}
+.gf{margin-top:10px;font-size:15px;padding:10px 14px;border-radius:12px}.gf.ok{background:#F4E8DA;color:#2E1D12}.gf.no{background:#EAD7C1;color:#2E1D12}
+.gsc{font-size:13px;color:#7A5A44;margin-bottom:6px}
 .gbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.quizbox .big{color:#1A0B10}
-.chk label{display:block;padding:6px 0;font-size:15px;color:#1A0B10}.chk input{margin-inline-end:8px;accent-color:#D8003E}
-.bar{height:8px;background:rgba(26,11,16,.14);border-radius:99px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;width:0;background:#D8003E;transition:width .3s}
+.quizbox .big{color:#2E1D12}
+.chk label{display:block;padding:6px 0;font-size:15px;color:#2E1D12}.chk input{margin-inline-end:8px;accent-color:#916848}
+.bar{height:8px;background:rgba(46,29,18,.14);border-radius:99px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;width:0;background:#916848;transition:width .3s}
 .endbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:10px}
 /* المقاطع التعليمية */
-.clip{background:rgba(255,244,247,.96);border-radius:22px;padding:12px;box-shadow:0 10px 30px rgba(120,0,30,.22)}
-.ctag{font-size:12px;font-weight:700;color:#D8003E;margin:0 4px 8px}
-.cv{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#8A0026;min-height:200px}
-.cbg{position:absolute;inset:-40%;background:conic-gradient(from 0deg,#D8003E,#FF4F7F,#8A0026,#FF4F7F,#D8003E);filter:blur(46px);animation:spin 14s linear infinite;opacity:.9}
+.clip{background:rgba(251,245,239,.96);border-radius:22px;padding:12px;box-shadow:0 10px 30px rgba(92,58,38,.22)}
+.ctag{font-size:12px;font-weight:700;color:#916848;margin:0 4px 8px}
+.cv{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#5C3A26;min-height:200px}
+.cbg{position:absolute;inset:-40%;background:conic-gradient(from 0deg,#916848,#C8A46E,#5C3A26,#C8A46E,#916848);filter:blur(46px);animation:spin 14s linear infinite;opacity:.9}
 @keyframes spin{to{transform:rotate(360deg)}}
 .cstage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:14px;color:#fff;text-align:center}
 .cidle{display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer}.cidle p{font-size:15px;font-weight:600}
-.cplayic{width:64px;height:64px;stroke:#FFE2A8;fill:none;stroke-width:1.4;animation:pu 2s infinite}.cplayic path{fill:#FFE2A8;stroke:none}
+.cplayic{width:64px;height:64px;stroke:#F0D3A4;fill:none;stroke-width:1.4;animation:pu 2s infinite}.cplayic path{fill:#F0D3A4;stroke:none}
 .cs{display:flex;flex-direction:column;align-items:center;gap:10px;animation:csin .5s both}
 .cicon{width:78px;height:78px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;animation:popin .6s both}
-.cicon svg{width:44px;height:44px;stroke:#FFE2A8;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cicon svg{width:44px;height:44px;stroke:#F0D3A4;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .cicon svg *{stroke-dasharray:1;stroke-dashoffset:1;animation:drw 1.2s .2s forwards}
 .cs h4{font-family:"Amiri",serif;font-size:clamp(22px,3.4vw,34px);line-height:1.2}
 .cs ul{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:clamp(13px,1.7vw,17px);margin:0;padding:0}
@@ -353,17 +353,17 @@ html,body{background:#D8003E}
 @keyframes popin{from{transform:scale(0)}60%{transform:scale(1.15)}}
 @keyframes drw{to{stroke-dashoffset:0}}
 .cbar{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
-.cplay,.cnar{border:0;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;background:#1A0B10;color:#fff;cursor:pointer}.cnar{background:#FFE0EA;color:#1A0B10}.cnar.on{background:#D8003E;color:#fff}
-.cpr{flex:1;min-width:80px;height:6px;border-radius:99px;background:rgba(26,11,16,.15);overflow:hidden}.cpr b{display:block;height:100%;width:0;background:#D8003E}
-.ctime{font-size:12px;color:#7A3F52}
+.cplay,.cnar{border:0;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;background:#2E1D12;color:#fff;cursor:pointer}.cnar{background:#F2E3D2;color:#2E1D12}.cnar.on{background:#916848;color:#fff}
+.cpr{flex:1;min-width:80px;height:6px;border-radius:99px;background:rgba(46,29,18,.15);overflow:hidden}.cpr b{display:block;height:100%;width:0;background:#916848}
+.ctime{font-size:12px;color:#7A5A44}
 @media (max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.tl{flex-direction:column}.subpanel{grid-template-columns:1fr}.hero-title{max-width:none}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.sl.on .rv,.cbg,.dsh,.nd,.pls circle,.ln.act{animation:none}.tseg::after{transform:none}}
-.pic{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(120,0,30,.3);border:3px solid rgba(255,255,255,.5)}.pic img{display:block;width:100%;height:auto;max-height:130px;object-fit:cover;object-position:center 30%;animation:kb 14s ease-in-out infinite alternate}.pic figcaption{background:rgba(26,11,16,.7);color:#fff;font-size:13px;padding:6px 12px}@keyframes kb{to{transform:scale(1.07)}}.cvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cscrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,11,16,.15),rgba(26,11,16,.72))}.cstage{z-index:2}.cvid+.cscrim+.cstage .cs h4,.cvid+.cscrim+.cstage .cs li{text-shadow:0 2px 10px rgba(0,0,0,.6)}.prompt p{color:#FFE8EF}.prompt small{color:#FFE2A8}</style>
-<link rel="stylesheet" href="../deck-ui.css?v=2">
+.pic{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(92,58,38,.3);border:3px solid rgba(255,255,255,.5)}.pic img{display:block;width:100%;height:auto;max-height:130px;object-fit:cover;object-position:center 30%;animation:kb 14s ease-in-out infinite alternate}.pic figcaption{background:rgba(46,29,18,.7);color:#fff;font-size:13px;padding:6px 12px}@keyframes kb{to{transform:scale(1.07)}}.cvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cscrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,29,18,.15),rgba(46,29,18,.72))}.cstage{z-index:2}.cvid+.cscrim+.cstage .cs h4,.cvid+.cscrim+.cstage .cs li{text-shadow:0 2px 10px rgba(0,0,0,.6)}.prompt p{color:#F5E9DC}.prompt small{color:#F0D3A4}</style>
+<link rel="stylesheet" href="deck-ui-brown.css?v=1">
 </head>
 <body>
-<video id="bgv" src="../bg-loop.mp4" poster="../bg-poster.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
-<div class="bar-top"><a class="brand" href="../../" aria-label="الرجوع للتسجيل"><img src="../../logo.png" alt="شعار helah_projects"></a><div style="display:flex;gap:8px;align-items:center"><span class="secname" id="secname"></span><span class="cnt mono" id="cnt"></span><button class="ibtn" id="fs" aria-label="ملء الشاشة">⛶</button></div></div>
+<video id="bgv" src="bg-loop-brown.mp4" poster="bg-poster-brown.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
+<div class="bar-top"><a class="brand" href="../../" aria-label="الرجوع للتسجيل"><img src="img/logo-mjma.png" alt="شعار مجمع كلود كود" style="height:44px;width:auto;border-radius:0;background:rgba(251,245,239,.9);padding:2px 8px;border-radius:12px"></a><div style="display:flex;gap:8px;align-items:center"><span class="secname" id="secname"></span><span class="cnt mono" id="cnt"></span><button class="ibtn" id="fs" aria-label="ملء الشاشة">⛶</button></div></div>
 <main id="deck">
 
 <section class="sl hero-sl on" id="m-cover" data-sec="الغلاف"><div id="hero">
@@ -396,11 +396,11 @@ html,body{background:#D8003E}
 <h2 class="rv" style="--i:0">ما هو <em>الذكاء الاصطناعي</em>؟</h2>
 <p class="lead rv" style="--i:1">برامج حاسوبية تتعلم من أمثلة كثيرة فتؤدي مهام تحتاج عادة إلى ذكاء بشري: فهم الكلام، الترجمة، التعرف على الصور، وكتابة النصوص.</p>
 <div class="cols"><div class="vis rv" style="--i:2"><svg viewBox="0 0 420 200" role="img" aria-label="مدخل ثم نموذج ثم مخرج">
-<defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#FFC2D4"/><stop offset="1" stop-color="#FFE2A8"/></linearGradient></defs>
-<rect x="10" y="60" width="100" height="80" rx="16" fill="#fff" stroke="#D8003E" stroke-width="2"/><text x="60" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#1A0B10">المدخل</text><text x="60" y="118" text-anchor="middle" font-size="11" fill="#7A3F52">سؤال أو صورة</text>
-<rect x="160" y="40" width="100" height="120" rx="20" fill="#D8003E"/><text x="210" y="92" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">النموذج</text><text x="210" y="115" text-anchor="middle" font-size="11" fill="#FFD3E0">تعلّم من أمثلة</text>
-<g class="pls"><circle cx="190" cy="132" r="4" fill="#FFE2A8"/><circle cx="210" cy="140" r="4" fill="#FFE2A8"/><circle cx="230" cy="132" r="4" fill="#FFE2A8"/></g>
-<rect x="310" y="60" width="100" height="80" rx="16" fill="#fff" stroke="#D8003E" stroke-width="2"/><text x="360" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#1A0B10">المخرج</text><text x="360" y="118" text-anchor="middle" font-size="11" fill="#7A3F52">جواب مقترح</text>
+<defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#E6CFB4"/><stop offset="1" stop-color="#F0D3A4"/></linearGradient></defs>
+<rect x="10" y="60" width="100" height="80" rx="16" fill="#fff" stroke="#916848" stroke-width="2"/><text x="60" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#2E1D12">المدخل</text><text x="60" y="118" text-anchor="middle" font-size="11" fill="#7A5A44">سؤال أو صورة</text>
+<rect x="160" y="40" width="100" height="120" rx="20" fill="#916848"/><text x="210" y="92" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">النموذج</text><text x="210" y="115" text-anchor="middle" font-size="11" fill="#EAD7C1">تعلّم من أمثلة</text>
+<g class="pls"><circle cx="190" cy="132" r="4" fill="#F0D3A4"/><circle cx="210" cy="140" r="4" fill="#F0D3A4"/><circle cx="230" cy="132" r="4" fill="#F0D3A4"/></g>
+<rect x="310" y="60" width="100" height="80" rx="16" fill="#fff" stroke="#916848" stroke-width="2"/><text x="360" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#2E1D12">المخرج</text><text x="360" y="118" text-anchor="middle" font-size="11" fill="#7A5A44">جواب مقترح</text>
 <path d="M110 100H160M260 100H310" stroke="#B8862B" stroke-width="3" stroke-dasharray="6 6" class="dsh"/>
 <circle r="7" fill="#FFB400"><animateMotion dur="3s" repeatCount="indefinite" path="M110 100H160 M160 100H260 M260 100H310" keyPoints="0;.2;.8;1" keyTimes="0;.25;.75;1" calcMode="linear"/></circle>
 </svg></div><div class="info"><div class="card rv" style="--i:3"><h3>أين نراه حولنا؟</h3><p>التعرف على الصوت، الترجمة الفورية، اقتراحات المشاهدة، التصحيح الإملائي، الخرائط والمساعدات الذكية.</p></div><div class="card rv" style="--i:4"><h3>ما الذي يجعله «ذكيًا»؟</h3><p>قدرته على التقاط أنماط من بيانات كثيرة وتوقع الجواب الأنسب، لا أنه يفهم كما نفهم.</p></div><div class="card rv" style="--i:5"><h3>كيف نسميه للطالبات؟</h3><p>«أداة ذكية تساعدنا على التفكير»، وليس «عقلًا يفكر بدلًا عنا».</p></div></div></div>
@@ -433,7 +433,7 @@ html,body{background:#D8003E}
 <div class="eyebrow mono rv">القسم ٢ · البيئة التعليمية · ١ من ٤</div>
 <h2 class="rv" style="--i:0">الفرص <em>والتحديات</em></h2>
 <p class="lead rv" style="--i:1">الذكاء الاصطناعي يخدم التعليم حين يُستخدم بإشراف وبهدف تربوي واضح.</p>
-<div class="grid g2"><div class="card rv" style="--i:2"><h3 style="color:#0b7a4b">الفرص</h3><ul class="ul"><li>تنويع طرق الشرح: مثال، قصة، جدول.</li><li>تغذية راجعة فورية على التدريبات.</li><li>توفير وقت التحضير للمعلمة.</li><li>أنشطة تناسب وتيرة كل طالبة.</li></ul></div><div class="card rv" style="--i:3"><h3 style="color:#D8003E">التحديات</h3><ul class="ul"><li>معلومات غير دقيقة تحتاج مراجعة.</li><li>الاعتماد الزائد وضعف التفكير المستقل.</li><li>خصوصية بيانات الطالبات.</li><li>فروق الإتاحة بين الطالبات.</li></ul></div></div>
+<div class="grid g2"><div class="card rv" style="--i:2"><h3 style="color:#0b7a4b">الفرص</h3><ul class="ul"><li>تنويع طرق الشرح: مثال، قصة، جدول.</li><li>تغذية راجعة فورية على التدريبات.</li><li>توفير وقت التحضير للمعلمة.</li><li>أنشطة تناسب وتيرة كل طالبة.</li></ul></div><div class="card rv" style="--i:3"><h3 style="color:#916848">التحديات</h3><ul class="ul"><li>معلومات غير دقيقة تحتاج مراجعة.</li><li>الاعتماد الزائد وضعف التفكير المستقل.</li><li>خصوصية بيانات الطالبات.</li><li>فروق الإتاحة بين الطالبات.</li></ul></div></div>
 </div></section>
 
 <section class="sl" id="b2" data-sec="القسم ٢ · البيئة التعليمية"><div class="wrap">
@@ -441,9 +441,9 @@ html,body{background:#D8003E}
 <h2 class="rv" style="--i:0">دور المعلمة: <em>قائدة</em> الأداة</h2>
 <p class="lead rv" style="--i:1">الأداة لا تعمل وحدها في الفصل. دورة صغيرة تتكرر مع كل نشاط:</p>
 <div class="cols"><div class="vis rv" style="--i:2"><svg viewBox="0 0 320 300" role="img" aria-label="دورة دور المعلمة">
-<circle cx="160" cy="150" r="95" fill="none" stroke="#FFC2D4" stroke-width="4" stroke-dasharray="3 9"/>
-<text x="160" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#1A0B10">المعلمة</text><text x="160" y="168" text-anchor="middle" font-size="12" fill="#7A3F52">القائدة</text>
-<g><circle cx="160" cy="48" r="34" fill="#D8003E"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="0s" repeatCount="indefinite"/></circle><text x="160" y="52" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تصمّمين الهدف</text></g><g><circle cx="255" cy="150" r="34" fill="#D8003E"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="2s" repeatCount="indefinite"/></circle><text x="255" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تختارين الأداة</text></g><g><circle cx="160" cy="252" r="34" fill="#D8003E"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="4s" repeatCount="indefinite"/></circle><text x="160" y="256" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تراجعين المخرج</text></g><g><circle cx="65" cy="150" r="34" fill="#D8003E"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="6s" repeatCount="indefinite"/></circle><text x="65" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تقيّمين الفهم</text></g></svg></div><div class="info"><div class="card rv" style="--i:3"><h3>تصمّمين الهدف</h3><p>ماذا أريد أن تتعلم الطالبة؟ هذا يسبق أي أداة.</p></div><div class="card rv" style="--i:4"><h3>تختارين الأداة</h3><p>هل الأداة مناسبة للعمر والدرس؟</p></div><div class="card rv" style="--i:5"><h3>تراجعين المخرج</h3><p>دقة المعلومة، سلامة اللغة، ومناسبة المحتوى.</p></div><div class="card rv" style="--i:6"><h3>تقيّمين الفهم</h3><p>هل شرحت الطالبة بكلماتها؟ هذا هو المعيار.</p></div></div></div>
+<circle cx="160" cy="150" r="95" fill="none" stroke="#E6CFB4" stroke-width="4" stroke-dasharray="3 9"/>
+<text x="160" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#2E1D12">المعلمة</text><text x="160" y="168" text-anchor="middle" font-size="12" fill="#7A5A44">القائدة</text>
+<g><circle cx="160" cy="48" r="34" fill="#916848"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="0s" repeatCount="indefinite"/></circle><text x="160" y="52" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تصمّمين الهدف</text></g><g><circle cx="255" cy="150" r="34" fill="#916848"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="2s" repeatCount="indefinite"/></circle><text x="255" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تختارين الأداة</text></g><g><circle cx="160" cy="252" r="34" fill="#916848"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="4s" repeatCount="indefinite"/></circle><text x="160" y="256" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تراجعين المخرج</text></g><g><circle cx="65" cy="150" r="34" fill="#916848"><animate attributeName="opacity" values=".35;1;.35;.35;.35" keyTimes="0;.12;.25;.6;1" dur="8s" begin="6s" repeatCount="indefinite"/></circle><text x="65" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">تقيّمين الفهم</text></g></svg></div><div class="info"><div class="card rv" style="--i:3"><h3>تصمّمين الهدف</h3><p>ماذا أريد أن تتعلم الطالبة؟ هذا يسبق أي أداة.</p></div><div class="card rv" style="--i:4"><h3>تختارين الأداة</h3><p>هل الأداة مناسبة للعمر والدرس؟</p></div><div class="card rv" style="--i:5"><h3>تراجعين المخرج</h3><p>دقة المعلومة، سلامة اللغة، ومناسبة المحتوى.</p></div><div class="card rv" style="--i:6"><h3>تقيّمين الفهم</h3><p>هل شرحت الطالبة بكلماتها؟ هذا هو المعيار.</p></div></div></div>
 </div></section>
 
 <section class="sl" id="b3" data-sec="القسم ٢ · البيئة التعليمية"><div class="wrap">
@@ -489,7 +489,7 @@ html,body{background:#D8003E}
 <div class="eyebrow mono rv">القسم ٤ · الضوابط والأخلاقيات · ١ من ٤</div>
 <h2 class="rv" style="--i:0">حماية <em>الخصوصية</em></h2>
 <p class="lead rv" style="--i:1">قاعدة بسيطة تحمي الطالبات: لا بيانات حقيقية في أي أداة.</p>
-<figure class="pic rv" style="--i:2"><img src="img/s3.jpg" alt="رسم توضيحي لمعلمة تحمي خصوصية البيانات" loading="lazy"><figcaption>مشهد توضيحي مُولَّد بالذكاء الاصطناعي: حماية خصوصية الطالبات</figcaption></figure><div class="grid g2"><div class="card rv" style="--i:2"><h3 style="color:#D8003E">لا أُدخل أبدًا</h3><ul class="ul"><li>أسماء الطالبات وصورهن.</li><li>الدرجات والملفات الشخصية.</li><li>أرقام الجوالات والعناوين.</li><li>بيانات الأسر.</li></ul></div><div class="card rv" style="--i:3"><h3 style="color:#0b7a4b">أستخدم بدلًا من ذلك</h3><ul class="ul"><li>أسماء تجريبية (طالبة ١، طالبة ٢).</li><li>أمثلة عامة من المنهج.</li><li>بيانات مجهولة الهوية.</li><li>وصفًا عامًا للموقف دون تفاصيل.</li></ul></div></div>
+<figure class="pic rv" style="--i:2"><img src="img/s3.jpg" alt="رسم توضيحي لمعلمة تحمي خصوصية البيانات" loading="lazy"><figcaption>مشهد توضيحي مُولَّد بالذكاء الاصطناعي: حماية خصوصية الطالبات</figcaption></figure><div class="grid g2"><div class="card rv" style="--i:2"><h3 style="color:#916848">لا أُدخل أبدًا</h3><ul class="ul"><li>أسماء الطالبات وصورهن.</li><li>الدرجات والملفات الشخصية.</li><li>أرقام الجوالات والعناوين.</li><li>بيانات الأسر.</li></ul></div><div class="card rv" style="--i:3"><h3 style="color:#0b7a4b">أستخدم بدلًا من ذلك</h3><ul class="ul"><li>أسماء تجريبية (طالبة ١، طالبة ٢).</li><li>أمثلة عامة من المنهج.</li><li>بيانات مجهولة الهوية.</li><li>وصفًا عامًا للموقف دون تفاصيل.</li></ul></div></div>
 </div></section>
 
 <section class="sl" id="d2" data-sec="القسم ٤ · الضوابط والأخلاقيات"><div class="wrap">
@@ -605,7 +605,7 @@ function counters(s){$$('[data-count]',s).forEach(el=>{const n=+el.dataset.count
  let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;let h='';
  for(let a=0;a<L.length-1;a++)pos[a].forEach(p=>pos[a+1].forEach(q=>{h+=`<line class="ln${rnd()<.4?' act':''}" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" style="animation-delay:${(rnd()*1.2).toFixed(2)}s"/>`}));
  pos.forEach((l,li)=>l.forEach(p=>{h+=`<circle class="nd" cx="${p[0]}" cy="${p[1]}" r="${li===3?11:9}" style="animation-delay:${(rnd()*2).toFixed(2)}s"/>`}));
- h+='<text x="50" y="252" text-anchor="middle" font-size="12" fill="#7A3F52">مدخل</text><text x="210" y="252" text-anchor="middle" font-size="12" fill="#7A3F52">طبقات التعلّم</text><text x="370" y="252" text-anchor="middle" font-size="12" fill="#7A3F52">جواب</text>';svg.innerHTML=h})();
+ h+='<text x="50" y="252" text-anchor="middle" font-size="12" fill="#7A5A44">مدخل</text><text x="210" y="252" text-anchor="middle" font-size="12" fill="#7A5A44">طبقات التعلّم</text><text x="370" y="252" text-anchor="middle" font-size="12" fill="#7A5A44">جواب</text>';svg.innerHTML=h})();
 /* ---------- أدوات المواد ---------- */
 const SUBJ=[
  {i:'اختبار إعراب تفاعلي مع شرح بعد كل إجابة.',u:'تعرضه المعلمة على الشاشة وتناقش الإجابات مع الطالبات.',p:'سوّي لي صفحة اختبار تفاعلي من ١٠ أسئلة في الإعراب للمرحلة المتوسطة مع شرح مختصر بعد كل إجابة وخط كبير للعرض على الشاشة.'},
